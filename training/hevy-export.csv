@@ -1,4 +1,22 @@
 "title","start_time","end_time","description","exercise_title","superset_id","exercise_notes","set_index","set_type","weight_kg","reps","distance_km","duration_seconds","rpe"
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Bench Press (Barbell)",,"",0,"warmup",50,10,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Bench Press (Barbell)",,"",1,"warmup",70,5,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Bench Press (Barbell)",,"",2,"normal",80,5,,,8.5
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Bench Press (Barbell)",,"",3,"normal",70,8,,,8.5
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Bench Press (Barbell)",,"",4,"normal",70,8,,,9
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Bench Press (Barbell)",,"",5,"normal",70,8,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Lat Pulldown (Cable)",,"no straps",0,"normal",80,10,,,7.5
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Lat Pulldown (Cable)",,"no straps",1,"normal",80,10,,,9
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Bench Press - Close Grip (Barbell)",,"",0,"normal",65,10,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Bench Press - Close Grip (Barbell)",,"",1,"normal",65,9,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Seated Cable Row - Bar Wide Grip",,"paused",0,"normal",60,16,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Seated Cable Row - Bar Wide Grip",,"paused",1,"normal",60,13,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Seated Lateral Raise (Dumbbell)",,"",0,"normal",25,12,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Seated Lateral Raise (Dumbbell)",,"",1,"normal",25,12,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Overhead Triceps Extension (Cable)",,"single arm",0,"normal",50,12,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Overhead Triceps Extension (Cable)",,"single arm",1,"normal",50,12,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Seated Incline Curl (Dumbbell)",,"paused",0,"normal",25,10,,,
+"upper","28 Nov 2026, 16:54","28 Nov 2026, 17:45","","Seated Incline Curl (Dumbbell)",,"paused",1,"normal",25,11,,,
 "Upper 2","23 Nov 2026, 18:37","23 Nov 2026, 19:28","","Bench Press (Barbell)",,"",0,"normal",75,6,,,8
 "Upper 2","23 Nov 2026, 18:37","23 Nov 2026, 19:28","","Bench Press (Barbell)",,"",1,"normal",75,5,,,8.5
 "Upper 2","23 Nov 2026, 18:37","23 Nov 2026, 19:28","","Bench Press (Barbell)",,"",2,"normal",75,4,,,

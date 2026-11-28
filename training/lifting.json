@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-23",
+  "generated": "2026-11-28",
   "source": "hevy-export.csv",
   "first_session": "2026-03-01",
-  "last_session": "2026-11-23",
-  "span_days": 267,
-  "session_count": 88,
-  "total_tonnage": 640865,
+  "last_session": "2026-11-28",
+  "span_days": 272,
+  "session_count": 89,
+  "total_tonnage": 650695,
   "unique_exercises": 117
  },
  "sessions": [
@@ -11433,6 +11433,146 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "title": "upper",
+   "sets": 18,
+   "tonnage": 9830,
+   "exercises": [
+    {
+     "name": "Bench Press (Barbell)",
+     "group": "chest",
+     "sets": [
+      {
+       "w": 50.0,
+       "reps": 10,
+       "rpe": null
+      },
+      {
+       "w": 70.0,
+       "reps": 5,
+       "rpe": null
+      },
+      {
+       "w": 80.0,
+       "reps": 5,
+       "rpe": "8.5"
+      },
+      {
+       "w": 70.0,
+       "reps": 8,
+       "rpe": "8.5"
+      },
+      {
+       "w": 70.0,
+       "reps": 8,
+       "rpe": "9"
+      },
+      {
+       "w": 70.0,
+       "reps": 8,
+       "rpe": null
+      }
+     ]
+    },
+    {
+     "name": "Lat Pulldown (Cable)",
+     "group": "back",
+     "sets": [
+      {
+       "w": 80.0,
+       "reps": 10,
+       "rpe": "7.5"
+      },
+      {
+       "w": 80.0,
+       "reps": 10,
+       "rpe": "9"
+      }
+     ]
+    },
+    {
+     "name": "Bench Press - Close Grip (Barbell)",
+     "group": "chest",
+     "sets": [
+      {
+       "w": 65.0,
+       "reps": 10,
+       "rpe": null
+      },
+      {
+       "w": 65.0,
+       "reps": 9,
+       "rpe": null
+      }
+     ]
+    },
+    {
+     "name": "Seated Cable Row - Bar Wide Grip",
+     "group": "back",
+     "sets": [
+      {
+       "w": 60.0,
+       "reps": 16,
+       "rpe": null
+      },
+      {
+       "w": 60.0,
+       "reps": 13,
+       "rpe": null
+      }
+     ]
+    },
+    {
+     "name": "Seated Lateral Raise (Dumbbell)",
+     "group": "shoulders",
+     "sets": [
+      {
+       "w": 25.0,
+       "reps": 12,
+       "rpe": null
+      },
+      {
+       "w": 25.0,
+       "reps": 12,
+       "rpe": null
+      }
+     ]
+    },
+    {
+     "name": "Overhead Triceps Extension (Cable)",
+     "group": "triceps",
+     "sets": [
+      {
+       "w": 50.0,
+       "reps": 12,
+       "rpe": null
+      },
+      {
+       "w": 50.0,
+       "reps": 12,
+       "rpe": null
+      }
+     ]
+    },
+    {
+     "name": "Seated Incline Curl (Dumbbell)",
+     "group": "biceps",
+     "sets": [
+      {
+       "w": 25.0,
+       "reps": 10,
+       "rpe": null
+      },
+      {
+       "w": 25.0,
+       "reps": 11,
+       "rpe": null
+      }
+     ]
+    }
+   ]
   }
  ],
  "weekly_volume": [
@@ -11899,11 +12039,11 @@
   {
    "week": "2026-11-23",
    "groups": {
-    "back": 3060,
-    "biceps": 770,
-    "chest": 1645,
-    "shoulders": 850,
-    "triceps": 1320
+    "back": 6400,
+    "biceps": 1295,
+    "chest": 5810,
+    "shoulders": 1450,
+    "triceps": 2520
    }
   }
  ],
@@ -12048,6 +12188,10 @@
    {
     "date": "2026-11-23",
     "e1rm": 90.0
+   },
+   {
+    "date": "2026-11-28",
+    "e1rm": 93.3
    }
   ],
   "Feet Up Bench Press (Barbell)": [
@@ -12270,15 +12414,15 @@
  "exercises": [
   {
    "name": "Bench Press (Barbell)",
-   "sets": 137,
+   "sets": 143,
    "best_e1rm": 95.7,
    "group": "chest",
    "first": "2026-03-01",
-   "last": "2026-11-23",
+   "last": "2026-11-28",
    "last_top": {
-    "w": 75.0,
-    "reps": 6,
-    "date": "2026-11-23"
+    "w": 80.0,
+    "reps": 5,
+    "date": "2026-11-28"
    }
   },
   {
@@ -12322,15 +12466,15 @@
   },
   {
    "name": "Overhead Triceps Extension (Cable)",
-   "sets": 41,
+   "sets": 43,
    "best_e1rm": 84.0,
    "group": "triceps",
    "first": "2026-03-01",
-   "last": "2026-11-23",
+   "last": "2026-11-28",
    "last_top": {
-    "w": 60.0,
+    "w": 50.0,
     "reps": 12,
-    "date": "2026-11-23"
+    "date": "2026-11-28"
    }
   },
   {
@@ -12374,15 +12518,15 @@
   },
   {
    "name": "Lat Pulldown (Cable)",
-   "sets": 30,
+   "sets": 32,
    "best_e1rm": 106.7,
    "group": "back",
    "first": "2026-03-30",
-   "last": "2026-11-19",
+   "last": "2026-11-28",
    "last_top": {
     "w": 80.0,
     "reps": 10,
-    "date": "2026-11-19"
+    "date": "2026-11-28"
    }
   },
   {
@@ -12396,6 +12540,19 @@
     "w": 60.0,
     "reps": 11,
     "date": "2026-11-12"
+   }
+  },
+  {
+   "name": "Seated Incline Curl (Dumbbell)",
+   "sets": 27,
+   "best_e1rm": 49.0,
+   "group": "biceps",
+   "first": "2026-03-14",
+   "last": "2026-11-28",
+   "last_top": {
+    "w": 25.0,
+    "reps": 11,
+    "date": "2026-11-28"
    }
   },
   {
@@ -12438,16 +12595,16 @@
    }
   },
   {
-   "name": "Seated Incline Curl (Dumbbell)",
-   "sets": 25,
-   "best_e1rm": 49.0,
-   "group": "biceps",
-   "first": "2026-03-14",
-   "last": "2026-11-12",
+   "name": "Bench Press - Close Grip (Barbell)",
+   "sets": 26,
+   "best_e1rm": 90.0,
+   "group": "chest",
+   "first": "2026-08-29",
+   "last": "2026-11-28",
    "last_top": {
-    "w": 30.0,
-    "reps": 11,
-    "date": "2026-11-12"
+    "w": 65.0,
+    "reps": 10,
+    "date": "2026-11-28"
    }
   },
   {
@@ -12487,19 +12644,6 @@
     "w": 50.0,
     "reps": 10,
     "date": "2026-06-18"
-   }
-  },
-  {
-   "name": "Bench Press - Close Grip (Barbell)",
-   "sets": 24,
-   "best_e1rm": 90.0,
-   "group": "chest",
-   "first": "2026-08-29",
-   "last": "2026-11-12",
-   "last_top": {
-    "w": 65.0,
-    "reps": 10,
-    "date": "2026-11-12"
    }
   },
   {
@@ -12919,6 +13063,19 @@
    }
   },
   {
+   "name": "Seated Cable Row - Bar Wide Grip",
+   "sets": 8,
+   "best_e1rm": 100.0,
+   "group": "back",
+   "first": "2026-10-22",
+   "last": "2026-11-28",
+   "last_top": {
+    "w": 60.0,
+    "reps": 16,
+    "date": "2026-11-28"
+   }
+  },
+  {
    "name": "Romanian Deadlift (Dumbbell)",
    "sets": 7,
    "best_e1rm": 93.3,
@@ -13098,19 +13255,6 @@
     "w": 45.0,
     "reps": 14,
     "date": "2026-09-11"
-   }
-  },
-  {
-   "name": "Seated Cable Row - Bar Wide Grip",
-   "sets": 6,
-   "best_e1rm": 100.0,
-   "group": "back",
-   "first": "2026-10-22",
-   "last": "2026-11-12",
-   "last_top": {
-    "w": 75.0,
-    "reps": 10,
-    "date": "2026-11-12"
    }
   },
   {
@@ -13504,6 +13648,19 @@
    }
   },
   {
+   "name": "Seated Lateral Raise (Dumbbell)",
+   "sets": 3,
+   "best_e1rm": 35.0,
+   "group": "shoulders",
+   "first": "2026-06-23",
+   "last": "2026-11-28",
+   "last_top": {
+    "w": 25.0,
+    "reps": 12,
+    "date": "2026-11-28"
+   }
+  },
+  {
    "name": "Straight Leg Deadlift",
    "sets": 3,
    "best_e1rm": 126.0,
@@ -13748,19 +13905,6 @@
     "w": 40.0,
     "reps": 7,
     "date": "2026-09-29"
-   }
-  },
-  {
-   "name": "Seated Lateral Raise (Dumbbell)",
-   "sets": 1,
-   "best_e1rm": 30.0,
-   "group": "shoulders",
-   "first": "2026-06-23",
-   "last": "2026-06-23",
-   "last_top": {
-    "w": 20.0,
-    "reps": 15,
-    "date": "2026-06-23"
    }
   },
   {

@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated": "2026-12-01",
+  "generated": "2026-12-03",
   "source": "hevy-export.csv",
   "first_session": "2026-03-01",
-  "last_session": "2026-12-01",
-  "span_days": 275,
-  "session_count": 90,
-  "total_tonnage": 660395,
+  "last_session": "2026-12-03",
+  "span_days": 277,
+  "session_count": 91,
+  "total_tonnage": 666035,
   "unique_exercises": 117
  },
  "sessions": [
@@ -11723,6 +11723,104 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "title": "leg day",
+   "sets": 12,
+   "tonnage": 5640,
+   "exercises": [
+    {
+     "name": "Squat (Barbell)",
+     "group": "quads",
+     "sets": [
+      {
+       "w": 90.0,
+       "reps": 5,
+       "rpe": "6"
+      },
+      {
+       "w": 90.0,
+       "reps": 5,
+       "rpe": "7"
+      },
+      {
+       "w": 90.0,
+       "reps": 5,
+       "rpe": "7"
+      },
+      {
+       "w": 50.0,
+       "reps": 6,
+       "rpe": null
+      },
+      {
+       "w": 70.0,
+       "reps": 5,
+       "rpe": null
+      }
+     ]
+    },
+    {
+     "name": "Single Leg Romanian Deadlift (Dumbbell)",
+     "group": "posterior",
+     "sets": [
+      {
+       "w": 100.0,
+       "reps": 10,
+       "rpe": null
+      }
+     ]
+    },
+    {
+     "name": "Split Squat (Dumbbell)",
+     "group": "quads",
+     "sets": [
+      {
+       "w": 60.0,
+       "reps": 10,
+       "rpe": null
+      },
+      {
+       "w": 60.0,
+       "reps": 10,
+       "rpe": null
+      }
+     ]
+    },
+    {
+     "name": "Standing Calf Raise (Machine)",
+     "group": "calves",
+     "sets": [
+      {
+       "w": 60.0,
+       "reps": 12,
+       "rpe": null
+      },
+      {
+       "w": 60.0,
+       "reps": 12,
+       "rpe": null
+      }
+     ]
+    },
+    {
+     "name": "Hanging Knee Raise",
+     "group": "core",
+     "sets": [
+      {
+       "w": 0.0,
+       "reps": 15,
+       "rpe": null
+      },
+      {
+       "w": 0.0,
+       "reps": 14,
+       "rpe": null
+      }
+     ]
+    }
+   ]
   }
  ],
  "weekly_volume": [
@@ -12201,7 +12299,11 @@
    "groups": {
     "back": 2130,
     "biceps": 650,
+    "calves": 1440,
     "chest": 2650,
+    "core": 0,
+    "posterior": 1000,
+    "quads": 3200,
     "shoulders": 2770,
     "triceps": 1500
    }
@@ -12498,6 +12600,10 @@
    {
     "date": "2026-09-29",
     "e1rm": 182.0
+   },
+   {
+    "date": "2026-12-03",
+    "e1rm": 133.3
    }
   ],
   "Pull Up (Weighted)": [
@@ -12558,6 +12664,10 @@
    {
     "date": "2026-11-19",
     "e1rm": 99.2
+   },
+   {
+    "date": "2026-12-03",
+    "e1rm": 105.0
    }
   ],
   "Deadlift (Barbell)": [
@@ -12737,6 +12847,19 @@
    }
   },
   {
+   "name": "Single Leg Romanian Deadlift (Dumbbell)",
+   "sets": 26,
+   "best_e1rm": 182.0,
+   "group": "posterior",
+   "first": "2026-04-04",
+   "last": "2026-12-03",
+   "last_top": {
+    "w": 100.0,
+    "reps": 10,
+    "date": "2026-12-03"
+   }
+  },
+  {
    "name": "Iso-Lateral Row (Machine)",
    "sets": 26,
    "best_e1rm": 168.0,
@@ -12773,19 +12896,6 @@
     "w": 65.0,
     "reps": 10,
     "date": "2026-11-28"
-   }
-  },
-  {
-   "name": "Single Leg Romanian Deadlift (Dumbbell)",
-   "sets": 25,
-   "best_e1rm": 182.0,
-   "group": "posterior",
-   "first": "2026-04-04",
-   "last": "2026-09-29",
-   "last_top": {
-    "w": 140.0,
-    "reps": 9,
-    "date": "2026-09-29"
    }
   },
   {
@@ -12829,15 +12939,28 @@
   },
   {
    "name": "Hanging Knee Raise",
-   "sets": 22,
+   "sets": 24,
    "best_e1rm": 0.0,
    "group": "core",
    "first": "2026-03-15",
-   "last": "2026-11-19",
+   "last": "2026-12-03",
    "last_top": {
     "w": 0.0,
     "reps": 15,
-    "date": "2026-11-19"
+    "date": "2026-12-03"
+   }
+  },
+  {
+   "name": "Squat (Barbell)",
+   "sets": 23,
+   "best_e1rm": 105.0,
+   "group": "quads",
+   "first": "2026-06-07",
+   "last": "2026-12-03",
+   "last_top": {
+    "w": 90.0,
+    "reps": 5,
+    "date": "2026-12-03"
    }
   },
   {
@@ -12916,19 +13039,6 @@
     "w": 22.0,
     "reps": 17,
     "date": "2026-11-11"
-   }
-  },
-  {
-   "name": "Squat (Barbell)",
-   "sets": 18,
-   "best_e1rm": 99.2,
-   "group": "quads",
-   "first": "2026-06-07",
-   "last": "2026-11-19",
-   "last_top": {
-    "w": 85.0,
-    "reps": 5,
-    "date": "2026-11-19"
    }
   },
   {
@@ -13140,6 +13250,19 @@
    }
   },
   {
+   "name": "Standing Calf Raise (Machine)",
+   "sets": 10,
+   "best_e1rm": 84.0,
+   "group": "calves",
+   "first": "2026-09-05",
+   "last": "2026-12-03",
+   "last_top": {
+    "w": 60.0,
+    "reps": 12,
+    "date": "2026-12-03"
+   }
+  },
+  {
    "name": "Arnold Press (Dumbbell)",
    "sets": 9,
    "best_e1rm": 60.0,
@@ -13215,19 +13338,6 @@
     "w": 30.0,
     "reps": 12,
     "date": "2026-09-17"
-   }
-  },
-  {
-   "name": "Standing Calf Raise (Machine)",
-   "sets": 8,
-   "best_e1rm": 80.0,
-   "group": "calves",
-   "first": "2026-09-05",
-   "last": "2026-11-11",
-   "last_top": {
-    "w": 60.0,
-    "reps": 10,
-    "date": "2026-11-11"
    }
   },
   {
@@ -13475,6 +13585,19 @@
     "w": 40.0,
     "reps": 12,
     "date": "2026-06-07"
+   }
+  },
+  {
+   "name": "Split Squat (Dumbbell)",
+   "sets": 5,
+   "best_e1rm": 80.0,
+   "group": "quads",
+   "first": "2026-10-29",
+   "last": "2026-12-03",
+   "last_top": {
+    "w": 60.0,
+    "reps": 10,
+    "date": "2026-12-03"
    }
   },
   {
@@ -13839,19 +13962,6 @@
     "w": 90.0,
     "reps": 12,
     "date": "2026-07-10"
-   }
-  },
-  {
-   "name": "Split Squat (Dumbbell)",
-   "sets": 3,
-   "best_e1rm": 33.3,
-   "group": "quads",
-   "first": "2026-10-29",
-   "last": "2026-11-11",
-   "last_top": {
-    "w": 25.0,
-    "reps": 10,
-    "date": "2026-11-11"
    }
   },
   {

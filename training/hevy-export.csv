@@ -1,4 +1,16 @@
 "title","start_time","end_time","description","exercise_title","superset_id","exercise_notes","set_index","set_type","weight_kg","reps","distance_km","duration_seconds","rpe"
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Squat (Barbell)",,"",0,"normal",90,5,,,6
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Squat (Barbell)",,"",1,"normal",90,5,,,7
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Squat (Barbell)",,"",2,"normal",90,5,,,7
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Squat (Barbell)",,"",3,"warmup",50,6,,,
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Squat (Barbell)",,"",4,"warmup",70,5,,,
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Single Leg Romanian Deadlift (Dumbbell)",,"",0,"normal",100,10,,,
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Split Squat (Dumbbell)",,"bad idea",0,"normal",60,10,,,
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Split Squat (Dumbbell)",,"bad idea",1,"normal",60,10,,,
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Standing Calf Raise (Machine)",,"",0,"normal",60,12,,,
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Standing Calf Raise (Machine)",,"",1,"normal",60,12,,,
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Hanging Knee Raise",,"bar behind back",0,"normal",,15,,,
+"leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Hanging Knee Raise",,"bar behind back",1,"normal",,14,,,
 "upper","1 Dec 2026, 12:25","1 Dec 2026, 13:25","","Bench Press (Barbell)",,"",0,"warmup",50,10,,,
 "upper","1 Dec 2026, 12:25","1 Dec 2026, 13:25","","Bench Press (Barbell)",,"",1,"warmup",70,5,,,
 "upper","1 Dec 2026, 12:25","1 Dec 2026, 13:25","","Bench Press (Barbell)",,"",2,"normal",75,6,,,

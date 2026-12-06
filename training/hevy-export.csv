@@ -1,4 +1,34 @@
 "title","start_time","end_time","description","exercise_title","superset_id","exercise_notes","set_index","set_type","weight_kg","reps","distance_km","duration_seconds","rpe"
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Lat Pulldown (Cable)",,"no straps, tempo reps",0,"normal",70,13,,,7.5
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Lat Pulldown (Cable)",,"no straps, tempo reps",1,"normal",70,11,,,9
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Bench Press (Barbell)",,"never bench the night after a semi long run
+
+tempo",0,"warmup",50,10,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Bench Press (Barbell)",,"never bench the night after a semi long run
+
+tempo",1,"warmup",70,5,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Bench Press (Barbell)",,"never bench the night after a semi long run
+
+tempo",2,"normal",80,4,,,8.5
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Bench Press (Barbell)",,"never bench the night after a semi long run
+
+tempo",3,"normal",70,8,,,8.5
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Bench Press (Barbell)",,"never bench the night after a semi long run
+
+tempo",4,"normal",65,8,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Bench Press (Barbell)",,"never bench the night after a semi long run
+
+tempo",5,"normal",65,8,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Bench Press - Close Grip (Barbell)",,"",0,"normal",60,12,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Bench Press - Close Grip (Barbell)",,"",1,"normal",60,10,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Seated Cable Row - Bar Wide Grip",,"paused",0,"normal",65,12,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Seated Cable Row - Bar Wide Grip",,"paused",1,"normal",65,13,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Seated Lateral Raise (Dumbbell)",,"",0,"normal",25,14,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Seated Lateral Raise (Dumbbell)",,"",1,"normal",25,12,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Overhead Triceps Extension (Cable)",,"single arm",0,"normal",50,12,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Overhead Triceps Extension (Cable)",,"single arm",1,"normal",50,10,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Seated Incline Curl (Dumbbell)",,"paused",0,"normal",25,12,,,
+"upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Seated Incline Curl (Dumbbell)",,"paused",1,"normal",25,12,,,
 "leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Squat (Barbell)",,"",0,"normal",90,5,,,6
 "leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Squat (Barbell)",,"",1,"normal",90,5,,,7
 "leg day","3 Dec 2026, 18:58","3 Dec 2026, 19:33","no hams, tweaked something on the right","Squat (Barbell)",,"",2,"normal",90,5,,,7

@@ -1,4 +1,22 @@
 "title","start_time","end_time","description","exercise_title","superset_id","exercise_notes","set_index","set_type","weight_kg","reps","distance_km","duration_seconds","rpe"
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Squat (Barbell)",,"",0,"normal",80,5,,,6
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Squat (Barbell)",,"",1,"normal",80,5,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Bench Press (Barbell)",,"",0,"warmup",50,10,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Bench Press (Barbell)",,"",1,"warmup",70,4,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Bench Press (Barbell)",,"",2,"normal",80,4,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Bench Press (Barbell)",,"",3,"normal",70,8,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Bench Press (Barbell)",,"",4,"normal",70,8,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Bench Press (Barbell)",,"",5,"normal",70,5,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Lat Pulldown (Cable)",,"",0,"normal",75,12,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Lat Pulldown (Cable)",,"",1,"normal",75,10,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Overhead Triceps Extension (Cable)",,"",0,"normal",50,12,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Overhead Triceps Extension (Cable)",,"",1,"normal",50,11,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Seated Incline Curl (Dumbbell)",,"",0,"normal",30,10,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Seated Incline Curl (Dumbbell)",,"",1,"normal",30,10,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Hanging Knee Raise",,"",0,"normal",,16,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Hanging Knee Raise",,"",1,"normal",,14,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Standing Calf Raise (Machine)",,"",0,"normal",60,14,,,
+"mix","9 Dec 2026, 18:29","9 Dec 2026, 19:11","","Standing Calf Raise (Machine)",,"",1,"normal",65,11,,,
 "upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Lat Pulldown (Cable)",,"no straps, tempo reps",0,"normal",70,13,,,7.5
 "upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Lat Pulldown (Cable)",,"no straps, tempo reps",1,"normal",70,11,,,9
 "upper","6 Dec 2026, 11:11","6 Dec 2026, 12:00","","Bench Press (Barbell)",,"never bench the night after a semi long run

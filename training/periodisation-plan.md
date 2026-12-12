@@ -17,7 +17,7 @@ Tag count: STRONG 15, MODERATE 23, ASSUMPTION 9, PRACTITIONER 5 (of 52 elements)
 
 | Phase | Dates (age) | Primary | Maintained | Body comp |
 |---|---|---|---|---|
-| 1. Foundation | Oct 2026 - Nov 2027 (22-23) | Aerobic base, Bangalore HM, Goa 70.3 | Bench 100 attempt; heavy lower 2x/wk | Small cut, lean bulk, cut to 75-77, hold |
+| 1. Foundation | Oct 2026 - Nov 2027 (22-23) | Aerobic base, Bangalore HM, Goa 70.3 | Bench 100 attempt; heavy lower 2x/wk | Maintenance, recomp at ~82.5, cut to 76-77, hold |
 | 2. Strength year | Dec 2027 - Nov 2028 (23-24) | Lifting toward Advanced; sprint baseline | Running 30-40 km/wk + 1 speed session | Bulk to ~80, cut to 77 |
 | 3. Speed window | Dec 2028 - Nov 2031 (24-27) | Mile / 5K / 400 / 100 m | Heavy lifting 2x/wk; long run | 75-77 kg @ 10-12% |
 | 4. Road + 70.3 | Dec 2031 - Nov 2033 (27-29) | HM sub-1:25, marathon sub-3:00-3:10, 70.3 ~sub-4:35 | Winter strength block | Race peaks 74-76 @ 9-11% |
@@ -134,8 +134,8 @@ Specific sprint training improves times by about 3.2% per intervention, non-spec
 | Meso | Dates | Focus | Weekly shape | Nutrition | Targets (likely / reach) |
 |---|---|---|---|---|---|
 | 1.1 | Oct 6 - Dec 20 2026 | Namma 10K, mile TT, Bangalore HM | Garmin Coach runs T/Th/Sa/Su; lift M/W/F; swim Mon/Wed AM + weekend | Maintenance; gentle cut 0.3-0.5%/wk once sleep >=7 h | NICE 10K 56:00-57:30 / sub-56; mile 7:15-7:30 / sub-7:10; HM 2:02-2:06 / sub-2:00; squat e1RM 120 / 125; deadlift 148 / 155 |
-| 1.2 | Dec 21 - Feb 14 | Bench 1RM test (Feb 8-14) | Lift 4x (bench heavy + volume); run 3x easy + strides; swim 2x | Lean bulk +0.25-0.4%/wk | Bench 98-100 / 102.5; squat 125-130 / 135; deadlift 150-155 / 160 |
-| 1.3 | Feb 15 - Apr 25 | Cut; start cycling; rebuild running | Run 3-4x (30-45 km); bike 2-3x Z2; swim 2-3x; lift 2x | Cut 0.5-0.7%/wk to 76-77 kg | 5K 23:00-24:00 / sub-22:40; first timed 100 m + 30 m fly |
+| 1.2 | Dec 21 - Feb 14 | Bench 1RM test (Feb 8-14); aerobic base; heavy legs | Lift 4x (Mon Lower+power bench, Tue Upper A, Thu Upper C+deadlift, Fri Upper B); run 3x easy by time (Tue, Thu hill strides, Sat long 60-75 min); incline walk or swim 2-3x | Recomp at maintenance, weekly avg 82-83 kg (changed Dec 12 from lean bulk) | Bench 97.5-100 / 102.5; squat 125-130 / 135; deadlift 150-155 / 160 |
+| 1.3 | Feb 15 - Apr 25 | Cut; start cycling; rebuild running | Run 3-4x (30-45 km) with 1 high-end aerobic session; bike 2-3x Z2; swim 2-3x; lift 2x (heavy maintenance + power); incline walk 3-4x | Cut 0.5-0.7%/wk to 76-77 kg | 5K 23:00-24:00 / sub-22:40; first timed 100 m + 30 m fly |
 | 1.4 | Apr 26 - Jul 31 | 70.3 base | Swim 3, bike 3 (long ride to 3 h), run 4 (40-55 km), lift 2; 3:1 loading | Maintenance; carbs to load | Optional Olympic tri 2:40-2:55 |
 | 1.5 | Aug 1 - Goa 70.3 | 70.3 build, bricks, heat, taper | Swim 3, bike 3, run 3-4, lift 1-2; 2-wk taper | Maintenance at 75-77; race fuel 60-90 g/h | Goa 70.3 5:50-6:20 / sub-5:35 |
 
@@ -195,21 +195,37 @@ In a controlled deficit, 5.5 h vs 8.5 h of sleep meant 55% less fat lost and 60%
 
 Hypertrophy rises with weekly sets (~0.37% per added set; >=10 sets/week is the practical benchmark) [25], and both size and strength increase with volume, with strength showing stronger diminishing returns and benefiting from frequency [26]. Your current 2 sets/exercise is below that for pressing muscles [61]. The heavy weeks before the test follow the specificity principle; their exact structure is practitioner convention.
 
-### Lean bulk during the bench block
+### Recomp at maintenance during the bench block (changed Dec 12 2026)
 
-**Plan:** +0.25-0.4% bodyweight/week (to ~79-80 kg).
+**Plan:** Eat at maintenance, scaled to each day's load (about 2,900 kcal/day on average, more on heavy upper and long-run days); protein 150-180 g/day; weekly average weight 82-83 kg. Above 83.5 kg: trim ~200 kcal/day. Mid-January bench check: if e1RM is not heading toward ~95, add 200-300 kcal on upper days until the test.
 
-**Evidence: MODERATE** · Sources: [27], [30]
+**Evidence: ASSUMPTION** · Sources: [27], [30], [28], [61]
 
-A 10-20% surplus gaining about 0.25-0.5% of bodyweight per week is the recommended rate for novice-intermediate lifters to limit fat gain [27]. Protein near 1.6 g/kg is the point beyond which extra protein adds little muscle [30].
+The original lean bulk (+0.25-0.4%/week) assumed a start near 78 kg. You are at ~82.5 kg on Dec 12 2026, so a bulk would finish near 84-85 kg and the cut to 76-77 by Apr 25 would need ~0.85-1%/week, faster than the 0.5-0.7% ceiling that protects lean mass [28]. From 82.5 the cut needs ~0.6-0.7%/week. A surplus adds a little to strength gains in intermediates [27], but much of the bench dip (e1RM 96 -> ~91) coincided with under-eating on run days [61], so consistent maintenance intake is itself an upgrade. Protein near 1.6 g/kg is where extra protein stops adding muscle [30].
 
-### Bench target 98-100 likely, 102.5 reach
+### Aerobic base in the bench block: easy running by time, plus walking
+
+**Plan:** Run 3x/week, all easy and planned by time (35-50 min; Sat long 60-75 min), strides on one run and hill strides (10-15 s up, walk down) on another. Add 2-3 incline walks (30-45 min, 8-12% at 4.5-5.5 km/h, HR 125-145, no handrails; build incline over 2-3 weeks for the calves/Achilles), after lifting or on non-run days. All runs in the morning, so no bench follows an evening run.
+
+**Evidence: MODERATE** · Sources: [3], [64], [65]
+
+For amateurs the aerobic system is the slow-building weak link: accumulate easy volume gradually, add strides and hill strides for running skill, and add intensity one step at a time (progression finish, then aerobic fartlek, then tempo) [64]. Running interfered with strength gains more than cycling in concurrent training [3]; low-intensity walking is likely to interfere least (not directly studied). Reduced training keeps aerobic fitness for weeks to months if frequency and some intensity are kept [65], so 3 runs/week holds the HM base.
+
+### Leg work: heavy strength now, power and plyos later
+
+**Plan:** Dec 21 - Feb 14 (heavy strength): Mon Lower = lunge matrix + goblet squat warm-up, back squat 4x3-5 @ RPE 7-8 (start 95x5x3), heavy DB step-up 2x5/leg, standing calf raise 3x8 heavy, tibialis raise 2x15, then power bench 6x3. Thu = deadlift 3x3 @ RPE 7-8 before Upper C, farmer carry 2x30-40 m to finish. Never to failure, long rests, each session <=1 h. Feb 15 - Apr 25 (cut): squat and deadlift at 3x3 same load (maintenance), add power first in the session (jump squat or box jump 4x3, reactive step-up 3x4/leg) and plyos after a run (wk 1-2 box drops, wk 3-4 pogo hops and skipping, then short reactive hops). Apr 26 onward (70.3 base): heavy maintenance 1x/week plus plyos; no strength-endurance circuits (the event supplies that).
+
+**Evidence: MODERATE** · Sources: [5], [6], [66]
+
+Heavy (>=80% 1RM) lower-body strength has the best running-economy evidence [5][6]. Magness frames strength for runners as "stay tall when tired": add what running lacks, so heavy low-rep lifting and power rather than high-rep work; lift heavy during the aerobic base while running intensity is low, then move to power/plyos and maintenance as running gets harder [66]. Session order and doses are practitioner convention.
+
+### Bench target 97.5-100 likely, 102.5 reach
 
 **Plan:** Feb 2027 1RM test.
 
 **Evidence: ASSUMPTION** · Sources: [14], [61]
 
-From an e1RM of 96 (70x11, Oct 14 2026) [61], 98-100 by the Feb test needs +2-4% from eight weeks of surplus and higher volume, consistent with typical intermediate gains [14]. 102.5 needs about +7%, faster than powerlifters' yearly average [14] and plausible only if the surplus and sleep both go well. A tested single usually lands a little below a high-rep e1RM.
+From an e1RM of 96 (70x11, Oct 14 2026) [61], 98-100 by the Feb test needs +2-4% from eight weeks of higher volume, consistent with typical intermediate gains [14]. From the Dec 2026 e1RM of ~91, 100 is ~+10%: with recomp instead of a surplus, 97.5-100 is the realistic range. 102.5 needs about +7%, faster than powerlifters' yearly average [14] and plausible only if the surplus and sleep both go well. A tested single usually lands a little below a high-rep e1RM.
 
 ### Cut at 0.5-0.7%/week after the bench test
 
@@ -446,7 +462,7 @@ The course is a 3.8 km fjord swim (as cold as 10 C), 180 km bike with over 3,000
 |---|---|---|---|
 | Now (Oct 2026) | 79-80 | ~16-18% (BIA) | - |
 | Dec 20 2026 | 77.5-78 | ~15% | small cut |
-| Feb 2027 | 79-80 | ~15-16% | lean bulk |
+| Feb 2027 | 82-83 | ~15-16% | recomp |
 | Apr - Nov 2027 | 75.5-77 | 12-13% | cut, then hold |
 | Mar 2028 | ~80 | 13-15% | bulk |
 | Nov 2028 - 2031 | 75-77 | 10-12% | home weight |
@@ -584,3 +600,6 @@ ASSUMPTION: the ladder is the VDOT and strength trajectories in section B conver
 61. Project data: Garmin Connect (VO2max 38.9 -> 46.0 Jul-Oct 2026; LTHR 181; tempo 4x5 min @ 5:35-5:40) and Hevy log (bench e1RM 84-96 kg since Mar 2026; Oct 15 2026 tests: squat 100x2 and deadlift 130x2 @ RPE 8.5, e1RM 107 / 139). Athlete-reported previous bests from powerlifting 2-3 years earlier: squat ~125, deadlift ~145. training/worklog.md
 62. Staron RS et al. 1991. Strength and skeletal muscle adaptations in heavy-resistance-trained women after detraining and retraining. J Appl Physiol 70(2). https://doi.org/10.1152/jappl.1991.70.2.631
 63. Psilander N et al. 2019. Effects of training, detraining, and retraining on strength, hypertrophy, and myonuclear number in human skeletal muscle. J Appl Physiol. https://doi.org/10.1152/japplphysiol.00917.2018
+64. Magness S. 2026. Don't Skip Steps: The Beginner's Guide to Running (video). https://www.youtube.com/watch?v=yh-D9QeT73k
+65. Mujika I, Padilla S. 2000. Detraining: loss of training-induced physiological and performance adaptations. Part I/II. Sports Med 30(2-3). https://doi.org/10.2165/00007256-200030020-00002
+66. Magness S. 2026. Strength Training for Runners: A Practical Guide (video). https://www.youtube.com/watch?v=e9Gd8-UdhYc

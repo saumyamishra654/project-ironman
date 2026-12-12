@@ -55,7 +55,21 @@ Weekly volume: about 14 bench sets (6 of them light power sets) and about 10 pul
 
 ---
 
-## Phase B: Dec 21 – Feb 14 (Meso 1.2 bench block, lean bulk, lift 4×)
+## Phase B: Dec 21 – Feb 14 (Meso 1.2 bench block, recomp at maintenance, lift 4×)
+
+> **Updated Dec 12 2026.** Lean bulk replaced by recomp at ~82.5 kg (see `periodisation-plan.md`, section C). Leg work follows Magness's strength-for-runners video: heavy, low-rep, never to failure. Weekly layout:
+>
+> | Day | AM | PM |
+> |---|---|---|
+> | Mon | – | **Lower + power bench:** lunge matrix + goblet squat warm-up · back squat 4×3–5 @ RPE 7–8 (start 95×5×3) · heavy DB step-up 2×5/leg · standing calf raise 3×8 · tib raise 2×15 · bench power 6×3 → optional walk 30′ |
+> | Tue | Easy run 35–40′ | Upper A |
+> | Wed | Swim *or* incline walk 45′ | – |
+> | Thu | Easy run 40′ + hill strides | **Deadlift 3×3 @ RPE 7–8** → Upper C → farmer carry 2×30–40 m |
+> | Fri | – | Upper B |
+> | Sat | Long easy run 60–75′ (by time) | – |
+> | Sun | Swim *or* incline walk 45′ | rest |
+>
+> At maintenance, keep the 4×8 back-offs and 5×5 strength day below, but if reps fall two weeks running, drop to 3×8 and 4×5. Mid-January check: e1RM not heading toward ~95 → +200–300 kcal on upper days. Bench target now 97.5–100 likely, 102.5+ reach (from e1RM ~91 in Dec).
 
 The periodisation plan sets the frame: **5 weeks of volume → 2 weeks of heavy singles/doubles → test week.** The 4th lift day is an extra upper volume day.
 
@@ -65,7 +79,7 @@ The periodisation plan sets the frame: **5 weeks of volume → 2 weeks of heavy 
 | **6–7** · Jan 25 – Feb 7 | Power 4×2 (~65%) | Work up to **1×1 at RPE 8 → 8.5–9** → 3×3 at ~85% | Volume cut by about half | Weighted pull-up **3RM** work → bench **4×2 at ~88–90%** |
 | **8** · Feb 8–14, test | Power 3×2, light | **Test day** (or Wed): warm-up → 92.5 → 97.5 → **100**, then 102.5–105 if 100 moves well (take 97.5 → 100 if the opener is RPE 9+) | Off | Weighted pull-up 3RM test + BW max reps |
 
-Rules carry over from Phase A, with two changes: back-offs go to 4×8 and the strength day to 5×5 while the surplus supports it.
+Rules carry over from Phase A, with two changes: back-offs go to 4×8 and the strength day to 5×5 (see the recomp caveat above).
 
 **Targets:** bench **100 likely, 102.5–105 reach**. That's up from the periodisation plan's 95–97.5 / 100, which assumed an e1RM of ~91; it now matches the 100 floor / 105 reach in `CLAUDE.md`. Weighted pull-up **+20–22.5×5** (added-load 1RM about +33–36). Bodyweight max **18–20**.
 

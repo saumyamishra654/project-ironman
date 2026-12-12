@@ -5,7 +5,7 @@
   "block_name": "Block 1 — HIM Base → Build",
   "block_start": "2026-08-10",
   "block_weeks": 12,
-  "updated": "2026-10-29",
+  "updated": "2026-12-12",
   "note": "Procam Slam cancelled Aug 2026. Training now serves the Goa 70.3 half-ironman; Bangalore HM (Dec 20 — moved from Dec 13) is the near-term target. Run and swim are equal priorities; no running past 21k. Old 48-week Procam plan archived in database.json."
  },
  "bloodwork": {
@@ -289,7 +289,7 @@
    "note": "Race-pace long-run segments, LT cruise work, long continuous swims."
   }
  ],
- "next_phase_note": "After wk 12 (Oct 26): a ~4-week HM sharpen phase (Nov 2 – Dec 20) into the Bangalore HM (date moved from Dec 13). Bike folds in as 1 Z2 session/week from Phase C as HIM prep. Built closer to the date.",
+ "next_phase_note": "After the Bangalore HM (Dec 20): Meso 1.2 bench block Dec 21 – Feb 14, recomp at maintenance (~82–83 kg, changed Dec 12 from lean bulk). Lift 4× (Mon Lower + power bench, Tue Upper A, Thu deadlift + Upper C, Fri Upper B); run 3× easy by time with strides/hill strides, Sat long 60–75′; 2–3 incline walks or swims. Bench test Feb 8–14, then cut Feb 15 – Apr 25 to 76–77.",
  "block": [
   {
    "week": 1,

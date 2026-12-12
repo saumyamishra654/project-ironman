@@ -69,7 +69,7 @@ Weekly volume: about 14 bench sets (6 of them light power sets) and about 10 pul
 > | Sat | Long easy run 60–75′ (by time) | – |
 > | Sun | Swim *or* incline walk 45′ | rest |
 >
-> At maintenance, keep the 4×8 back-offs and 5×5 strength day below, but if reps fall two weeks running, drop to 3×8 and 4×5. Mid-January check: e1RM not heading toward ~95 → +200–300 kcal on upper days. Bench target now 97.5–100 likely, 102.5+ reach (from e1RM ~91 in Dec).
+> At maintenance, keep the 4×8 back-offs and 5×5 strength day below, but if reps fall two weeks running, drop to 3×8 and 4×5. Mid-January check: e1RM not heading toward ~95 → +200–300 kcal on upper days. Bench target now 95–100 likely, 105 reach (5 kg steps only) (from e1RM ~91 in Dec).
 
 The periodisation plan sets the frame: **5 weeks of volume → 2 weeks of heavy singles/doubles → test week.** The 4th lift day is an extra upper volume day.
 

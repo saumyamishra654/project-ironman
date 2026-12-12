@@ -509,6 +509,101 @@
   /* ============================================================
      Multi-page components
      ============================================================ */
+  /* ---- Phase review + next phase (plan page) ---- */
+  function statGrid(items) {
+    var grid = el("div", { class: "grid-metrics" });
+    items.forEach(function(m) {
+      var card = el("div", { class: "metric", style: "--sport:var(--" + (m.sport || "accent") + ")" });
+      card.appendChild(el("div", { class: "ml" }, [ el("span", { class: "dot" }), m.label ]));
+      card.appendChild(el("div", { class: "mv" }, [ m.value, m.unit ? el("span", { class: "u", text: m.unit }) : null ]));
+      if (m.note) card.appendChild(el("div", { class: "mn", text: m.note }));
+      grid.appendChild(card);
+    });
+    return grid;
+  }
+  function bulletCard(title, items, cls) {
+    var c = el("div", { class: "pr-card " + (cls || "") });
+    c.appendChild(el("h3", { text: title }));
+    var ul = el("ul");
+    items.forEach(function(t) { ul.appendChild(el("li", { text: t })); });
+    c.appendChild(ul);
+    return c;
+  }
+  function simpleTable(head, rows) {
+    var wrap = el("div", { class: "table-wrap" });
+    var t = el("table");
+    t.appendChild(el("thead", {}, [ el("tr", {}, head.map(function(h) { return el("th", { text: h }); })) ]));
+    var tb = el("tbody");
+    rows.forEach(function(r) {
+      var tr = el("tr", r.cls ? { class: r.cls } : {});
+      r.cells.forEach(function(c, i) { tr.appendChild(el("td", i === 0 ? {} : { text: c }, i === 0 ? [ el("strong", { text: c }) ] : null)); });
+      tb.appendChild(tr);
+    });
+    t.appendChild(tb); wrap.appendChild(t);
+    return wrap;
+  }
+
+  function renderPhaseReview(data) {
+    var R = data.phase1_review; if (!R) return null;
+    var sec = el("div", { class: "section" });
+    sec.appendChild(h2(R.title));
+    sec.appendChild(el("div", { class: "pr-sub", text: R.subtitle }));
+    sec.appendChild(el("p", { class: "pr-summary", text: R.summary }));
+    sec.appendChild(statGrid(R.stats));
+    var tl = el("div", { class: "pr-timeline" });
+    R.timeline.forEach(function(t) {
+      tl.appendChild(el("div", { class: "pr-tl" }, [ el("span", { class: "pr-tld", text: t.date }), el("span", { text: t.text }) ]));
+    });
+    var det = el("details", { class: "pr-details" });
+    det.appendChild(el("summary", { text: "Timeline · " + R.timeline.length + " moments" }));
+    det.appendChild(tl);
+    sec.appendChild(det);
+    var cards = el("div", { class: "pr-cards" });
+    cards.appendChild(bulletCard("What went well", R.went_well, "good"));
+    cards.appendChild(bulletCard("What didn't", R.went_badly, "bad"));
+    cards.appendChild(bulletCard("Lessons carried forward", R.lessons, "lesson"));
+    sec.appendChild(cards);
+    return sec;
+  }
+
+  function renderNextPhase(data) {
+    var P = data.phase2; if (!P) return null;
+    var sec = el("div", { class: "section" });
+    sec.appendChild(h2(P.title));
+    sec.appendChild(el("div", { class: "pr-sub", text: P.dates }));
+    sec.appendChild(el("p", { class: "pr-summary", text: P.summary }));
+    sec.appendChild(statGrid(P.goals));
+    var cards = el("div", { class: "pr-cards" });
+    cards.appendChild(bulletCard("Principles", P.principles, "lesson"));
+    cards.appendChild(bulletCard("Nutrition (recomp)", P.nutrition, "good"));
+    sec.appendChild(cards);
+
+    sec.appendChild(el("h3", { class: "pr-h3", text: "Weekly template" }));
+    sec.appendChild(simpleTable(["Day", "AM", "PM"], P.week.map(function(w) { return { cells: [w.day, w.am, w.pm] }; })));
+    sec.appendChild(el("div", { class: "callout", text: P.week_rules }));
+
+    sec.appendChild(el("h3", { class: "pr-h3", text: "Leg days (heavy, never to failure)" }));
+    var lc = el("div", { class: "pr-cards" });
+    P.leg_days.forEach(function(d) { lc.appendChild(bulletCard(d.name, d.items, "")); });
+    lc.appendChild(bulletCard("Incline walking", [P.walk], ""));
+    sec.appendChild(lc);
+
+    sec.appendChild(el("h3", { class: "pr-h3", text: "Week by week" }));
+    sec.appendChild(simpleTable(["Wk", "Dates", "Focus", "Runs", "Legs", "Bench", "Walks"], P.weeks.map(function(w) {
+      return { cls: w.focus.indexOf("TEST") !== -1 ? "deload" : "", cells: ["W" + w.wk, w.dates, w.focus, w.run, w.legs, w.bench, w.walks] };
+    })));
+
+    sec.appendChild(el("h3", { class: "pr-h3", text: "Checkpoints" }));
+    sec.appendChild(simpleTable(["When", "What"], P.checkpoints.map(function(c) { return { cells: [c.when, c.what] }; })));
+
+    sec.appendChild(el("h3", { class: "pr-h3", text: "After the bench test" }));
+    var ac = el("div", { class: "pr-cards" });
+    P.after.forEach(function(a) { ac.appendChild(bulletCard(a.name, [a.text], "")); });
+    sec.appendChild(ac);
+    sec.appendChild(el("div", { class: "pr-src", text: "Sources: " + P.sources }));
+    return sec;
+  }
+
   function renderNav(active) {
     var items = [
       { id: "dashboard", label: "Dashboard", href: "index.html" },
@@ -1126,6 +1221,11 @@
     var app = document.getElementById("app");
 
     if (PAGE === "plan") {
+      var npSec = renderNextPhase(data);
+      var prSec = renderPhaseReview(data);
+      if (prSec) app.appendChild(prSec);
+      if (npSec) app.appendChild(npSec);
+      if (prSec || npSec) app.appendChild(el("div", { class: "pr-archive", text: "Archive · Phase 1 block plan (Aug 10 – Oct 31) and reference" }));
       app.appendChild(renderBlock(data, wk));
       var strSec = renderStrength(data);
       if (strSec) app.appendChild(strSec);

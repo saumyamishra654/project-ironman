@@ -134,7 +134,7 @@ Specific sprint training improves times by about 3.2% per intervention, non-spec
 | Meso | Dates | Focus | Weekly shape | Nutrition | Targets (likely / reach) |
 |---|---|---|---|---|---|
 | 1.1 | Oct 6 - Dec 20 2026 | Namma 10K, mile TT, Bangalore HM | Garmin Coach runs T/Th/Sa/Su; lift M/W/F; swim Mon/Wed AM + weekend | Maintenance; gentle cut 0.3-0.5%/wk once sleep >=7 h | NICE 10K 56:00-57:30 / sub-56; mile 7:15-7:30 / sub-7:10; HM 2:02-2:06 / sub-2:00; squat e1RM 120 / 125; deadlift 148 / 155 |
-| 1.2 | Dec 21 - Feb 14 | Bench 1RM test (Feb 8-14); aerobic base; heavy legs | Lift 4x (Mon Lower+power bench, Tue Upper A, Thu Upper C+deadlift, Fri Upper B); run 3x easy by time (Tue, Thu hill strides, Sat long 60-75 min); incline walk or swim 2-3x | Recomp at maintenance, weekly avg 82-83 kg (changed Dec 12 from lean bulk) | Bench 97.5-100 / 102.5; squat 125-130 / 135; deadlift 150-155 / 160 |
+| 1.2 | Dec 21 - Feb 14 | Bench 1RM test (Feb 8-14); aerobic base; heavy legs | Lift 4x (Mon Lower+power bench, Tue Upper A, Thu Upper C+deadlift, Fri Upper B); run 3x easy by time (Tue, Thu hill strides, Sat long 60-75 min); incline walk or swim 2-3x | Recomp at maintenance, weekly avg 82-83 kg (changed Dec 12 from lean bulk) | Bench 95-100 / 105; squat 125-130 / 135; deadlift 150-155 / 160 |
 | 1.3 | Feb 15 - Apr 25 | Cut; start cycling; rebuild running | Run 3-4x (30-45 km) with 1 high-end aerobic session; bike 2-3x Z2; swim 2-3x; lift 2x (heavy maintenance + power); incline walk 3-4x | Cut 0.5-0.7%/wk to 76-77 kg | 5K 23:00-24:00 / sub-22:40; first timed 100 m + 30 m fly |
 | 1.4 | Apr 26 - Jul 31 | 70.3 base | Swim 3, bike 3 (long ride to 3 h), run 4 (40-55 km), lift 2; 3:1 loading | Maintenance; carbs to load | Optional Olympic tri 2:40-2:55 |
 | 1.5 | Aug 1 - Goa 70.3 | 70.3 build, bricks, heat, taper | Swim 3, bike 3, run 3-4, lift 1-2; 2-wk taper | Maintenance at 75-77; race fuel 60-90 g/h | Goa 70.3 5:50-6:20 / sub-5:35 |
@@ -219,13 +219,13 @@ For amateurs the aerobic system is the slow-building weak link: accumulate easy 
 
 Heavy (>=80% 1RM) lower-body strength has the best running-economy evidence [5][6]. Magness frames strength for runners as "stay tall when tired": add what running lacks, so heavy low-rep lifting and power rather than high-rep work; lift heavy during the aerobic base while running intensity is low, then move to power/plyos and maintenance as running gets harder [66]. Session order and doses are practitioner convention.
 
-### Bench target 97.5-100 likely, 102.5 reach
+### Bench target 95-100 likely, 105 reach
 
 **Plan:** Feb 2027 1RM test.
 
 **Evidence: ASSUMPTION** · Sources: [14], [61]
 
-From an e1RM of 96 (70x11, Oct 14 2026) [61], 98-100 by the Feb test needs +2-4% from eight weeks of higher volume, consistent with typical intermediate gains [14]. From the Dec 2026 e1RM of ~91, 100 is ~+10%: with recomp instead of a surplus, 97.5-100 is the realistic range. 102.5 needs about +7%, faster than powerlifters' yearly average [14] and plausible only if the surplus and sleep both go well. A tested single usually lands a little below a high-rep e1RM.
+From an e1RM of 96 (70x11, Oct 14 2026) [61], 98-100 by the Feb test needs +2-4% from eight weeks of higher volume, consistent with typical intermediate gains [14]. From the Dec 2026 e1RM of ~91, 100 is ~+10%: with recomp instead of a surplus, 95-100 is the realistic range (loads move in 5 kg steps). 102.5 needs about +7%, faster than powerlifters' yearly average [14] and plausible only if the surplus and sleep both go well. A tested single usually lands a little below a high-rep e1RM.
 
 ### Cut at 0.5-0.7%/week after the bench test
 

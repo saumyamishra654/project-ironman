@@ -3043,5 +3043,385 @@
    "Quick cadence, light feet — shorter stride protects the patellar tendon",
    "Easy = 'hip to lip' arm swing · Sprint/finish = aggressive 'cheek to pocket'"
   ]
+ },
+ "phase1_review": {
+  "title": "Phase 1 review · Aug 10 – Dec 20 2026",
+  "subtitle": "HIM base → Bangalore HM · data to Dec 12 (race on Dec 20 still to come)",
+  "summary": "Phase 1 turned a runner who had never gone past 14.6 km into one who holds 19 km with the last 5 at HM pace, while lifting 2–3× a week and keeping bench near its best. VO₂max went from 38.9 (Jul) to 46–48, and Garmin's HM prediction from 2:30:51 (Aug) to 2:12:22. The big misses were swimming (dropped after Oct 25), sleep before races, and pacing work off Garmin's wrong threshold pace. The bench stayed roughly flat (91 → 96 peak → 91) because run days were under-fuelled.",
+  "stats": [
+   {
+    "sport": "run",
+    "label": "Run volume",
+    "value": "357",
+    "unit": "km",
+    "note": "~58 runs, Aug 10 – Dec 12 · Aug 80 · Sep 87 · Oct 57 · Nov 83 · Dec (12 d) 49"
+   },
+   {
+    "sport": "run",
+    "label": "Longest run",
+    "value": "19.0",
+    "unit": "km",
+    "note": "Dec 6: 14 easy + 5 @ HM pace (was 14.6 km max before Aug)"
+   },
+   {
+    "sport": "run",
+    "label": "VO₂max",
+    "value": "46.4",
+    "note": "38.9 on Jul 8 → peak 48.0 (Nov 10)"
+   },
+   {
+    "sport": "run",
+    "label": "HM prediction",
+    "value": "2:12",
+    "note": "Garmin 2:12:22 (Dec 12); was 2:30:51 in Aug"
+   },
+   {
+    "sport": "strength",
+    "label": "Bench e1RM",
+    "value": "90.7",
+    "unit": "kg",
+    "note": "peak 95.7 (70×11, Oct 14); heaviest single 85×1 (Oct 22)"
+   },
+   {
+    "sport": "strength",
+    "label": "Squat e1RM",
+    "value": "105",
+    "unit": "kg",
+    "note": "from 99 (Oct 19 re-intro) · 90×5×3 @ RPE 6–7"
+   },
+   {
+    "sport": "strength",
+    "label": "Deadlift e1RM",
+    "value": "143",
+    "unit": "kg",
+    "note": "130×3 @ RPE 8 (Oct 29)"
+   },
+   {
+    "sport": "strength",
+    "label": "Lift sessions",
+    "value": "39",
+    "note": "P/A/U → U/U/L split (Oct 12); weighted pull-up +15×5"
+   },
+   {
+    "sport": "swim",
+    "label": "Swims",
+    "value": "9",
+    "note": "5 in Aug, 2 in Sep, 2 in Oct · none since Oct 25"
+   },
+   {
+    "sport": "rest",
+    "label": "Weight",
+    "value": "~82.5",
+    "unit": "kg",
+    "note": "79.7 (Sep 1) → 82.5: maintenance + creatine water"
+   }
+  ],
+  "timeline": [
+   {
+    "date": "Aug 10",
+    "text": "Block 1 starts after the Procam Slam is dropped: Goa 70.3 becomes the A-race, Bangalore HM the near-term target."
+   },
+   {
+    "date": "Aug 16–29",
+    "text": "Long runs 17 → 16 → 18 km; HM anchor revised from 7:35 to ~7:00/km off 7:05 @ HR 166 (Aug 23)."
+   },
+   {
+    "date": "Aug 22",
+    "text": "CSS test swim (2.5 km): the high point of the swim block."
+   },
+   {
+    "date": "Sep 2 → 9",
+    "text": "5K TT aborted (legs cooked from new sprints), rebuilt as an HR-governed TT."
+   },
+   {
+    "date": "Sep 28",
+    "text": "Layout change: lift Mon/Wed/Fri, run Tue/Thu/Sat/Sun (Garmin Coach)."
+   },
+   {
+    "date": "Oct 3",
+    "text": "Best tempo of the block: 4×5′ @ 5:35–5:40."
+   },
+   {
+    "date": "Oct 11",
+    "text": "Namma 10K 1:03:28 on 2.6 h sleep: foot cramps from km 4, last 4 km barefoot, cracked toenail."
+   },
+   {
+    "date": "Oct 12–14",
+    "text": "U/U/L split. Bench 70×11 (e1RM 95.7), 9 Hevy PRs in one session."
+   },
+   {
+    "date": "Oct 31",
+    "text": "Garmin Coach dropped; fixed 7-week HM block written by hand (Nov 2 – Dec 20). Own Z2 155–163 (LTHR 182)."
+   },
+   {
+    "date": "Nov 9",
+    "text": "Back after illness; VO₂max peaks at 48.0 the next day."
+   },
+   {
+    "date": "Nov 22",
+    "text": "Long 15k with 5k @ 5:55, which sat at threshold HR (~180). HM target set to 6:15–6:20."
+   },
+   {
+    "date": "Nov 25",
+    "text": "3×10′ at 5:25–5:40 blows up (HR 192): that was 5k pace. Real threshold ~5:50–5:55."
+   },
+   {
+    "date": "Dec 2",
+    "text": "Right medial hamstring recurs in VO₂ 4×1 km; settled by the weekend."
+   },
+   {
+    "date": "Dec 6",
+    "text": "Long 19k (14 easy + 5 @ HM): the key HM rehearsal, done in the evening."
+   },
+   {
+    "date": "Dec 12",
+    "text": "Treadmill 2×12′ @ 9.5 km/h in a hot gym (HR 189–194); first run in carbon plates."
+   },
+   {
+    "date": "Dec 20",
+    "text": "Bangalore HM: target 6:15–6:20/km (~2:12–2:14), HR cap ~172–174."
+   }
+  ],
+  "went_well": [
+   "Long-run durability: 14.6 km lifetime max → 16–19 km routinely, with HM-pace finishes.",
+   "Aerobic engine: VO₂max +7.5 in five months; HM prediction ~18 min faster.",
+   "Lifting survived the run block: 39 sessions, bench e1RM PR (95.7), squat and deadlift back near old bests.",
+   "Fixed hand-written run plan (from Nov 2) was followed more closely than Garmin Coach, with paces and HR set from real sessions.",
+   "Iron deficiency caught (ferritin 27) and treated; potassium scare resolved."
+  ],
+  "went_badly": [
+   "Swimming fell away: 9 swims, none after Oct 25, even though run and swim were meant to be equal priorities.",
+   "Sleep before races: 2.6 h before the 10K cost ~8 min and caused the cramps.",
+   "Threshold pacing used Garmin's LT pace (5:08–5:24): sessions run too fast and VDOT overestimated (37 → re-based to 32.5).",
+   "Under-eating on run days (1,800–2,300 kcal vs 3,000+ burned) flattened bench: 96 → 91.",
+   "Niggles: toe (Oct), ankle (Nov), hamstring (Dec). All short, but each cost a session or two.",
+   "Bike: 2 sessions all phase."
+  ],
+  "lessons": [
+   "Pace quality work from real sessions (threshold ~5:50–5:55, HR cap ~180), never Garmin's LT pace.",
+   "Eat to the day's load, especially on run + lift days.",
+   "No bench the day after a semi-long evening run (80×4 vs 80×5).",
+   "Dinner before 21:00: RHR 62 / HRV 45 vs 70+ / 23 with late meals.",
+   "Hot indoor running inflates HR by 10–20 bpm; judge treadmill sessions by pace."
+  ]
+ },
+ "phase2": {
+  "title": "Phase 2 · Bench block + aerobic base (Meso 1.2)",
+  "dates": "Dec 21 2026 – Feb 14 2027 · 8 weeks",
+  "summary": "Bench 100 is the headline. Underneath it: build the aerobic base with easy running by time plus incline walking, and lift legs heavy while running intensity is low (Magness: heavy strength belongs in the base phase). Nutrition changes from a lean bulk to a recomp at ~82.5 kg so the Feb–Apr cut to 76–77 stays at a safe 0.6–0.7%/wk.",
+  "goals": [
+   {
+    "sport": "strength",
+    "label": "Bench 1RM",
+    "value": "100",
+    "unit": "kg",
+    "note": "test Feb 8–14 · likely 95–100, reach 105"
+   },
+   {
+    "sport": "strength",
+    "label": "Weighted pull-up",
+    "value": "+20",
+    "unit": "×5",
+    "note": "3RM test in week 8 · BW max 18–20"
+   },
+   {
+    "sport": "strength",
+    "label": "Squat / deadlift",
+    "value": "115 / 150",
+    "unit": "e1RM",
+    "note": "realistic from 105 / 143; plan reach 125–130 / 155"
+   },
+   {
+    "sport": "run",
+    "label": "Long run",
+    "value": "75",
+    "unit": "min",
+    "note": "easy, by time · 3 runs/wk, all easy + strides"
+   },
+   {
+    "sport": "rest",
+    "label": "Weight",
+    "value": "82–83",
+    "unit": "kg",
+    "note": "weekly average; recomp at maintenance"
+   }
+  ],
+  "principles": [
+   "Don't skip steps (Magness): easy volume is the weak link. Plan runs by time, increase gradually, strides fast and smooth, never hard.",
+   "Stay tall when tired (Magness): lift heavy and low-rep (3–5 reps, long rests, never to failure), plus calf/tib prep work. High-rep leg work mostly repeats what running already gives.",
+   "Heavy strength goes in the base, while running is easy. Power and plyos come in Phase 1.3.",
+   "Walking is extra aerobic time that barely costs legs or lifting: 2–3 incline walks a week, Z1.",
+   "Bench 3×/wk (Nippard DUP): power Mon, top set + volume Tue, strength Fri; Thu is close-grip / incline volume."
+  ],
+  "week": [
+   {
+    "day": "Mon",
+    "am": "–",
+    "pm": "Lower + power bench (≤60′) → optional walk 30′"
+   },
+   {
+    "day": "Tue",
+    "am": "Easy run 35–45′",
+    "pm": "Upper A: bench top set → 4×8, rows, arms"
+   },
+   {
+    "day": "Wed",
+    "am": "Swim or incline walk 45′ · core 12′",
+    "pm": "–"
+   },
+   {
+    "day": "Thu",
+    "am": "Easy run 40–45′ + hill strides",
+    "pm": "Deadlift 3×3 → Upper C → farmer carry"
+   },
+   {
+    "day": "Fri",
+    "am": "–",
+    "pm": "Upper B: weighted pull-up → bench 5×5 → OHP"
+   },
+   {
+    "day": "Sat",
+    "am": "Long easy run 60–75′ (by time)",
+    "pm": "–"
+   },
+   {
+    "day": "Sun",
+    "am": "Swim or incline walk 45′ · core 12′",
+    "pm": "rest"
+   }
+  ],
+  "week_rules": "All runs in the morning, so no bench follows an evening run. Wed/Sun swims leave >12 h before the next Upper. Core only on non-gym days. Every lift has a 'last X' progression target in its Garmin step name, plus a Hevy text block.",
+  "leg_days": [
+   {
+    "name": "Mon · Lower (squat day)",
+    "items": [
+     "Lunge matrix (1 round) + goblet squat 1×8",
+     "Back squat 4×3–5 @ RPE 7–8 · 3′ rest",
+     "DB step-up, heavy 2×5/leg",
+     "Standing calf raise 3×8, heavy",
+     "Tibialis raise 2×15",
+     "→ Bench power 6×3, fast (60–65)"
+    ]
+   },
+   {
+    "name": "Thu · Deadlift + Upper C",
+    "items": [
+     "Deadlift 3×3 @ RPE 7–8 (first, fresh)",
+     "Upper C: close-grip bench 3×8 · incline DB 3×10 · BW pull-up volume · rows · arms",
+     "Farmer carry 2×30–40 m"
+    ]
+   }
+  ],
+  "walk": "Incline walk 8–12% @ 4.5–5.5 km/h, HR 125–145, no handrails. Build the incline over 2–3 weeks (calves/Achilles). Log as Treadmill Walk.",
+  "weeks": [
+   {
+    "wk": 1,
+    "dates": "Dec 21–27",
+    "focus": "Post-race recovery",
+    "run": "3× 25–35′ easy, no long run",
+    "legs": "Squat 90×5×3 · DL 3×3 @ 120 · light step-ups",
+    "bench": "Power 6×3 @ 60 · top set 80×3 @ RPE 7 · 3×8 @ 70",
+    "walks": "1–2"
+   },
+   {
+    "wk": 2,
+    "dates": "Dec 28 – Jan 3",
+    "focus": "Build 1",
+    "run": "35′ · 40′ + hill strides · long 60′",
+    "legs": "Squat 4×4 @ 95 · DL 3×3 @ 130",
+    "bench": "Top set 85×2–3 → 4×8 @ 70 · Fri 5×5 @ 75",
+    "walks": "2"
+   },
+   {
+    "wk": 3,
+    "dates": "Jan 4–10",
+    "focus": "Build 2 · easy-HR test",
+    "run": "40′ · 40′ + hill strides · long 65′",
+    "legs": "Squat 4×4 @ 100 · DL 3×3 @ 135",
+    "bench": "Top set 85–90 · 4×8 @ 70 (→ 4×10 then 75)",
+    "walks": "2–3"
+   },
+   {
+    "wk": 4,
+    "dates": "Jan 11–17",
+    "focus": "Build 3 · bench checkpoint",
+    "run": "45′ · 45′ + hill strides · long 70′",
+    "legs": "Squat 4×3 @ 105 · DL 3×3 @ 140",
+    "bench": "Checkpoint: e1RM heading to ~95? If not, +200–300 kcal on upper days",
+    "walks": "3"
+   },
+   {
+    "wk": 5,
+    "dates": "Jan 18–24",
+    "focus": "Build 4 (last volume week)",
+    "run": "45′ · 45′ + hill strides · long 75′",
+    "legs": "Squat 4×3 @ 105–110 · DL 3×3 @ 145",
+    "bench": "Top set 90×2–3 · 4×8 @ 75 · Fri 5×5 @ 80",
+    "walks": "3"
+   },
+   {
+    "wk": 6,
+    "dates": "Jan 25–31",
+    "focus": "Bench intensify 1",
+    "run": "40′ · 40′ + strides · long 75′",
+    "legs": "Hold: squat 3×3, DL 2×3 (save CNS for bench)",
+    "bench": "Work up to 1×1 @ RPE 8 (~90–95) → 3×3 @ 85 · Fri 4×2 @ 85",
+    "walks": "3"
+   },
+   {
+    "wk": 7,
+    "dates": "Feb 1–7",
+    "focus": "Bench intensify 2",
+    "run": "40′ · 40′ + strides · long 70′",
+    "legs": "Hold: squat 3×3, DL 2×3",
+    "bench": "1×1 @ RPE 8.5–9 (~95) · Fri 4×2 @ 90",
+    "walks": "2"
+   },
+   {
+    "wk": 8,
+    "dates": "Feb 8–14",
+    "focus": "TEST WEEK",
+    "run": "30′ · 30′ · 50′, all easy",
+    "legs": "Light 2×3 or skip",
+    "bench": "Test: warm-up → 90 → 95 → 100 → 105 if 100 moves well · pull-up 3RM + BW max",
+    "walks": "2"
+   }
+  ],
+  "nutrition": [
+   "Recomp at maintenance: about 2,900 kcal/day on average, scaled to load (more on heavy upper and long-run days, less on rest days). No flat daily number.",
+   "Protein 150–180 g/day (1.8–2.2 g/kg), mostly vegetarian anchors.",
+   "Weekly average weight 82–83 kg. Above 83.5: trim ~200 kcal/day.",
+   "Iron alternate-day AM continues · creatine daily · ferritin recheck, DEXA and bloods in Dec (tell the doctor about creatine).",
+   "Dinner by 21:00 (RHR/HRV lever)."
+  ],
+  "checkpoints": [
+   {
+    "when": "Weekly",
+    "what": "7-day average weight; lifts vs the 'last X' targets"
+   },
+   {
+    "when": "Wk 3 + Wk 7",
+    "what": "Easy-HR test: 30′ at HR 155–160, outdoors AM, compare pace (Dec baseline ~6:45 @ 167 → want faster at lower HR)"
+   },
+   {
+    "when": "Wk 4 (Jan 11–17)",
+    "what": "Bench e1RM ≥ ~95 or add 200–300 kcal on upper days"
+   },
+   {
+    "when": "Wk 8 (Feb 8–14)",
+    "what": "Bench 1RM, weighted pull-up 3RM, BW max reps"
+   }
+  ],
+  "after": [
+   {
+    "name": "Phase 1.3 · Feb 15 – Apr 25 · Cut",
+    "text": "Cut 0.6–0.7%/wk to 76–77. Run 3–4× (30–45 km) with one high-end aerobic day: progression finish → aerobic fartlek → tempo; strides become rhythm work (8–12×30″). Bike 2–3× Z2. Swim 2–3×. Lift 2×: squat/DL 3×3 maintenance + power first (jump squat / box jump 4×3, reactive step-up 3×4/leg); plyos after a run (box drops → pogo hops → reactive hops). Incline walks 3–4× 45–60′ carry the extra burn."
+   },
+   {
+    "name": "Phase 1.4 · Apr 26 – Jul 31 · 70.3 base",
+    "text": "Swim 3, bike 3 (long ride to 3 h), run 4 (40–55 km). Long run lengthens by time (75 → 100′) once four runs of 45–60′ feel routine. Lift 2×: heavy maintenance + plyos, no strength-endurance circuits."
+   }
+  ],
+  "sources": "Magness: Don't Skip Steps (yh-D9QeT73k) and Strength Training for Runners (e9Gd8-UdhYc) · Nippard bench frequency · periodisation-plan.md §C · bench-pullup-plan.md Phase B"
  }
 }

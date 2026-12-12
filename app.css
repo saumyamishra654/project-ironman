@@ -397,3 +397,8 @@
     .pr-tld { color: var(--accent); font-weight: 700; }
     .pr-src { font-size: 0.7rem; color: var(--faint); margin-top: 0.6rem; }
     .pr-archive { margin: 2rem 0 0.5rem; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--faint); border-top: 1px dashed var(--border); padding-top: 0.8rem; }
+
+    .plan-tabs { display: flex; gap: 0.4rem; margin: 0.5rem 0 1.2rem; }
+    .plan-tabs button { background: var(--surface); color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 0.4rem 1rem; font: inherit; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+    .plan-tabs button.on { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+    .race-callout { margin-bottom: 1.2rem; line-height: 1.55; }

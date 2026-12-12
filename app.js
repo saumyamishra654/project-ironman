@@ -1221,21 +1221,43 @@
     var app = document.getElementById("app");
 
     if (PAGE === "plan") {
-      var npSec = renderNextPhase(data);
-      var prSec = renderPhaseReview(data);
-      if (prSec) app.appendChild(prSec);
-      if (npSec) app.appendChild(npSec);
-      if (prSec || npSec) app.appendChild(el("div", { class: "pr-archive", text: "Archive · Phase 1 block plan (Aug 10 – Oct 31) and reference" }));
-      app.appendChild(renderBlock(data, wk));
-      var strSec = renderStrength(data);
-      if (strSec) app.appendChild(strSec);
-      var bpSec = renderBenchProgression(data, wk);
-      if (bpSec) app.appendChild(bpSec);
-      var sbSec = renderSpeedBlock(data, wk);
-      if (sbSec) app.appendChild(sbSec);
-      app.appendChild(renderSwim(data));
-      app.appendChild(renderHrZones(data));
-      drawCharts(data, wk);
+      var tabs = el("div", { class: "plan-tabs" });
+      var curPane = el("div", { class: "plan-pane" });
+      var arcPane = el("div", { class: "plan-pane", style: "display:none" });
+      var bCur = el("button", { type: "button", class: "on", text: "Current block" });
+      var bArc = el("button", { type: "button", text: "Archive" });
+      var arcDrawn = false;
+      function show(which) {
+        var arc = which === "archive";
+        curPane.style.display = arc ? "none" : "";
+        arcPane.style.display = arc ? "" : "none";
+        bCur.className = arc ? "" : "on"; bArc.className = arc ? "on" : "";
+        if (arc && !arcDrawn) { drawCharts(data, wk); arcDrawn = true; }
+        if (history.replaceState) history.replaceState(null, "", arc ? "#archive" : location.pathname);
+      }
+      bCur.onclick = function() { show("current"); };
+      bArc.onclick = function() { show("archive"); };
+      tabs.appendChild(bCur); tabs.appendChild(bArc);
+      app.appendChild(tabs);
+
+      var hm = (data.races || []).filter(function(r) { return r.id === "blr_hm"; })[0];
+      if (hm && daysUntil(hm.date) >= 0) {
+        var dd = daysUntil(hm.date);
+        curPane.appendChild(el("div", { class: "callout race-callout", html: "<b>" + hm.name + "</b> · " + fmtDate(hm.date) + (hm.start ? " · " + hm.start : "") +
+          " · " + (dd === 0 ? "today" : dd + " days") + (hm.plan ? "<br>" + hm.plan : "") + "<br>Phase 2 starts the next day." }));
+      }
+      var npSec = renderNextPhase(data); if (npSec) curPane.appendChild(npSec);
+
+      var prSec = renderPhaseReview(data); if (prSec) arcPane.appendChild(prSec);
+      arcPane.appendChild(el("div", { class: "pr-archive", text: "Phase 1 block plan (Aug 10 – Oct 31) and old reference" }));
+      arcPane.appendChild(renderBlock(data, wk));
+      var strSec = renderStrength(data); if (strSec) arcPane.appendChild(strSec);
+      var bpSec = renderBenchProgression(data, wk); if (bpSec) arcPane.appendChild(bpSec);
+      var sbSec = renderSpeedBlock(data, wk); if (sbSec) arcPane.appendChild(sbSec);
+      arcPane.appendChild(renderSwim(data));
+      arcPane.appendChild(renderHrZones(data));
+      app.appendChild(curPane); app.appendChild(arcPane);
+      if (location.hash === "#archive") show("archive");
       return;
     }
     if (PAGE === "lifting") {

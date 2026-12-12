@@ -5,7 +5,7 @@
   "block_name": "Block 1 — HIM Base → Build",
   "block_start": "2026-08-10",
   "block_weeks": 12,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "note": "Procam Slam cancelled Aug 2026. Training now serves the Goa 70.3 half-ironman; Bangalore HM (Dec 20 — moved from Dec 13) is the near-term target. Run and swim are equal priorities; no running past 21k. Old 48-week Procam plan archived in database.json."
  },
  "bloodwork": {
@@ -157,12 +157,14 @@
   },
   {
    "id": "blr_hm",
-   "name": "Bangalore Half Marathon",
+   "name": "Times Internet Bengaluru Half Marathon",
    "short": "Bangalore HM",
    "date": "2026-12-20",
    "distance_km": 21.1,
    "priority": "B",
-   "role": "Near-term target · local, ideal temp"
+   "role": "Near-term target · local, ideal temp",
+   "start": "21.1K flag-off 05:30",
+   "plan": "Start 6:20/km, move to 6:15 after 10k only if HR ≤174 · target ~2:12–2:14"
   },
   {
    "id": "goa703",

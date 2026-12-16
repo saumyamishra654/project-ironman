@@ -163,8 +163,8 @@
    "distance_km": 21.1,
    "priority": "B",
    "role": "Near-term target · local, ideal temp",
-   "start": "21.1K flag-off 05:30",
-   "plan": "Start 6:20/km, move to 6:15 after 10k only if HR ≤174 · target ~2:12–2:14"
+   "start": "21.1K flag-off 05:40 (be in by 04:40, Gate C)",
+   "plan": "0–5 km pace 6:12–6:35 · 5–18.1 km HR cap 176 · last 3 km open · gels at 7 & 14 km · Verity Sense on"
   },
   {
    "id": "goa703",

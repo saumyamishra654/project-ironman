@@ -1245,6 +1245,13 @@
         var dd = daysUntil(hm.date);
         curPane.appendChild(el("div", { class: "callout race-callout", html: "<b>" + hm.name + "</b> · " + fmtDate(hm.date) + (hm.start ? " · " + hm.start : "") +
           " · " + (dd === 0 ? "today" : dd + " days") + (hm.plan ? "<br>" + hm.plan : "") + "<br>Phase 2 starts the next day." }));
+        if (hm.morning) {
+          var rm = el("div", { class: "pr-card race-morning" });
+          rm.appendChild(el("h3", { text: "Race morning" }));
+          rm.appendChild(simpleTable(["Time", "What"], hm.morning.map(function(m) { return { cells: m }; })));
+          curPane.appendChild(rm);
+        }
+        if (hm.day_before) curPane.appendChild(bulletCard("Day before (Sat)", hm.day_before));
       }
       var npSec = renderNextPhase(data); if (npSec) curPane.appendChild(npSec);
 

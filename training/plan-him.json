@@ -164,7 +164,60 @@
    "priority": "B",
    "role": "Near-term target · local, ideal temp",
    "start": "21.1K flag-off 05:40 (be in by 04:40, Gate C)",
-   "plan": "0–5 km pace 6:12–6:35 · 5–18.1 km HR cap 176 · last 3 km open · Red Bull 05:00, Fast&Up 5 km, Unived caffeine 10 & 15 km (~280 mg) · Verity Sense on"
+   "plan": "0–5 km pace 6:12–6:35 · 5–18.1 km HR cap 176 · last 3 km open · Red Bull 05:00, Fast&Up 5 km, Unived caffeine 10 & 15 km (~280 mg) · Verity Sense on",
+   "morning": [
+    [
+     "03:15",
+     "Alarm · 300–500 ml water"
+    ],
+    [
+     "03:20",
+     "Breakfast ~100–120 g carbs, low fibre/fat (white toast + honey/jam + banana, or poha/rice + curd + banana) · no coffee"
+    ],
+    [
+     "03:50",
+     "Kit on · Verity Sense on bicep · pockets: 2 Unived, 2 Fast&Up, Red Bull"
+    ],
+    [
+     "04:15",
+     "Leave · drop-off A/B (parking only at UB City, paid)"
+    ],
+    [
+     "04:40",
+     "Arrive · Gate C → Gate 7/10 · bag drop at athletic track"
+    ],
+    [
+     "04:45",
+     "Open Red Bull · toilet queue"
+    ],
+    [
+     "05:00",
+     "Sip Red Bull over ~10 min (80 mg)"
+    ],
+    [
+     "05:10",
+     "Warm-up 5–8 min very easy + leg swings + 2 strides"
+    ],
+    [
+     "05:20",
+     "GPS lock outside · check HR source = Verity Sense · load race workout"
+    ],
+    [
+     "05:30",
+     "Holding area · just behind the 2:10 pacer"
+    ],
+    [
+     "05:40",
+     "Gun · start workout at the start mat"
+    ]
+   ],
+   "day_before": [
+    "Shakeout 3k + 3 strides, Red Bull 30–40 min before + Unived at the start (stomach test)",
+    "Bib: Main Gate, Fri 9–6 or Sat 9–4 (no race-day collection)",
+    "Carb-heavy all day (~1.5× normal), less fibre/fat, normal fluids + salt",
+    "Dinner by 19:30, simple and familiar · kit laid out, bib pinned, watch + Verity Sense charged and synced · alarm 03:15",
+    "After the finish: press LAP, collect bag, carbs + protein within the hour"
+   ]
   },
   {
    "id": "goa703",

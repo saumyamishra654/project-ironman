@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Project Ironman",
-  "subtitle": "Half-Ironman build · next stop Bangalore HM",
+  "subtitle": "Half-Ironman build · Phase 2: bench block + aerobic base",
   "block_name": "Block 1 — HIM Base → Build",
   "block_start": "2026-08-10",
   "block_weeks": 12,
@@ -217,7 +217,125 @@
     "Carb-heavy all day (~1.5× normal), less fibre/fat, normal fluids + salt",
     "Dinner by 19:30, simple and familiar · kit laid out, bib pinned, watch + Verity Sense charged and synced · alarm 03:15",
     "After the finish: press LAP, collect bag, carbs + protein within the hour"
-   ]
+   ],
+   "result": {
+    "headline": "Chip 2:06:37 · first half marathon · negative split",
+    "stats": [
+     {
+      "sport": "run",
+      "label": "Chip time",
+      "value": "2:06:37",
+      "note": "04:00 start, 19 °C, 90% RH, dew point 18"
+     },
+     {
+      "sport": "run",
+      "label": "Course",
+      "value": "~20.3",
+      "unit": "km",
+      "note": "About 0.8 km short: race-day route differed from the handbook, both loops overlap, GPS clean"
+     },
+     {
+      "sport": "run",
+      "label": "HM equivalent",
+      "value": "~2:11:50",
+      "note": "VDOT ~32.6 · beat the 2:12–2:14 target"
+     },
+     {
+      "sport": "run",
+      "label": "Pace",
+      "value": "6:14 / 6:11",
+      "note": "First / second half (GPS) · last km 5:43"
+     },
+     {
+      "sport": "run",
+      "label": "Avg HR",
+      "value": "184",
+      "note": "183 / 186 by half · max 194 · Verity Sense"
+     },
+     {
+      "sport": "run",
+      "label": "Durability",
+      "value": "0.5%",
+      "note": "Pace:HR decoupling first → second half (<5% = durable)"
+     },
+     {
+      "sport": "run",
+      "label": "Form",
+      "value": "165",
+      "unit": "spm",
+      "note": "Cadence, power (~316 W) and ground contact flat start to finish"
+     },
+     {
+      "sport": "run",
+      "label": "New LTHR",
+      "value": "185",
+      "note": "Was 182 · Garmin zones updated Dec 20 · confirm with a 30′ TT mid-Feb"
+     }
+    ],
+    "splits": [
+     [
+      "0–4 km",
+      "6:14",
+      "180",
+      "314 W",
+      "166"
+     ],
+     [
+      "4–8 km",
+      "6:19",
+      "185",
+      "317 W",
+      "165"
+     ],
+     [
+      "8–12 km",
+      "6:09",
+      "185",
+      "322 W",
+      "165"
+     ],
+     [
+      "12–16 km",
+      "6:10",
+      "185",
+      "318 W",
+      "165"
+     ],
+     [
+      "16–20.3 km",
+      "6:11",
+      "186",
+      "316 W",
+      "164"
+     ],
+     [
+      "Last km",
+      "5:43",
+      "191",
+      "336 W",
+      "168"
+     ]
+    ],
+    "fuel": [
+     "Morning: 2 thick slices white bread + honey, instant coffee at home (bathroom before leaving worked)",
+     "In race: normal gel 5 km → caffeinated Unived 10 km → normal gel 15 km → normal gel before the last 3 km",
+     "Electrolytes at 4–5 aid stations · ~100 g carbs ≈ 50 g/h · ~200–250 mg caffeine total · no stomach issues"
+    ],
+    "went_well": [
+     "PRs: 10k (1:01:51 within the race), 10 mile, 20k and longest run; 21k on Strava/Garmin is watch-based (includes the post-finish jog)",
+     "Negative split with almost no HR drift: endurance is no longer the limiter",
+     "Ignored the HR cap: it was built on a threshold HR that was too low (182 → 185)",
+     "Coffee at home handled the bathroom; caffeine via coffee + one Unived sat fine",
+     "Four gels at ~50 g/h carbs and a 5:43 final km: fuelling worked",
+     "Carbon plates felt great and form held for 2 hours"
+    ],
+    "fix": [
+     "Lace looser for long races: left foot started going numb; loosening mid-race fixed it (feet swell). Skip-lace over pressure points",
+     "Right foot sore after (inside edge + extensor tendon on top), likely laces too: monitor this week",
+     "Course was ~0.8 km short and the start moved to 04:00: re-check route and timing in race week",
+     "Next time, use threshold HR from a recent test, not an old estimate, for any race cap"
+    ]
+   }
   },
   {
    "id": "goa703",
@@ -3101,7 +3219,7 @@
  },
  "phase1_review": {
   "title": "Phase 1 review · Aug 10 – Dec 20 2026",
-  "subtitle": "HIM base → Bangalore HM · data to Dec 12 (race on Dec 20 still to come)",
+  "subtitle": "HIM base → Bangalore HM · Aug 10 – Dec 20",
   "summary": "Phase 1 turned a runner who had never gone past 14.6 km into one who holds 19 km with the last 5 at HM pace, while lifting 2–3× a week and keeping bench near its best. VO₂max went from 38.9 (Jul) to 46–48, and Garmin's HM prediction from 2:30:51 (Aug) to 2:12:22. The big misses were swimming (dropped after Oct 25), sleep before races, and pacing work off Garmin's wrong threshold pace. The bench stayed roughly flat (91 → 96 peak → 91) because run days were under-fuelled.",
   "stats": [
    {
@@ -3234,7 +3352,7 @@
    },
    {
     "date": "Dec 20",
-    "text": "Bangalore HM: target 6:15–6:20/km (~2:12–2:14), HR cap ~172–174."
+    "text": "Bangalore HM: chip 2:06:37 on a ~20.3 km course (≈2:11:50 HM), negative split at avg HR 184; LTHR raised to 185."
    }
   ],
   "went_well": [
@@ -3257,7 +3375,8 @@
    "Eat to the day's load, especially on run + lift days.",
    "No bench the day after a semi-long evening run (80×4 vs 80×5).",
    "Dinner before 21:00: RHR 62 / HRV 45 vs 70+ / 23 with late meals.",
-   "Hot indoor running inflates HR by 10–20 bpm; judge treadmill sessions by pace."
+   "Hot indoor running inflates HR by 10–20 bpm; judge treadmill sessions by pace.",
+   "Lace looser for long races: feet swell, and over-tight laces caused numbness (fixed mid-race at the HM)."
   ]
  },
  "phase2": {

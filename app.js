@@ -1241,7 +1241,21 @@
       app.appendChild(tabs);
 
       var hm = (data.races || []).filter(function(r) { return r.id === "blr_hm"; })[0];
-      if (hm && daysUntil(hm.date) >= 0) {
+      if (hm && hm.result) {
+        var R = hm.result;
+        var rs = el("div", { class: "section race-result" });
+        rs.appendChild(h2(hm.name + " · " + fmtDate(hm.date)));
+        rs.appendChild(el("div", { class: "pr-sub", text: R.headline }));
+        rs.appendChild(statGrid(R.stats));
+        var sp = el("div", { class: "pr-card" });
+        sp.appendChild(el("h3", { text: "Splits (GPS km, to the finish)" }));
+        sp.appendChild(simpleTable(["Segment", "Pace", "HR", "Power", "Cadence"], R.splits.map(function(x) { return { cells: x }; })));
+        rs.appendChild(sp);
+        rs.appendChild(bulletCard("Fuel & caffeine", R.fuel));
+        rs.appendChild(bulletCard("Went well", R.went_well, "good"));
+        rs.appendChild(bulletCard("Fix next time", R.fix, "bad"));
+        curPane.appendChild(rs);
+      } else if (hm && daysUntil(hm.date) >= 0) {
         var dd = daysUntil(hm.date);
         curPane.appendChild(el("div", { class: "callout race-callout", html: "<b>" + hm.name + "</b> · " + fmtDate(hm.date) + (hm.start ? " · " + hm.start : "") +
           " · " + (dd === 0 ? "today" : dd + " days") + (hm.plan ? "<br>" + hm.plan : "") + "<br>Phase 2 starts the next day." }));

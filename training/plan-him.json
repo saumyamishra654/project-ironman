@@ -219,7 +219,7 @@
     "After the finish: press LAP, collect bag, carbs + protein within the hour"
    ],
    "result": {
-    "headline": "Chip 2:06:37 · first half marathon · negative split",
+    "headline": "Chip 2:06:37 · first half marathon · even pacing, strong finish",
     "stats": [
      {
       "sport": "run",
@@ -230,22 +230,22 @@
      {
       "sport": "run",
       "label": "Course",
-      "value": "21.1",
+      "value": "~20.4",
       "unit": "km",
-      "note": "Full distance (likely): watch read 20.27 km, ~4% short under Cubbon Park trees, evenly on both loops; loop-1 extension visible in the track"
+      "note": "Distance actually run (range 20.3–20.6), not the full 21.1: GPS matched mapped roads over ~14 km. Cause unknown (short or changed course, or a missed section)"
      },
      {
       "sport": "run",
       "label": "Avg pace",
-      "value": "6:00",
-      "note": "VDOT ~34.2 (was 32.5) · ~6 min under the 2:12–2:14 target",
+      "value": "6:12",
+      "note": "VDOT ~32.8 (was 32.5) · worth ~2:11 over a full 21.1 km, just under the 2:12–2:14 target",
       "unit": "/km"
      },
      {
       "sport": "run",
       "label": "Pace",
-      "value": "5:59 / 5:56",
-      "note": "First / second half (corrected to 21.1 km) · last km ~5:30"
+      "value": "6:16 / 6:09",
+      "note": "First / second half over 20.4 km · 6:12 / 6:09 without the 40 s stop · last km ~5:42"
      },
      {
       "sport": "run",
@@ -275,43 +275,43 @@
     ],
     "splits": [
      [
-      "0–4.2 km",
-      "5:59",
+      "0–4 km",
+      "6:12",
       "180",
       "314 W",
       "166"
      ],
      [
-      "4.2–8.4 km",
-      "6:04",
+      "4–8 km (incl. 40 s stop)",
+      "6:27",
       "185",
       "317 W",
       "165"
      ],
      [
-      "8.4–12.6 km",
-      "5:55",
+      "8–12 km",
+      "6:07",
       "185",
       "322 W",
       "165"
      ],
      [
-      "12.6–16.8 km",
-      "5:56",
+      "12–16 km",
+      "6:07",
       "185",
       "318 W",
       "165"
      ],
      [
-      "16.8–21.1 km",
-      "5:57",
+      "16–20.4 km",
+      "6:09",
       "186",
       "316 W",
       "164"
      ],
      [
       "Last km",
-      "~5:30",
+      "~5:42",
       "191",
       "336 W",
       "168"
@@ -323,17 +323,17 @@
      "Electrolytes at 4–5 aid stations · ~100 g carbs ≈ 50 g/h · ~200–250 mg caffeine total · no stomach issues"
     ],
     "went_well": [
-     "PRs: 10k (1:01:51 within the race), 10 mile, 20k, 21k and longest run (21.93 km incl. post-finish jog)",
-     "Negative split with almost no HR drift: durability is good (volume, not durability, is the next limiter)",
+     "PRs: 10k (1:01:51, the last 10 km of the race), 10 mile, 20k and longest run (incl. post-finish jog)",
+     "Even pacing with almost no HR drift: durability is good (volume, not durability, is the next limiter)",
      "Ignored the HR cap: it was built on a threshold HR that was too low (182 → 185)",
      "Coffee at home handled the bathroom; caffeine via coffee + one Unived sat fine",
-     "Four gels at ~50 g/h carbs and a 5:43 final km: fuelling worked",
+     "Four gels at ~50 g/h carbs and a ~5:42 final km: fuelling worked",
      "Carbon plates felt great and form held for 2 hours"
     ],
     "fix": [
      "Lace looser for long races: left foot started going numb; loosening mid-race fixed it (feet swell). Skip-lace over pressure points",
      "Right foot sore after (inside edge + extensor tendon on top), likely laces too: monitor this week",
-     "Start moved to 04:00 and the route differed from the handbook map: re-check both in race week. GPS reads ~4% short under trees, so trust the km markers",
+     "Start moved to 04:00 and the route differed from the handbook map: re-check both in race week. Compare the watch with the km markers: the route came out ~0.7 km short of 21.1",
      "Next time, use threshold HR from a recent test, not an old estimate, for any race cap"
     ]
    }
@@ -3353,7 +3353,7 @@
    },
    {
     "date": "Dec 20",
-    "text": "Bangalore HM: chip 2:06:37 (6:00/km, VDOT ~34.2; GPS read ~4% short under trees), negative split at avg HR 184; LTHR raised to 185."
+    "text": "Bangalore HM: chip 2:06:37 over ~20.4 km (6:12/km, VDOT ~32.8, worth ~2:11 for a full half), even pacing at avg HR 184; LTHR raised to 185."
    }
   ],
   "went_well": [

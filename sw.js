@@ -1,4 +1,4 @@
-var CACHE_NAME = "ironman-v35";
+var CACHE_NAME = "ironman-v36";
 
 var SHELL_FILES = [
   "./index.html",

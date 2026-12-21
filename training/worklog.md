@@ -558,6 +558,97 @@ Apply: S2 endurance @ ~2:26, S3 threshold @ ~2:18, speed reps a touch under CSS.
 - Next: squat 85×5 ×3, DL 135×3 + 125×3 ×2.
 - Fri Coach Anaerobic: evening or skipped (train home Fri night; parents moving out). Long run (~10 km) likely Sun AM; Upper B possibly Mon.
 
+## Block 1 · Weeks 13–19 — HM block to the Bangalore Half (Nov 2 – Dec 20)
+
+_Key sessions, added Dec 21 2026 from Garmin, Hevy and the memory notes. Not every run or lift is listed. Illness Nov 5–8._
+
+**Nov 3 (Tue, wk 13) — Threshold 3×6′ at 5:15–5:20 [DONE]**
+- Reps 5:15 / 5:20 / 5:17 · Power 359 / 352 / 348 W · Max HR 196
+- All reps done, but faster than true threshold. First quality session of the hand-written HM block (Garmin Coach dropped Oct 31).
+- Set from Garmin's LT pace, later corrected to 5:50–5:55.
+
+**Nov 11 (Wed, wk 14) — Lower: squat 80×6/6/5, deadlift 130×3 ×2 [DONE]**
+- Squat 80×6/6/5 @ 6–7 · Deadlift 130×3 ×2 @ 8 · 120×3
+- Back to full loads after illness. Leg curl, split squat, calves, tibialis and knee raises done.
+
+**Nov 15 (Sun, wk 14) — Long run 13 km, easy [DONE]**
+- Distance 13.0 km · 1:43 · Steady pace 7:52/km @ 154–155 · Decoupling +1.6%
+- The clean easy-run benchmark for later comparisons. 22.8 °C, dew point 16.7.
+- Pace at the same HR is flat since August; the gain is less walking (20% → 6%).
+
+**Nov 19 (Thu, wk 15) — Full body: squat 85×5 ×3, deadlift 120×5 [DONE]**
+- Squat 85×5 ×3 · Deadlift 120×5/5/2 · Bench 80×4 · 70×8 ×2
+- Squat very strong, bench weak on low food. Over an hour in the gym, so accessories were cut.
+- More carbs around lifts and long runs.
+
+**Nov 22 (Sun, wk 15) — Long run 15 km with 5 km at 5:55 [DONE]**
+- Distance 15.0 km · 1:50 · Fast 5 km 5:53–5:57/km · Fast HR 176–183
+- 5:55/km sat at threshold heart rate, so it was too hot for a half marathon. Evening run after a morning lift.
+- Half marathon target moved to 6:15–6:20/km.
+
+**Nov 25 (Wed, wk 16) — Threshold 3×10′: stopped in rep 2 [DONE]**
+- Rep 1 5:28/km, HR to 192 · Rep 2 5:39/km, stopped ~8:40 · Weather 23 °C, dew point 20.6
+- The target pace was wrong, not the effort. Prescribed 5:25–5:40 from Garmin's LT pace, which is about 5K pace.
+- Real threshold is 5:50–5:55/km with HR ≤180.
+- This changed how all later paces were set.
+
+**Nov 28 (Sat, wk 16) — Upper: bench 80×5, back-offs 70×8 ×3 [DONE]**
+- Bench 80×5 @ 8.5 · 70×8 ×3 · Pulldown 80×10 ×2 · Close grip 65×10/9
+- Best heavy bench set of the block. All back-off sets reached 8 for the first time this block.
+- Accessories went lighter on purpose for form.
+
+**Nov 29 (Sun, wk 16) — Long run 17 km: 14 easy + 3 fast [DONE]**
+- Distance 17.0 km · 2:07 · Easy part ~7:45/km @ 155–161 · Fast km 6:13 / 6:05 / 6:06 · Fast HR 175 / 186 / 187
+- Easy part controlled; race-pace part ran quicker than planned. 24 °C, dew point 15.
+- 6:15–6:20 confirmed as the half marathon range.
+
+**Dec 2 (Wed, wk 17) — VO2: 3×1 km at 5:18–5:20 [DONE]**
+- Reps 3 of 4 · Rep pace 5:18–5:20/km · Rep HR 179–182
+- Three on-target reps; the fourth was cut for time, high HR and a hamstring niggle. Right medial hamstring tightened late. It settled by the weekend.
+- Cutting the last rep was the right call.
+
+**Dec 3 (Thu, wk 17) — Lower: squat 90×5 ×3 @ RPE 6–7 [DONE]**
+- Squat 90×5 ×3 @ 6–7 · Split squat 60×10 ×2 · Calf raise 60×12 ×2
+- Best squat day of the phase, with room left. One set of single-leg RDL, then stopped when the hamstring spoke up. No deadlift.
+- e1RM 105 from sets that were not hard.
+
+**Dec 6 (Sun, wk 17) — Upper: bench 80×4, back-offs dropped to 65 [DONE]**
+- Bench 80×4 @ 8.5 · 70×8 · 65×8 ×2 · Close grip 60×12/10
+- Flat bench the morning after a 9.7 km evening run. Low food the day before and a short turnaround.
+- Rule from here: no bench the day after a semi-long evening run.
+
+**Dec 6 (Sun, wk 17) — Long run 19 km: 14 easy + 5 @ HM pace [DONE]**
+- Distance 19.0 km · 2:06 · Pace 6:37/km · Avg HR 169 (max 181) · Power 292 W
+- The key half marathon rehearsal, and the longest training run. Evening run with short breaks, after Upper in the morning.
+- Hamstring held up with no symptoms.
+
+**Dec 9 (Wed, wk 18) — Light combined day: squat 80×5 ×2, bench 80×4 [DONE]**
+- Bench 80×4 · 70×8/8/5 · Squat 80×5 ×2 @ 6 · Pulldown 75×12/10
+- Taper week, one session instead of two. Last lift before the race. Calf raise 60×14, 65×11.
+- Bench 80×4 matches Dec 6, down from 80×5 on Nov 28 (off creatine).
+
+**Dec 12 (Sat, wk 18) — Treadmill 2×12′ @ 9.5 km/h [DONE]**
+- Distance 5.6 km · 39:12 · Rep pace ~6:19/km · Rep HR 189–194
+- Hot gym pushed HR far above what the pace costs outdoors. HM-pace rehearsal and first run in carbon plates.
+- Hot indoor running inflates HR by 10–20 bpm: judge it by pace.
+
+**Dec 13 (Sun, wk 18) — 12 km, capped Z2/Z3, in carbon shoes [DONE]**
+- Distance 12.1 km · 1:26 · Pace 7:09/km · Avg HR 165 (max 182)
+- A smooth last long effort before the race. Final longer run before race week.
+- Second run in the carbon-plate shoes.
+
+**Dec 16 (Wed, wk 19) — Race week: 3×1 km at HM pace [DONE]**
+- Distance 4.8 km · 34:12 · Avg HR 164 (max 181)
+- Short sharpener, 4 days out. Last quality session before the half marathon.
+
+**Dec 20 (Sun, wk 19) — Bangalore Half Marathon: 2:06:37, even pacing, strong finish [DONE]**
+- Chip 2:06:37 · Distance run ~20.4 km · Pace 6:12/km · Avg HR 184 (max 194) · Best 10 km 1:01:51 · Power ~316 W
+- First half marathon, and no fade. The last 10 km was the fastest 10 km. Halves 6:16 / 6:09 per km (6:12 / 6:09 without a 40 s stop). Last km ~5:42 at HR 191. Start 04:00, 19 °C, dew point 18.
+- Worth ~2:11 over a full 21.1 km, VDOT ~32.8.
+- Pace:HR drift ~1%: durability is good, volume is the next limiter.
+- LTHR moved from 182 to 185.
+- Full card on the Plan page.
+
 <!-- Copy this template for each session:
 
 **[Date] — [Session Name]**

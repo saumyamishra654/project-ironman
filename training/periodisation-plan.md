@@ -1,6 +1,6 @@
 # Decade Periodisation Plan 2026-2036 (annotated)
 
-*Version 2.1, 15 Oct 2026 (strength ladders rebuilt from the Oct 15 squat/deadlift tests and previous powerlifting bests). Every element carries an evidence tag, a rationale and citations. Re-plan every December.*
+*Version 2.2, 21 Dec 2026 (running re-based on the Bangalore half marathon, VDOT 32.8; 2027 targets lowered; see "December 2026 review"). Version 2.1, 15 Oct 2026, rebuilt the strength ladders. Every element carries an evidence tag, a rationale and citations. Re-plan every December.*
 
 ## Evidence tags
 
@@ -79,15 +79,32 @@ Ironman performance peaks at 32-35 in men [12]. Norseman places are a supply pro
 
 Training response varies enormously between people (VO2max responses ranged from almost nothing to >1 L/min in HERITAGE) [16], so any decade plan must be re-anchored to measured results. The 2-VDOT threshold is my judgement: it is roughly one year of expected progress in the middle phases.
 
+### December 2026 review
+
+**Result:** Bangalore half marathon, Dec 20: 2:06:37 for about 20.4 km actually run (6:12/km). That is worth about 2:11 over 21.1 km, or VDOT 32.8.
+
+| Marker | Plan for Dec 2026 | Measured | Decision |
+|---|---|---|---|
+| VDOT | 36 (starting estimate) | 32.8 | Re-base the running path |
+| Half marathon | 2:02-2:06 | ~2:11 equivalent | 2027 target 1:48 -> ~1:57 |
+| Bench e1RM | 96 | 93-96 | Keep |
+| Squat e1RM | 120 | ~105 (from RPE 6-7 sets) | Feb target ~115 |
+| Deadlift e1RM | 148 | ~143 (last heavy set Nov 11) | Feb target ~150 |
+| Weight | 77.5-78 | ~82.5 | Cut moves to Feb 15 - Apr 25 |
+
+The runner did not get slower. The October starting value came from an optimistic threshold pace. The gap is 3.2 VDOT, so the 2-VDOT rule applies. Goa 70.3 fixes the end of Phase 1, so the 2027 targets come down instead of the phase getting longer.
+
+**What stays:** the phase order, the long-term goals and the Goa date. **What is open:** every running target from Dec 2028 onward was built from the old baseline. Those dates probably move later. Re-date them after the April 2027 5K, not from one race.
+
 ## B. Projection models (what the targets are built on)
 
 ### VDOT trajectory
 
-**Plan:** Likely: 36 (now) -> 41 (2027) -> 43 (2028) -> 48 (2030) -> 51 (2032) -> 53 (2034). Reach: 36 -> 43 -> 46 -> 52 -> 55 -> 57.
+**Plan:** Likely: 32.8 (measured, Dec 2026) -> 37-38 (Dec 2027). Reach: 40 (Dec 2027). Later values (likely 43 / 48 / 51 / 53, reach 46 / 52 / 55 / 57 for 2028 / 2030 / 2032 / 2034) still use the old baseline of 36 and are under review until the April 2027 5K.
 
 **Evidence: ASSUMPTION** · Sources: [15], [58], [61]
 
-There is no peer-reviewed data on yearly VDOT gains for adults who start running in their 20s; the research brief looked and flagged this gap. The path is built from: your measured novice gain (10K 1:07 in March to ~54-55 now, about +8 VDOT in 7 months) [61]; evidence that gains slow sharply toward the 650-900 h/yr plateau elite athletes reach after 10-15 years [15]; and smaller gains in the strength year when running drops to maintenance. All times are converted with the Daniels VDOT formula [58]. It will be checked against a mile and a 5K every year.
+There is no peer-reviewed data on yearly VDOT gains for adults who start running in their 20s; the research brief looked and flagged this gap. The Dec 2027 value adds two parts: about +2.5 VDOT from the cut to 76-77 kg if the loss is all fat (32.8 x 82.5 / 76.5 = 35.4), and about +2-2.5 from a year of more easy running. Both parts are estimates. The original path was built from: your measured novice gain (10K 1:07 in March to ~54-55 now, about +8 VDOT in 7 months) [61]; evidence that gains slow sharply toward the 650-900 h/yr plateau elite athletes reach after 10-15 years [15]; and smaller gains in the strength year when running drops to maintenance. All times are converted with the Daniels VDOT formula [58]. It will be checked against a mile and a 5K every year.
 
 ### Mile speed bias
 
@@ -107,15 +124,15 @@ In a large sample of recreational runners, Riegel-type predictions were well cal
 
 ### Strength ladders
 
-**Plan (likely path):** Bench 96 (e1RM, Oct 2026) -> 98-100 (Feb 2027) -> 107-110 (Jul 2028) -> 112-114 (2030) -> 117 (2032). Squat 107 (e1RM, Oct 2026; previous best ~125) -> 120 (Dec 2026) -> 125-130 (Feb 2027) -> 145 (Jul 2028) -> 155-159 (2030). Deadlift 139 (e1RM, Oct 2026; previous best ~145) -> 148 (Dec 2026) -> 150-155 (Feb 2027) -> 170 (Jul 2028) -> 182-186 (2030).
+**Plan (likely path):** Bench 96 (e1RM, Oct 2026) -> 98-100 (Feb 2027) -> 107-110 (Jul 2028) -> 112-114 (2030) -> 117 (2032). Squat 107 (e1RM, Oct 2026; previous best ~125) -> ~105 measured (Dec 2026, from RPE 6-7 sets) -> ~115 (Feb 2027) -> 145 (Jul 2028, under review after the Feb block) -> 155-159 (2030). Deadlift 139 (e1RM, Oct 2026; previous best ~145) -> ~143 measured (Dec 2026) -> ~150 (Feb 2027) -> 170 (Jul 2028) -> 182-186 (2030).
 
 | Lift | e1RM Oct 2026 | Previous best | Back to previous best (fast / likely / slow) | Lower-end Advanced (fast / likely / slow) |
 |---|---|---|---|---|
 | Bench | 96 | - | - | early 2029 / ~2031 / 2033-34 |
-| Squat | 107 | ~125 | Dec 2026 / Feb 2027 / spring 2027 | late 2028 / ~2030 / ~2032 |
-| Deadlift | 139 | ~145 | Nov 2026 / Dec 2026 / Feb 2027 | late 2028 / ~2030 / ~2032-33 |
+| Squat | 107 | ~125 | Feb 2027 / 2027-28 / 2028 (revised Dec 2026) | late 2028 / ~2030 / ~2032 |
+| Deadlift | 139 | ~145 | Jan 2027 / Feb 2027 / 2027 (revised Dec 2026) | late 2028 / ~2030 / ~2032-33 |
 
-Fast assumes the previous bests are back by Dec 2026, heavy lower 2x/wk in the bench block, gains held through the 70.3 year, and +15% in the strength year. Likely assumes +10-12% in the strength year, then +4-5% per winter block. Slow assumes +8%, then 3-4% a year.
+Fast assumed the previous bests would be back by Dec 2026 (they are not, so the Advanced dates are under review), heavy lower 2x/wk in the bench block, gains held through the 70.3 year, and +15% in the strength year. Likely assumes +10-12% in the strength year, then +4-5% per winter block. Slow assumes +8%, then 3-4% a year.
 
 **Evidence: ASSUMPTION** · Sources: [4], [14], [51], [61], [62], [63]
 
@@ -133,11 +150,11 @@ Specific sprint training improves times by about 3.2% per intervention, non-spec
 
 | Meso | Dates | Focus | Weekly shape | Nutrition | Targets (likely / reach) |
 |---|---|---|---|---|---|
-| 1.1 | Oct 6 - Dec 20 2026 | Namma 10K, mile TT, Bangalore HM | Garmin Coach runs T/Th/Sa/Su; lift M/W/F; swim Mon/Wed AM + weekend | Maintenance; gentle cut 0.3-0.5%/wk once sleep >=7 h | NICE 10K 56:00-57:30 / sub-56; mile 7:15-7:30 / sub-7:10; HM 2:02-2:06 / sub-2:00; squat e1RM 120 / 125; deadlift 148 / 155 |
-| 1.2 | Dec 21 - Feb 14 | Bench 1RM test (Feb 8-14); aerobic base; heavy legs | Lift 4x (Mon Lower+power bench, Tue Upper A, Thu Upper C+deadlift, Fri Upper B); run 3x easy by time (Tue, Thu hill strides, Sat long 60-75 min); incline walk or swim 2-3x | Recomp at maintenance, weekly avg 82-83 kg (changed Dec 12 from lean bulk) | Bench 95-100 / 105; squat 125-130 / 135; deadlift 150-155 / 160 |
-| 1.3 | Feb 15 - Apr 25 | Cut; start cycling; rebuild running | Run 3-4x (30-45 km) with 1 high-end aerobic session; bike 2-3x Z2; swim 2-3x; lift 2x (heavy maintenance + power); incline walk 3-4x | Cut 0.5-0.7%/wk to 76-77 kg | 5K 23:00-24:00 / sub-22:40; first timed 100 m + 30 m fly |
+| 1.1 | Oct 6 - Dec 20 2026 | Namma 10K, mile TT, Bangalore HM | Garmin Coach runs T/Th/Sa/Su; lift M/W/F; swim Mon/Wed AM + weekend | Maintenance; gentle cut 0.3-0.5%/wk once sleep >=7 h | DONE. NICE 10K 1:03:28 (target 56:00-57:30); HM ~2:11 equivalent (target 2:02-2:06); squat e1RM ~105 (120); deadlift ~143 (148) |
+| 1.2 | Dec 21 - Feb 14 | Bench 1RM test (Feb 8-14); aerobic base; heavy legs | Lift 4x (Mon Lower, Wed Upper A, Fri deadlift+Upper C, Sun Upper B); run 3x easy by time (Tue, Thu hill strides, Sat long 60-75 min); incline walks on lift days; optional Sat swim | Recomp at maintenance, weekly avg 82-83 kg (changed Dec 12 from lean bulk) | Bench 95-100 / 105; squat ~115 / 125-130; deadlift ~150 / 155 |
+| 1.3 | Feb 15 - Apr 25 | Cut; start cycling; rebuild running | Run 3-4x (30-45 km) with 1 high-end aerobic session; bike 2-3x Z2; swim 2-3x; lift 2x (heavy maintenance + power); incline walk 3-4x | Cut 0.5-0.7%/wk to 76-77 kg | 5K 26:30-27:30 / sub-26:00; first timed 100 m + 30 m fly |
 | 1.4 | Apr 26 - Jul 31 | 70.3 base | Swim 3, bike 3 (long ride to 3 h), run 4 (40-55 km), lift 2; 3:1 loading | Maintenance; carbs to load | Optional Olympic tri 2:40-2:55 |
-| 1.5 | Aug 1 - Goa 70.3 | 70.3 build, bricks, heat, taper | Swim 3, bike 3, run 3-4, lift 1-2; 2-wk taper | Maintenance at 75-77; race fuel 60-90 g/h | Goa 70.3 5:50-6:20 / sub-5:35 |
+| 1.5 | Aug 1 - Goa 70.3 | 70.3 build, bricks, heat, taper | Swim 3, bike 3, run 3-4, lift 1-2; 2-wk taper | Maintenance at 75-77; race fuel 60-90 g/h | Goa 70.3 6:05-6:35 / sub-5:50 |
 
 ### Separate sessions: cardio in the morning, lifting later or on non-run days
 
@@ -173,7 +190,7 @@ There is no direct trial of minimum sprint doses for maintaining speed in endura
 
 ### HM block stays with Garmin Coach; targets from current fitness
 
-**Plan:** Bangalore HM Dec 20: 2:02-2:06 likely, sub-2:00 reach.
+**Plan (closed):** Bangalore HM Dec 20: 2:02-2:06 likely, sub-2:00 reach. **Result:** chip 2:06:37 over ~20.4 km, about 2:11 for the full distance. Garmin Coach was replaced by a fixed plan on Oct 31.
 
 **Evidence: MODERATE** · Sources: [17], [58], [61]
 
@@ -299,13 +316,13 @@ Glucose absorption saturates around 60 g/h; glucose-fructose mixtures raise exog
 
 Most heat adaptations (heart rate, core temperature, sweat rate) occur in the first week and are complete by 10-14 days; sessions should be >=30 min on consecutive days [41].
 
-### Goa 70.3 target 5:50-6:20 likely, sub-5:35 reach
+### Goa 70.3 target 6:05-6:35 likely, sub-5:50 reach
 
 **Plan:** First 70.3, November 2027.
 
 **Evidence: ASSUMPTION** · Sources: [44], [61]
 
-Built from: swim ~45-48 min (1.9 km at your CSS-based endurance pace of ~2:26/100 m [61]); bike ~3:00-3:20 for a first-year cyclist (my assumption, no data); run ~1:55-2:05 off the bike in heat; transitions ~8 min. The men 25-29 median is 5:39:26 and the whole-field top 25% is under 5:16:29 [44], so the reach target is around the median, appropriate for a first attempt.
+Built from: swim ~45-48 min (1.9 km at your CSS-based endurance pace of ~2:26/100 m [61]); bike ~3:00-3:20 for a first-year cyclist (my assumption, no data); run ~2:10-2:20 off the bike in heat (fresh half ~1:56-1:58 at VDOT 37-38); transitions ~8 min. The run estimate was ~1:55-2:05 before the December 2026 review. The swim and bike estimates assume regular training: there were no swims after Oct 25 and two bike sessions in the autumn. The men 25-29 median is 5:39:26 and the whole-field top 25% is under 5:16:29 [44], so the reach target is a little slower than the median, appropriate for a first attempt.
 
 ### DEXA scan before the February cut
 
@@ -461,7 +478,7 @@ The course is a 3.8 km fjord swim (as cold as 10 C), 180 km bike with over 3,000
 | Window | Weight | Body fat | Phase |
 |---|---|---|---|
 | Now (Oct 2026) | 79-80 | ~16-18% (BIA) | - |
-| Dec 20 2026 | 77.5-78 | ~15% | small cut |
+| Dec 20 2026 | ~82.5 (measured; plan was 77.5-78) | not measured | maintenance, no cut |
 | Feb 2027 | 82-83 | ~15-16% | recomp |
 | Apr - Nov 2027 | 75.5-77 | 12-13% | cut, then hold |
 | Mar 2028 | ~80 | 13-15% | bulk |
@@ -519,21 +536,23 @@ Your ferritin was 27 (iron deficiency without anaemia) in Sep 2026 [61]; low ene
 
 ## J. Goal ladder (likely / reach)
 
+**Dec 2027 is re-based on the Dec 2026 race. Running and 70.3 values from Dec 2028 onward still use the old baseline (VDOT 36) and are under review until the April 2027 5K. Squat values from Dec 2028 are under review after the Feb 2027 block.**
+
 | Goal | Dec 2027 (23) | Dec 2028 (24) | 2030 (26) | 2032 (28) | 2034 (30) |
 |---|---|---|---|---|---|
-| VDOT (likely / reach) | 41 / 43 | 43 / 46 | 48 / 52 | 51 / 55 | 53 / 57 |
-| Mile | 6:35 / 6:20 | 6:20 / 6:00 | 5:47 / 5:24 | 5:30 / 5:09 | 5:20 / 5:00 |
-| 5K | 23:35 / 22:40 | 22:40 / 21:25 | 20:40 / 19:15 | 19:35 / 18:20 | 19:00 / 17:50 |
-| Half marathon | 1:48 / 1:44 | 1:44 / 1:38 | 1:35 / 1:28 | 1:30 / 1:24 | 1:27 / 1:22 |
+| VDOT (likely / reach) | 37-38 / 40 | 43 / 46 | 48 / 52 | 51 / 55 | 53 / 57 |
+| Mile | 7:07 / 6:44 | 6:20 / 6:00 | 5:47 / 5:24 | 5:30 / 5:09 | 5:20 / 5:00 |
+| 5K | 25:30 / 24:05 | 22:40 / 21:25 | 20:40 / 19:15 | 19:35 / 18:20 | 19:00 / 17:50 |
+| Half marathon | 1:57 / 1:51 | 1:44 / 1:38 | 1:35 / 1:28 | 1:30 / 1:24 | 1:27 / 1:22 |
 | Marathon (padded) | - | - | - | 3:15 / 3:00 | 3:07 / 2:55 |
-| 70.3 | 6:05 / 5:35 | - | 5:15 / 4:55 | 5:05 / 4:45 | 4:55 / 4:35 |
+| 70.3 | 6:05-6:35 / 5:50 | - | 5:15 / 4:55 | 5:05 / 4:45 | 4:55 / 4:35 |
 | Bench | 98-100 / 103 | 107-110 / 115 | 112-114 / 117 | 117 / 120 | 117-120 / 124 |
-| Squat | 125-130 / 137 | 145 / 159 | 155-159 / 168 | 159-165 / 168 | 159-168 / 168+ |
+| Squat | 115-120 / 130 | 145 / 159 | 155-159 / 168 | 159-165 / 168 | 159-168 / 168+ |
 | Deadlift | 150-155 / 162 | 170-175 / 186 | 182-186 / 196 | 186-190 / 196 | 186-196 / 196+ |
 | 100 m | baseline | -2-3% | 12.6-12.9 / 12.3 | maintain | - |
 | Bodyweight | 76-77 | 76-77 | 75-77 | 74-76 (race) | 75-77 |
 
-ASSUMPTION: the ladder is the VDOT and strength trajectories in section B converted to times [58][17]. The 95th-percentile line it aims at comes from race and lift distributions [49][50][51][52]: 5K sub-19, 10K sub-39, HM sub-1:25, marathon sub-3:00-3:10, mile sub-5:08, 70.3 ~sub-4:35, with Advanced lifting (bench 117-124, squat 159-168, deadlift 186-196). On the likely path most race-population marks arrive at ~29-31; on the reach path at ~27-28.
+ASSUMPTION: the ladder is the VDOT and strength trajectories in section B converted to times [58][17]. The 95th-percentile line it aims at comes from race and lift distributions [49][50][51][52]: 5K sub-19, 10K sub-39, HM sub-1:25, marathon sub-3:00-3:10, mile sub-5:08, 70.3 ~sub-4:35, with Advanced lifting (bench 117-124, squat 159-168, deadlift 186-196). On the original path most race-population marks arrived at ~29-31 (likely) or ~27-28 (reach). After the December 2026 review, expect later; new dates follow the April 2027 5K.
 
 ## References
 

@@ -24,209 +24,98 @@
     var start = new Date(data.meta.block_start).getTime();
     var diff = Date.now() - start;
     if (diff < 0) return 1;
-    return Math.max(1, Math.min(data.meta.block_weeks, Math.floor(diff / WEEK_MS) + 1));
+    return Math.max(1, Math.min(data.meta.block_weeks + 1, Math.floor(diff / WEEK_MS) + 1)); // block_weeks + 1 = block finished
   }
   function phaseFor(wk, phases) {
     for (var i = 0; i < phases.length; i++) if (wk >= phases[i].weeks[0] && wk <= phases[i].weeks[1]) return phases[i];
     return phases[phases.length - 1];
   }
-  function todayIndex(data) {
-    // 0=Mon..6=Sun; only meaningful once the block has started
-    if (Date.now() < new Date(data.meta.block_start).getTime()) return -1;
-    var d = new Date().getDay(); // 0=Sun..6=Sat
-    return d === 0 ? 6 : d - 1;
+  /* ---- Current phase (phase2): the dashboard reads the same data as the Plan page ---- */
+  function localMidnight(dateStr) { return new Date(dateStr + "T00:00:00"); }
+  function phaseWeek(P) {
+    // calendar-day maths in local time; 0 = not started, weeks.length + 1 = finished
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    var days = Math.round((today - localMidnight(P.start)) / 86400000);
+    return Math.max(0, Math.min(P.weeks.length + 1, Math.floor(days / 7) + 1));
   }
-
-  function layoutFor(data, wk) {
-    if (wk >= 3 && data.week_template_full) return data.week_template_full;
-    if (wk === 2 && data.week_template_wk2) return data.week_template_wk2;
-    return data.week_template;
-  }
-  function weekDates(wkData) {
-    if (!wkData || !wkData.start) return "";
-    var s = new Date(wkData.start);
-    var e = new Date(s.getTime() + 6 * 86400000);
-    return fmtShort(s.toISOString()) + " – " + fmtShort(e.toISOString());
-  }
-
-  function swimTargetFor(s, wkData, data) {
-    if (!s.swim_id || !wkData.swim || !wkData.swim.reps || !data.swim_sessions) return "aerobic swim";
-    var def = null;
-    for (var i = 0; i < data.swim_sessions.length; i++) if (data.swim_sessions[i].id === s.swim_id) def = data.swim_sessions[i];
-    if (!def) return "aerobic swim";
-    var n = wkData.swim.reps[def.scaled.key];
-    if (n == null) return def.name;
-    var main = def.scaled.label.replace("{n}", n);
-    var easy = (wkData.swim.reps.deload && s.swim_id === "S3") ? " (easy)" : "";
-    return def.name + " · " + main + easy;
-  }
-
-  function sessTarget(day, s, wkData, data) {
-    if (!wkData) return s.detail;
-    if (s.sport === "run") {
-      var t = s.title || "";
-      if (t.indexOf("(Coach)") !== -1) return s.detail; // Garmin Coach owns run programming
-      if (t.indexOf("Long") !== -1) return "HR ≤172 · " + wkData.run.long_km + "k — " + wkData.run.long_note;
-      if (t.indexOf("Speed") !== -1) return wkData.run.speed;
-      if (t.indexOf("Sprint") !== -1) return "6×12s hill sprints · full recovery + easy volume";
-      return "HR ≤150–158 · ~" + wkData.run.easy_km + "k easy";
+  function dowIndex() { var d = new Date().getDay(); return d === 0 ? 6 : d - 1; }
+  function daysFor(P, wk) { return P.weeks[wk - 1].days || P.days; }
+  function sessDetail(P, wk, s) {
+    var w = P.weeks[wk - 1];
+    if (s.run != null) return (w.run.split(" · ")[s.run] || w.run) + (s.detail ? " · " + s.detail : "");
+    if (s.from) {
+      // "only" / "skip" pick this day's part of a week line, e.g. Fri = the DL part; no match -> whole line
+      var all = w[s.from].split(" · "), part = all.filter(function(p) {
+        return s.only ? new RegExp(s.only).test(p) : !(s.skip && new RegExp(s.skip).test(p));
+      });
+      return (part.length ? part : all).join(" · ");
     }
-    if (s.sport === "swim") return swimTargetFor(s, wkData, data);
-    if (s.sport === "strength") {
-      if (s.title.indexOf("Lower") !== -1) return "squat · leg press · RDL · calves";
-      if (s.title.indexOf("Upper A") !== -1) return "heavy bench" + (wkData.strength && wkData.strength.bench ? " " + wkData.strength.bench : "") + " · rows · arms";
-      if (s.title.indexOf("Upper B") !== -1) return "weighted pull-up · OHP · incline · arms";
-      if (s.title.indexOf("Anterior") !== -1) return "chest · quads · arms · bench " + wkData.strength.bench;
-      if (s.title.indexOf("Posterior") !== -1) return "back · hams · triceps · rear delt";
-      if (s.title.indexOf("Upper") !== -1) return "2nd bench · back-heavy · arms";
-      return s.detail;
-    }
-    return s.detail;
+    return s.detail || "";
   }
-
-  function findActual(wkData, day, s) {
-    if (!wkData || !wkData.actuals) return null;
-    for (var i = 0; i < wkData.actuals.length; i++) {
-      var a = wkData.actuals[i];
-      if (a.day === day && a.sport === s.sport && (a.slot == null || a.slot === s.slot)) return a;
-    }
-    return null;
-  }
-  function statusBadge(a) {
-    if (a.badge) return a.badge;
-    return a.status; // "done" / "missed" / "modified"
-  }
+  function sessLines(P, s) { return s.leg != null ? P.leg_days[s.leg].items : (s.lines || []); }
 
   function renderThisWeek(data, wk, curWk) {
-    var wkData = null;
-    for (var i = 0; i < data.block.length; i++) if (data.block[i].week === wk) wkData = data.block[i];
-    var phase = phaseFor(wk, data.phases);
-    var isCurrent = wk === curWk;
-    var tIdx = isCurrent ? todayIndex(data) : -1;
+    var P = data.phase2, w = P.weeks[wk - 1];
+    var tIdx = wk === curWk ? dowIndex() : -1;
     var sec = el("div", { class: "section", id: "thisweek" });
-    var heading = isCurrent ? "This Week" : (wk < curWk ? "Week " + wk + " — recap" : "Week " + wk + " — planned");
-    sec.appendChild(h2(heading));
-
+    sec.appendChild(h2(wk === curWk ? "This Week" : "Week " + wk + (wk < curWk ? " — past" : " — planned")));
     var head = el("div", { class: "week-head" });
-    var dates = weekDates(wkData);
-    head.appendChild(el("div", { class: "phase", html: "Phase " + phase.id + " — " + phase.name + (dates ? ' <small>· ' + dates + '</small>' : "") + (wkData && wkData.deload ? " <small>· deload week</small>" : "") }));
-    if (wkData) {
-      head.appendChild(el("div", { class: "focus", html:
-        '<span class="sp">Run</span> long ' + wkData.run.long_km + 'k · speed ' + wkData.run.speed +
-        ' &nbsp;·&nbsp; <span class="sw">Swim</span> ' + (wkData.swim.total_m / 1000).toFixed(1) + 'k · ' + wkData.swim.sessions + ' sessions' }));
-    }
+    head.appendChild(el("div", { class: "phase", html: w.focus + " <small>· " + w.dates + "</small>" }));
+    head.appendChild(el("div", { class: "focus", html: '<span class="sp">Run</span> ' + w.run + ' &nbsp;·&nbsp; <span style="color:var(--strength)">Walks</span> ' + w.walks }));
     sec.appendChild(head);
-
-    var template = layoutFor(data, wk);
     var grid = el("div", { class: "week-grid" });
-    template.forEach(function(t, idx) {
+    daysFor(P, wk).forEach(function(t, idx) {
       var isToday = idx === tIdx;
-      var primary = t.sessions[0].sport;
-      var day = el("div", { class: "day" + (isToday ? " today" : ""), style: "--sport:var(--" + primary + ")" });
+      var day = el("div", { class: "day" + (isToday ? " today" : ""), style: "--sport:var(--" + t.sessions[0].sport + ")" });
       day.appendChild(el("div", { class: "dow" }, [ el("span", { text: t.day }), isToday ? el("span", { class: "now", text: "TODAY" }) : null ]));
       var sessions = el("div", { class: "sessions" });
       t.sessions.forEach(function(s) {
-        var act = findActual(wkData, t.day, s);
-        var sess = el("div", { class: "sess" + (act && act.status ? " " + act.status : ""), style: "--sport:var(--" + s.sport + ")" });
-        sess.appendChild(el("div", { class: "sess-head" }, [
-          s.sport,
-          s.slot ? el("span", { class: "slot", text: s.slot }) : null,
-          act && act.status ? el("span", { class: "sess-status " + act.status, text: statusBadge(act) }) : null
+        sessions.appendChild(el("div", { class: "sess", style: "--sport:var(--" + s.sport + ")" }, [
+          el("div", { class: "sess-head" }, [ s.sport, s.slot ? el("span", { class: "slot", text: s.slot }) : null ]),
+          el("div", { class: "sess-ttl", text: s.title }),
+          el("div", { class: "sess-tgt", text: sessDetail(P, wk, s) })
         ]));
-        sess.appendChild(el("div", { class: "sess-ttl", text: s.title }));
-        sess.appendChild(el("div", { class: "sess-tgt", text: (act && act.tgt) ? act.tgt : sessTarget(t.day, s, wkData, data) }));
-        sessions.appendChild(sess);
       });
       day.appendChild(sessions);
       grid.appendChild(day);
     });
     sec.appendChild(grid);
-    if (wkData && wkData.swim.note) sec.appendChild(el("div", { class: "callout", html: "Swim note (wk " + wk + "): " + wkData.swim.note }));
+    if (w.note) sec.appendChild(el("div", { class: "callout", text: w.note }));
     return sec;
   }
 
-  function swimDetailLines(s, wkData, data) {
-    if (!s.swim_id || !data.swim_sessions) return [];
-    var def = null;
-    for (var i = 0; i < data.swim_sessions.length; i++) if (data.swim_sessions[i].id === s.swim_id) def = data.swim_sessions[i];
-    if (!def) return [];
-    var lines = def.fixed.slice();
-    if (wkData && wkData.swim && wkData.swim.reps) {
-      var n = wkData.swim.reps[def.scaled.key];
-      if (n != null) {
-        var main = "main: " + def.scaled.label.replace("{n}", n) + ((wkData.swim.reps.deload && s.swim_id === "S3") ? " (easy — no sprint today)" : "");
-        lines.splice(lines.length - 1, 0, main);
-      }
-    }
-    return lines;
-  }
-  function strengthLines(title, wkData, data) {
-    if (!data.strength_split) return [];
-    // longest split-day name that prefixes the session title ("Upper A (bench)" -> "Upper A")
-    var day = null;
-    data.strength_split.days.forEach(function(dd) {
-      if (title.indexOf(dd.name) === 0 && (!day || dd.name.length > day.name.length)) day = dd;
-    });
-    if (!day) return [];
-    var lines = [];
-    if ((day.name === "Anterior" || day.name === "Upper A") && wkData && wkData.strength) lines.push("Bench today: " + wkData.strength.bench);
-    day.lifts.forEach(function(x) { lines.push(x.n + " · " + x.s + " set" + (parseInt(x.s, 10) > 1 ? "s" : "") + (x.tag ? " (" + x.tag + ")" : "")); });
-    return lines;
-  }
-
   function renderToday(data, curWk) {
+    var P = data.phase2;
     var sec = el("div", { class: "section today-panel", id: "todaypanel" });
-    var tIdx = todayIndex(data);
-    var now = new Date();
-    var header = el("div", { class: "th" }, [
+    sec.appendChild(el("div", { class: "th" }, [
       el("span", { text: "Today's session" }),
-      el("span", { class: "td", text: now.toLocaleDateString("en-IN", { weekday: "long", month: "short", day: "numeric" }) })
-    ]);
-    sec.appendChild(header);
-    if (tIdx < 0) { sec.appendChild(el("div", { class: "today-card" }, [ el("div", { class: "tc-d", text: "The block hasn't started yet." }) ])); return sec; }
-
-    var wkData = null;
-    for (var i = 0; i < data.block.length; i++) if (data.block[i].week === curWk) wkData = data.block[i];
-    var day = layoutFor(data, curWk)[tIdx];
-
+      el("span", { class: "td", text: new Date().toLocaleDateString("en-IN", { weekday: "long", month: "short", day: "numeric" }) })
+    ]));
+    if (curWk < 1 || curWk > P.weeks.length) {
+      sec.appendChild(el("div", { class: "today-card" }, [ el("div", { class: "tc-d",
+        text: curWk < 1 ? "This phase hasn't started yet." : "This phase has finished. The dashboard needs the next plan; the weeks below are history." }) ]));
+      return sec;
+    }
+    var day = daysFor(P, curWk)[dowIndex()];
     day.sessions.forEach(function(s) {
       var card = el("div", { class: "today-card", style: "--sport:var(--" + s.sport + ")" });
       card.appendChild(el("div", { class: "tc-h" }, [ s.sport, s.slot ? el("span", { class: "slot", text: s.slot }) : null ]));
       card.appendChild(el("div", { class: "tc-t", text: s.title }));
-      card.appendChild(el("div", { class: "tc-d", text: sessTarget(day.day, s, wkData, data) }));
-      var lines = s.sport === "swim" ? swimDetailLines(s, wkData, data)
-                : s.sport === "strength" ? strengthLines(s.title, wkData, data) : [];
-      if (lines.length) {
-        var ul = el("ul");
-        lines.forEach(function(l) { ul.appendChild(el("li", { html: l })); });
-        card.appendChild(ul);
-      }
+      card.appendChild(el("div", { class: "tc-d", text: sessDetail(P, curWk, s) }));
+      var lines = sessLines(P, s);
+      if (lines.length) card.appendChild(el("ul", {}, lines.map(function(l) { return el("li", { text: l }); })));
       sec.appendChild(card);
     });
-
-    // Run prep (warmup + form cues) — shown whenever today has a run
-    var hasRun = day.sessions.some(function(s) { return s.sport === "run"; });
-    if (hasRun && data.run_prep) {
-      var rp = data.run_prep;
+    // Run prep (warmup + form cues): shown whenever today has a run
+    if (data.run_prep && day.sessions.some(function(s) { return s.sport === "run"; })) {
       var prep = el("div", { class: "today-card runprep", style: "--sport:var(--run)" });
       prep.appendChild(el("div", { class: "tc-h" }, [ "Run prep", el("span", { class: "slot", text: "warmup + cues" }) ]));
-      if (rp.warmup && rp.warmup.length) {
-        prep.appendChild(el("div", { class: "rp-lbl", text: "Warmup" }));
-        var wu = el("ul", { class: "rp-list" });
-        rp.warmup.forEach(function(l) { wu.appendChild(el("li", { html: l })); });
-        prep.appendChild(wu);
-      }
-      if (rp.cues && rp.cues.length) {
-        prep.appendChild(el("div", { class: "rp-lbl", text: "Form cues" }));
-        var cu = el("ul", { class: "rp-list cues" });
-        rp.cues.forEach(function(l) { cu.appendChild(el("li", { html: l })); });
-        prep.appendChild(cu);
-      }
+      [["Warmup", data.run_prep.warmup, "rp-list"], ["Form cues", data.run_prep.cues, "rp-list cues"]].forEach(function(g) {
+        if (!g[1] || !g[1].length) return;
+        prep.appendChild(el("div", { class: "rp-lbl", text: g[0] }));
+        prep.appendChild(el("ul", { class: g[2] }, g[1].map(function(l) { return el("li", { html: l }); })));
+      });
       sec.appendChild(prep);
-    }
-
-    if (day.sessions.length === 1 && day.sessions[0].sport === "rest") {
-      // rest day already shown as a card
     }
     return sec;
   }
@@ -434,7 +323,7 @@
     var bands = el("div", { class: "phase-bands" });
     var curPhase = phaseFor(wk, data.phases);
     data.phases.forEach(function(p) {
-      var band = el("div", { class: "band" + (p.id === curPhase.id ? " active" : "") });
+      var band = el("div", { class: "band" + (wk <= data.meta.block_weeks && p.id === curPhase.id ? " active" : "") });
       band.appendChild(el("div", { class: "bp", text: "Phase " + p.id + " · wk " + p.weeks[0] + "–" + p.weeks[1] }));
       band.appendChild(el("div", { class: "bn", text: p.name }));
       band.appendChild(el("div", { class: "bnote", text: p.note }));
@@ -654,11 +543,11 @@
     var rh = data.running_history;
     if (!rh || !rh.monthly || !rh.monthly.length) return null;
     var sec = el("div", { class: "section" });
-    sec.appendChild(h2("Running Journey — 7-month volume"));
-    var mx = rh.monthly.reduce(function(a, m) { return Math.max(a, m.km); }, 0);
+    sec.appendChild(h2("Running Journey — monthly volume"));
+    var pk = rh.monthly.reduce(function(a, m) { return m.km > a.km ? m : a; });
     var chips = el("div", { class: "log-stats", style: "margin:0 0 1rem" });
     var totalKm = rh.monthly.reduce(function(a, m) { return a + m.km; }, 0);
-    [["Started", "Feb '26"], ["Total run", Math.round(totalKm) + " km"], ["Peak month", "Aug · 98 km"], ["Longest", "18.0 km"]].forEach(function(p) {
+    [["Started", "Feb '26"], ["Total run", Math.round(totalKm) + " km"], ["Peak month", pk.m + " · " + Math.round(pk.km) + " km"], ["Longest", rh.longest]].forEach(function(p) {
       chips.appendChild(el("div", { class: "st", html: "<span>" + p[0] + "</span><b>" + p[1] + "</b>" }));
     });
     sec.appendChild(chips);
@@ -666,14 +555,14 @@
     card.appendChild(el("h3", { html: '<span class="swatch" style="width:9px;height:9px;border-radius:3px;background:var(--run);display:inline-block"></span> Monthly run volume (km) · line = longest run' }));
     card.appendChild(el("canvas", { id: "runHistChart" }));
     sec.appendChild(card);
-    sec.appendChild(el("div", { class: "callout", html: "<b>The arc:</b> Feb start → ~56 km March peak (first 10k) → <b>April patellar-tendon reset</b> (16 km, the too-much-too-soon lesson — sparked the cadence focus) → disciplined rebuild → biggest-ever August (98 km, first 17–18k long runs)." }));
+    if (rh.arc) sec.appendChild(el("div", { class: "callout", html: rh.arc }));
 
     // efficiency scatter
     if (data.efficiency && data.efficiency.points) {
       var effCard = el("div", { class: "chart-card", style: "margin-top:1rem" });
-      effCard.appendChild(el("h3", { html: '<span class="cl" style="display:inline-flex;gap:0.5rem"><i style="width:9px;height:9px;border-radius:2px;background:#fbbf24;display:inline-block"></i>Huawei (Feb–Jun) &nbsp;<i style="width:9px;height:9px;border-radius:2px;background:#4ade80;display:inline-block"></i>Garmin (Jul–Aug)</span>' }));
+      effCard.appendChild(el("h3", { html: '<span class="cl" style="display:inline-flex;gap:0.5rem"><i style="width:9px;height:9px;border-radius:2px;background:#fbbf24;display:inline-block"></i>Huawei (Feb–Jun) &nbsp;<i style="width:9px;height:9px;border-radius:2px;background:#4ade80;display:inline-block"></i>Garmin (Jul–Dec)</span>' }));
       effCard.appendChild(el("canvas", { id: "effChart" }));
-      effCard.appendChild(el("div", { class: "css-box", html: "<b>How to read it:</b> each dot is a run — avg HR (x) vs pace (y, faster = higher). Pre-Garmin dots all sit right of HR 160 (<b>ran hot from day one</b>, regardless of pace). Garmin long runs cluster left at 153–156 — the discipline shift — and faster for a given HR." }));
+      if (data.efficiency.read) effCard.appendChild(el("div", { class: "css-box", html: data.efficiency.read }));
       sec.appendChild(effCard);
     }
 
@@ -742,7 +631,7 @@
     var m = data.running_history.monthly;
     var colors = m.map(function(x) {
       if (x.flag === "patellar tendon") return "rgba(240,120,95,0.85)";
-      if (x.flag === "Garmin era" || x.flag === "biggest ever") return "rgba(74,222,128,0.9)";
+      if (x.garmin) return "rgba(74,222,128,0.9)";
       return "rgba(74,222,128,0.45)";
     });
     new Chart(el0, {
@@ -1111,13 +1000,11 @@
     var sec = el("div", { class: "section" });
     sec.appendChild(h2("Hybrid Read — lifting × triathlon"));
     var pts = [
-      "<b>Posterior chain is the win.</b> Single-leg RDL and loaded calf work have climbed hard since early Aug — the exact tissue (hamstrings, glutes, calves/Achilles) that builds running durability and protects the shins. Lifting is actively feeding the run, not competing with it.",
-      "<b>Bench is building again.</b> Feet-up bench 79 → 93 kg e1RM in 5 weeks (70×10 on Oct 6) — equal to the regular-bench best with no leg drive. Close-grip steady at 84. Regular bench has been capped at 93 since June; with feet-up there, a 95+ regular e1RM is likely on the next fresh test.",
-      "<b>Weak spots: vertical pull + overhead press.</b> Bodyweight pull-up max reps slid from ~20 (July) to 10–15 (Sept) and weighted pull-ups stopped in June; DB shoulder press e1RM drifted 65 → 58 kg (always after bench). Both are lifetime-goal lifts — give pull-ups a first-slot day.",
-      "<b>Legs are minimum-dose.</b> Since mid-Sept, 0–5 quad and 0–2 posterior sets/week (last real anterior day Sep 17). That's enough to maintain strength in race weeks (1 session/wk at held intensity — Spiering 2021), but the running-economy benefit of heavy lower-body work needs it back after the 10K.",
-      "<b>Volume is back/shoulder heavy by design.</b> Pressing + arms are protected while standalone back stays leaner than it looks, because swimming (2×/wk) already floods lats/rear-delt. The body-part shares reflect that intentional lopsidedness.",
-      "<b>Watch the collision points.</b> Heavy posterior-chain days (SL-RDL, calves) share tissue with running. From Oct 12 the Lower day sits on Monday with no run Tuesday, so heavy legs are ~36 h before the easy run, ~60 h before quality and 6 days before the long run.",
-      "<b>Frequency is realistic.</b> ~2.4 lifting sessions/week through a demanding run block — sustainable hybrid load, not overreaching. The cut is being paid for out of bench numbers, which is the right muscle to sacrifice temporarily."
+      "<b>Squat is climbing with room left.</b> 80 → 85 → 90 kg × 5 across October to December, and the 90s were only RPE 6–7. e1RM 105, with about 115 the realistic February target.",
+      "<b>Deadlift is parked, not lost.</b> 130×3 @ RPE 8 (e1RM 143) in October and November. It was kept out before the half marathon to protect a hamstring niggle, and returns light in Phase 2 week 1.",
+      "<b>Bench held but did not grow in the run block.</b> Best 95.7 kg e1RM (70×11, Oct 14), then 91–93 through December. Phase 2 trains it 3× a week, with a 1RM test Feb 8–14.",
+      "<b>Weighted pull-ups are holding.</b> +17.5 kg × 4 since late October. They get the first slot on Sunday Upper B.",
+      "<b>Watch the collision points.</b> No bench the day after an evening run of 8 km or more, and no pressing on consecutive days."
     ];
     var ul = el("ul", { class: "log-insight", style: "--sport:var(--strength)" });
     pts.forEach(function(p) { ul.appendChild(el("li", { html: p })); });
@@ -1190,7 +1077,7 @@
     }).then(function(L) {
       app.appendChild(renderLiftHeader(L));
       var bg = renderBenchGoal(L, plan); if (bg) app.appendChild(bg);
-      var bp = renderBenchProgression(plan, currentBlockWeek(plan)); if (bp) app.appendChild(bp);
+      if (currentBlockWeek(plan) <= plan.meta.block_weeks) { var bp = renderBenchProgression(plan, currentBlockWeek(plan)); if (bp) app.appendChild(bp); }
       app.appendChild(renderTrajectories(L));
       app.appendChild(renderVolumeByPart(L));
       app.appendChild(renderHybridInsights(L, plan));
@@ -1268,6 +1155,7 @@
         if (hm.day_before) curPane.appendChild(bulletCard("Day before (Sat)", hm.day_before));
       }
       var npSec = renderNextPhase(data); if (npSec) curPane.appendChild(npSec);
+      curPane.appendChild(renderHrZones(data));
 
       var prSec = renderPhaseReview(data); if (prSec) arcPane.appendChild(prSec);
       arcPane.appendChild(el("div", { class: "pr-archive", text: "Phase 1 block plan (Aug 10 – Oct 31) and old reference" }));
@@ -1276,7 +1164,6 @@
       var bpSec = renderBenchProgression(data, wk); if (bpSec) arcPane.appendChild(bpSec);
       var sbSec = renderSpeedBlock(data, wk); if (sbSec) arcPane.appendChild(sbSec);
       arcPane.appendChild(renderSwim(data));
-      arcPane.appendChild(renderHrZones(data));
       app.appendChild(curPane); app.appendChild(arcPane);
       if (location.hash === "#archive") show("archive");
       return;
@@ -1296,7 +1183,8 @@
     }
 
     /* ---- dashboard ---- */
-    var viewWk = wk;
+    var P2 = data.phase2, nWeeks = P2.weeks.length, curWk = phaseWeek(P2);
+    var viewWk = Math.max(1, Math.min(nWeeks, curWk)), homeWk = viewWk;
     buildDashboardToolbar();
     var weeknav = document.getElementById("weeknav");
     function renderWeekNav() {
@@ -1304,25 +1192,25 @@
       var prev = el("button", { type: "button", "aria-label": "Previous week" }, ["‹"]);
       prev.disabled = viewWk <= 1;
       prev.onclick = function() { if (viewWk > 1) { viewWk--; refreshWeek(); } };
-      var chip = el("span", { class: "weekchip" + (viewWk !== wk ? " other" : ""),
-        title: viewWk !== wk ? "Back to current week" : "" }, ["Week " + viewWk + " / " + data.meta.block_weeks]);
-      if (viewWk !== wk) chip.onclick = function() { viewWk = wk; refreshWeek(); };
+      var chip = el("span", { class: "weekchip" + (viewWk !== homeWk ? " other" : ""),
+        title: viewWk !== homeWk ? "Back to current week" : "" }, ["Week " + viewWk + " / " + nWeeks]);
+      if (viewWk !== homeWk) chip.onclick = function() { viewWk = homeWk; refreshWeek(); };
       var next = el("button", { type: "button", "aria-label": "Next week" }, ["›"]);
-      next.disabled = viewWk >= data.meta.block_weeks;
-      next.onclick = function() { if (viewWk < data.meta.block_weeks) { viewWk++; refreshWeek(); } };
+      next.disabled = viewWk >= nWeeks;
+      next.onclick = function() { if (viewWk < nWeeks) { viewWk++; refreshWeek(); } };
       weeknav.appendChild(prev); weeknav.appendChild(chip); weeknav.appendChild(next);
     }
     function refreshWeek() {
       renderWeekNav();
-      var fresh = renderThisWeek(data, viewWk, wk);
+      var fresh = renderThisWeek(data, viewWk, curWk);
       var old = document.getElementById("thisweek");
       old.parentNode.replaceChild(fresh, old);
     }
     renderWeekNav();
 
     var nt = renderNotice(data); if (nt) app.appendChild(nt);
-    app.appendChild(renderToday(data, wk));
-    app.appendChild(renderThisWeek(data, viewWk, wk));
+    app.appendChild(renderToday(data, curWk));
+    app.appendChild(renderThisWeek(data, viewWk, curWk));
     var rs = renderRaceStrip(data); if (rs) app.appendChild(rs);
     app.appendChild(renderMetricsGrid(data));
     var wtSec = renderWeight(data); if (wtSec) app.appendChild(wtSec);

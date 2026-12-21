@@ -5,8 +5,8 @@
   "block_name": "Block 1 — HIM Base → Build",
   "block_start": "2026-08-10",
   "block_weeks": 12,
-  "updated": "2026-12-13",
-  "note": "Procam Slam cancelled Aug 2026. Training now serves the Goa 70.3 half-ironman; Bangalore HM (Dec 20 — moved from Dec 13) is the near-term target. Run and swim are equal priorities; no running past 21k. Old 48-week Procam plan archived in database.json."
+  "updated": "2026-12-21",
+  "note": "Phase 2 (Dec 21 – Feb 14) drives the dashboard from phase2.weeks / phase2.days. The 12-week block below meta.block_start is archived history. A-race: Goa 70.3 (~Nov 2027). No running past 21k."
  },
  "bloodwork": {
   "panel_date": "2026-09-13",
@@ -38,14 +38,14 @@
  "athlete": {
   "name": "Saumya Mishra",
   "age": 22,
-  "bodyweight_kg": 80,
-  "weight_target_kg": 75,
+  "bodyweight_kg": 82.5,
+  "weight_target_kg": 76.5,
   "location": "Bengaluru — run mornings (heat)"
  },
  "weight": {
   "unit": "kg",
   "since": "2026-08-03",
-  "note": "Manual scale weigh-ins. Jul 4 profile default excluded.",
+  "note": "Manual weigh-ins. Nov 15 and Dec 12 are approximate (~82, ~82.5). Oct rise is mostly creatine water, glycogen and fluids.",
   "points": [
    {
     "date": "2026-08-03",
@@ -78,51 +78,90 @@
    {
     "date": "2026-09-01",
     "kg": 79.7
+   },
+   {
+    "date": "2026-09-10",
+    "kg": 79.8
+   },
+   {
+    "date": "2026-09-14",
+    "kg": 79.8
+   },
+   {
+    "date": "2026-09-15",
+    "kg": 79.3
+   },
+   {
+    "date": "2026-09-17",
+    "kg": 79.2
+   },
+   {
+    "date": "2026-09-30",
+    "kg": 79.1
+   },
+   {
+    "date": "2026-10-07",
+    "kg": 81.5
+   },
+   {
+    "date": "2026-11-15",
+    "kg": 82.0
+   },
+   {
+    "date": "2026-12-12",
+    "kg": 82.5
    }
   ]
  },
  "metrics": [
   {
+   "id": "hm",
+   "label": "Half marathon",
+   "value": "2:06:37",
+   "unit": "",
+   "sport": "run",
+   "note": "Dec 20 · ~20.4 km run at 6:12/km, HR 184 · worth ~2:11 over a full 21.1"
+  },
+  {
+   "id": "vdot",
+   "label": "Race fitness (VDOT)",
+   "value": "32.8",
+   "unit": "",
+   "sport": "run",
+   "note": "from the half marathon · target 37–38 by Dec 2027"
+  },
+  {
    "id": "vo2max",
-   "label": "VO₂max",
-   "value": "46.7",
+   "label": "VO₂max (Garmin)",
+   "value": "44.2",
    "unit": "",
    "sport": "run",
-   "trend": "up",
-   "note": "38.9 (Jul 8) → 46.7 precise (Oct 7) · 'Good' for 20–29 · Productive"
+   "note": "Dec 20, after the race · peak 48 (Nov 10) · 38.9 in Jul · reads well above race fitness"
   },
   {
-   "id": "endurance",
-   "label": "Endurance Score",
-   "value": "5294",
-   "unit": "",
-   "sport": "run",
-   "trend": "up",
-   "note": "Intermediate · 4774 (mid-Jul) → 5294 (Oct 5); 'Trained' at 5800"
-  },
-  {
-   "id": "comp_pace",
-   "label": "Comp pace",
-   "value": "7:00",
+   "id": "threshold",
+   "label": "Threshold pace",
+   "value": "5:50–5:55",
    "unit": "/km",
    "sport": "run",
-   "note": "sub-172 sustainable · Aug 23 long run 7:05 @ HR166"
-  },
-  {
-   "id": "lt_pace",
-   "label": "LT pace",
-   "value": "5:24",
-   "unit": "/km",
-   "sport": "run",
-   "note": "Oct 4 app value (API speed field disagrees — trust app) · FTP 347 W / 4.39 W·kg⁻¹"
+   "note": "from real sessions · don't use Garmin's LT pace"
   },
   {
    "id": "lthr",
    "label": "LTHR",
-   "value": "181",
+   "value": "185",
    "unit": "bpm",
    "sport": "run",
-   "note": "181 (stable since Sep 13) · long-run cap 172 · easy cap 162"
+   "note": "set after the HM · easy runs ≤162 · retest mid-Feb"
+  },
+  {
+   "id": "endurance",
+   "label": "Endurance Score",
+   "value": "5355",
+   "unit": "",
+   "sport": "run",
+   "trend": "up",
+   "note": "Intermediate (Dec 21) · 4774 mid-Jul · 'Trained' at 5800"
   },
   {
    "id": "swim_css",
@@ -131,17 +170,33 @@
    "unit": "/100m",
    "sport": "swim",
    "trend": "flat",
-   "note": "Aug 22 test · 400 8:35 / 192 3:47 · endur ~2:26, thresh 2:18, speed ~2:14"
+   "note": "Aug 22 test, now old · Oct 21 comeback swim: ~2:35–2:40/100 @ HR ~165 · no swims since Oct 25"
   },
   {
    "id": "bench",
-   "label": "Bench",
-   "value": "95.7",
+   "label": "Bench e1RM",
+   "value": "93.3",
    "unit": "kg",
    "sport": "strength",
    "target": 100,
    "from": 82.5,
-   "note": "e1RM — 70×11 (Oct 14), first regular-bench PR since March (93.3 cap) · → 100 kg (~Feb 2027)"
+   "note": "80×5 (Nov 28) · best 95.7 (70×11, Oct 14) · test Feb 8–14"
+  },
+  {
+   "id": "squat",
+   "label": "Squat e1RM",
+   "value": "105",
+   "unit": "kg",
+   "sport": "strength",
+   "note": "90×5 ×3 @ RPE 6–7 (Dec 3) · target ~115 by Feb"
+  },
+  {
+   "id": "deadlift",
+   "label": "Deadlift e1RM",
+   "value": "143",
+   "unit": "kg",
+   "sport": "strength",
+   "note": "130×3 @ RPE 8 (Oct 29) · target ~150 by Feb"
   }
  ],
  "races": [
@@ -162,7 +217,7 @@
    "date": "2026-12-20",
    "distance_km": 21.1,
    "priority": "B",
-   "role": "Near-term target · local, ideal temp",
+   "role": "First half marathon · RESULT 2:06:37 (~20.4 km run, 6:12/km, HR 184, no fade)",
    "start": "21.1K flag-off 05:40 (be in by 04:40, Gate C)",
    "plan": "0–5 km pace 6:12–6:35 · 5–18.1 km HR cap 176 · last 3 km open · Red Bull 05:00, Fast&Up 5 km, Unived caffeine 10 & 15 km (~280 mg) · Verity Sense on",
    "morning": [
@@ -463,7 +518,7 @@
    "note": "Race-pace long-run segments, LT cruise work, long continuous swims."
   }
  ],
- "next_phase_note": "After the Bangalore HM (Dec 20): Meso 1.2 bench block Dec 21 – Feb 14, recomp at maintenance (~82–83 kg, changed Dec 12 from lean bulk). Lift 4× (Mon Lower + power bench, Tue Upper A, Thu deadlift + Upper C, Fri Upper B); run 3× easy by time with strides/hill strides, Sat long 60–75′; 2–3 incline walks or swims. Bench test Feb 8–14, then cut Feb 15 – Apr 25 to 76–77.",
+ "next_phase_note": "After the Bangalore HM: Phase 2 (Dec 21 – Feb 14), recomp at ~82–83 kg. Current weekly layout is on the Current block tab. Bench test Feb 8–14, then the cut Feb 15 – Apr 25 to 76–77.",
  "block": [
   {
    "week": 1,
@@ -832,6 +887,439 @@
   }
  ],
  "sessions": [
+  {
+   "date": "2026-12-20",
+   "sport": "run",
+   "week": 19,
+   "title": "Bangalore Half Marathon: 2:06:37, even pacing, strong finish",
+   "verdict": "First half marathon, and no fade. The last 10 km was the fastest 10 km.",
+   "stats": [
+    {
+     "l": "Chip",
+     "v": "2:06:37"
+    },
+    {
+     "l": "Distance run",
+     "v": "~20.4 km"
+    },
+    {
+     "l": "Pace",
+     "v": "6:12/km"
+    },
+    {
+     "l": "Avg HR",
+     "v": "184 (max 194)"
+    },
+    {
+     "l": "Best 10 km",
+     "v": "1:01:51"
+    },
+    {
+     "l": "Power",
+     "v": "~316 W"
+    }
+   ],
+   "headline": "Halves 6:16 / 6:09 per km (6:12 / 6:09 without a 40 s stop). Last km ~5:42 at HR 191. Start 04:00, 19 °C, dew point 18.",
+   "insight": [
+    "Worth ~2:11 over a full 21.1 km, VDOT ~32.8.",
+    "Pace:HR drift ~1%: durability is good, volume is the next limiter.",
+    "LTHR moved from 182 to 185.",
+    "Full card on the Plan page."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "sport": "run",
+   "week": 19,
+   "title": "Race week: 3×1 km at HM pace",
+   "verdict": "Short sharpener, 4 days out.",
+   "stats": [
+    {
+     "l": "Distance",
+     "v": "4.8 km · 34:12"
+    },
+    {
+     "l": "Avg HR",
+     "v": "164 (max 181)"
+    }
+   ],
+   "headline": "Last quality session before the half marathon.",
+   "insight": []
+  },
+  {
+   "date": "2026-12-13",
+   "sport": "run",
+   "week": 18,
+   "title": "12 km, capped Z2/Z3, in carbon shoes",
+   "verdict": "A smooth last long effort before the race.",
+   "stats": [
+    {
+     "l": "Distance",
+     "v": "12.1 km · 1:26"
+    },
+    {
+     "l": "Pace",
+     "v": "7:09/km"
+    },
+    {
+     "l": "Avg HR",
+     "v": "165 (max 182)"
+    }
+   ],
+   "headline": "Final longer run before race week.",
+   "insight": [
+    "Second run in the carbon-plate shoes."
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "sport": "run",
+   "week": 18,
+   "title": "Treadmill 2×12′ @ 9.5 km/h",
+   "verdict": "Hot gym pushed HR far above what the pace costs outdoors.",
+   "stats": [
+    {
+     "l": "Distance",
+     "v": "5.6 km · 39:12"
+    },
+    {
+     "l": "Rep pace",
+     "v": "~6:19/km"
+    },
+    {
+     "l": "Rep HR",
+     "v": "189–194"
+    }
+   ],
+   "headline": "HM-pace rehearsal and first run in carbon plates.",
+   "insight": [
+    "Hot indoor running inflates HR by 10–20 bpm: judge it by pace."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "sport": "strength",
+   "week": 18,
+   "title": "Light combined day: squat 80×5 ×2, bench 80×4",
+   "verdict": "Taper week, one session instead of two.",
+   "stats": [
+    {
+     "l": "Bench",
+     "v": "80×4 · 70×8/8/5"
+    },
+    {
+     "l": "Squat",
+     "v": "80×5 ×2 @ 6"
+    },
+    {
+     "l": "Pulldown",
+     "v": "75×12/10"
+    }
+   ],
+   "headline": "Last lift before the race. Calf raise 60×14, 65×11.",
+   "insight": [
+    "Bench 80×4 matches Dec 6, down from 80×5 on Nov 28 (off creatine)."
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "sport": "run",
+   "week": 17,
+   "title": "Long run 19 km: 14 easy + 5 @ HM pace",
+   "verdict": "The key half marathon rehearsal, and the longest training run.",
+   "stats": [
+    {
+     "l": "Distance",
+     "v": "19.0 km · 2:06"
+    },
+    {
+     "l": "Pace",
+     "v": "6:37/km"
+    },
+    {
+     "l": "Avg HR",
+     "v": "169 (max 181)"
+    },
+    {
+     "l": "Power",
+     "v": "292 W"
+    }
+   ],
+   "headline": "Evening run with short breaks, after Upper in the morning.",
+   "insight": [
+    "Hamstring held up with no symptoms."
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "sport": "strength",
+   "week": 17,
+   "title": "Upper: bench 80×4, back-offs dropped to 65",
+   "verdict": "Flat bench the morning after a 9.7 km evening run.",
+   "stats": [
+    {
+     "l": "Bench",
+     "v": "80×4 @ 8.5 · 70×8 · 65×8 ×2"
+    },
+    {
+     "l": "Close grip",
+     "v": "60×12/10"
+    }
+   ],
+   "headline": "Low food the day before and a short turnaround.",
+   "insight": [
+    "Rule from here: no bench the day after a semi-long evening run."
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "sport": "strength",
+   "week": 17,
+   "title": "Lower: squat 90×5 ×3 @ RPE 6–7",
+   "verdict": "Best squat day of the phase, with room left.",
+   "stats": [
+    {
+     "l": "Squat",
+     "v": "90×5 ×3 @ 6–7"
+    },
+    {
+     "l": "Split squat",
+     "v": "60×10 ×2"
+    },
+    {
+     "l": "Calf raise",
+     "v": "60×12 ×2"
+    }
+   ],
+   "headline": "One set of single-leg RDL, then stopped when the hamstring spoke up. No deadlift.",
+   "insight": [
+    "e1RM 105 from sets that were not hard."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "sport": "run",
+   "week": 17,
+   "title": "VO2: 3×1 km at 5:18–5:20",
+   "verdict": "Three on-target reps; the fourth was cut for time, high HR and a hamstring niggle.",
+   "stats": [
+    {
+     "l": "Reps",
+     "v": "3 of 4"
+    },
+    {
+     "l": "Rep pace",
+     "v": "5:18–5:20/km"
+    },
+    {
+     "l": "Rep HR",
+     "v": "179–182"
+    }
+   ],
+   "headline": "Right medial hamstring tightened late. It settled by the weekend.",
+   "insight": [
+    "Cutting the last rep was the right call."
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "sport": "run",
+   "week": 16,
+   "title": "Long run 17 km: 14 easy + 3 fast",
+   "verdict": "Easy part controlled; race-pace part ran quicker than planned.",
+   "stats": [
+    {
+     "l": "Distance",
+     "v": "17.0 km · 2:07"
+    },
+    {
+     "l": "Easy part",
+     "v": "~7:45/km @ 155–161"
+    },
+    {
+     "l": "Fast km",
+     "v": "6:13 / 6:05 / 6:06"
+    },
+    {
+     "l": "Fast HR",
+     "v": "175 / 186 / 187"
+    }
+   ],
+   "headline": "24 °C, dew point 15.",
+   "insight": [
+    "6:15–6:20 confirmed as the half marathon range."
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "sport": "strength",
+   "week": 16,
+   "title": "Upper: bench 80×5, back-offs 70×8 ×3",
+   "verdict": "Best heavy bench set of the block.",
+   "stats": [
+    {
+     "l": "Bench",
+     "v": "80×5 @ 8.5 · 70×8 ×3"
+    },
+    {
+     "l": "Pulldown",
+     "v": "80×10 ×2"
+    },
+    {
+     "l": "Close grip",
+     "v": "65×10/9"
+    }
+   ],
+   "headline": "All back-off sets reached 8 for the first time this block.",
+   "insight": [
+    "Accessories went lighter on purpose for form."
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "sport": "run",
+   "week": 16,
+   "title": "Threshold 3×10′: stopped in rep 2",
+   "verdict": "The target pace was wrong, not the effort.",
+   "stats": [
+    {
+     "l": "Rep 1",
+     "v": "5:28/km, HR to 192"
+    },
+    {
+     "l": "Rep 2",
+     "v": "5:39/km, stopped ~8:40"
+    },
+    {
+     "l": "Weather",
+     "v": "23 °C, dew point 20.6"
+    }
+   ],
+   "headline": "Prescribed 5:25–5:40 from Garmin's LT pace, which is about 5K pace.",
+   "insight": [
+    "Real threshold is 5:50–5:55/km with HR ≤180.",
+    "This changed how all later paces were set."
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "sport": "run",
+   "week": 15,
+   "title": "Long run 15 km with 5 km at 5:55",
+   "verdict": "5:55/km sat at threshold heart rate, so it was too hot for a half marathon.",
+   "stats": [
+    {
+     "l": "Distance",
+     "v": "15.0 km · 1:50"
+    },
+    {
+     "l": "Fast 5 km",
+     "v": "5:53–5:57/km"
+    },
+    {
+     "l": "Fast HR",
+     "v": "176–183"
+    }
+   ],
+   "headline": "Evening run after a morning lift.",
+   "insight": [
+    "Half marathon target moved to 6:15–6:20/km."
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "sport": "strength",
+   "week": 15,
+   "title": "Full body: squat 85×5 ×3, deadlift 120×5",
+   "verdict": "Squat very strong, bench weak on low food.",
+   "stats": [
+    {
+     "l": "Squat",
+     "v": "85×5 ×3"
+    },
+    {
+     "l": "Deadlift",
+     "v": "120×5/5/2"
+    },
+    {
+     "l": "Bench",
+     "v": "80×4 · 70×8 ×2"
+    }
+   ],
+   "headline": "Over an hour in the gym, so accessories were cut.",
+   "insight": [
+    "More carbs around lifts and long runs."
+   ]
+  },
+  {
+   "date": "2026-11-15",
+   "sport": "run",
+   "week": 14,
+   "title": "Long run 13 km, easy",
+   "verdict": "The clean easy-run benchmark for later comparisons.",
+   "stats": [
+    {
+     "l": "Distance",
+     "v": "13.0 km · 1:43"
+    },
+    {
+     "l": "Steady pace",
+     "v": "7:52/km @ 154–155"
+    },
+    {
+     "l": "Decoupling",
+     "v": "+1.6%"
+    }
+   ],
+   "headline": "22.8 °C, dew point 16.7.",
+   "insight": [
+    "Pace at the same HR is flat since August; the gain is less walking (20% → 6%)."
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "sport": "strength",
+   "week": 14,
+   "title": "Lower: squat 80×6/6/5, deadlift 130×3 ×2",
+   "verdict": "Back to full loads after illness.",
+   "stats": [
+    {
+     "l": "Squat",
+     "v": "80×6/6/5 @ 6–7"
+    },
+    {
+     "l": "Deadlift",
+     "v": "130×3 ×2 @ 8 · 120×3"
+    }
+   ],
+   "headline": "Leg curl, split squat, calves, tibialis and knee raises done.",
+   "insight": []
+  },
+  {
+   "date": "2026-11-03",
+   "sport": "run",
+   "week": 13,
+   "title": "Threshold 3×6′ at 5:15–5:20",
+   "verdict": "All reps done, but faster than true threshold.",
+   "stats": [
+    {
+     "l": "Reps",
+     "v": "5:15 / 5:20 / 5:17"
+    },
+    {
+     "l": "Power",
+     "v": "359 / 352 / 348 W"
+    },
+    {
+     "l": "Max HR",
+     "v": "196"
+    }
+   ],
+   "headline": "First quality session of the hand-written HM block (Garmin Coach dropped Oct 31).",
+   "insight": [
+    "Set from Garmin's LT pace, later corrected to 5:50–5:55."
+   ]
+  },
   {
    "date": "2026-10-29",
    "sport": "strength",
@@ -2543,46 +3031,51 @@
  "run_zones": {
   "hr": [
    {
-    "z": "Z2 · Easy",
-    "use": "true easy",
-    "r": "122–140"
+    "z": "Z1 · Recovery",
+    "use": "recovery runs, incline walks",
+    "r": "≤157"
    },
    {
-    "z": "Z3 · Aerobic",
-    "use": "long-run sweet spot",
-    "r": "141–160"
+    "z": "Z2 · Easy",
+    "use": "easy + long (cap 162 for now)",
+    "r": "158–165"
+   },
+   {
+    "z": "Z3 · Steady",
+    "use": "long-run finishes",
+    "r": "166–174"
    },
    {
     "z": "Z4 · Sub-threshold",
-    "use": "steady → LT (180)",
-    "r": "161–180"
+    "use": "threshold work",
+    "r": "175–184"
    },
    {
-    "z": "Z5 · VO2 / anaerobic",
-    "use": "intervals · surges",
-    "r": "181+"
+    "z": "Z5 · Above threshold",
+    "use": "VO2 reps",
+    "r": "185+"
    }
   ],
-  "hr_note": "<b>Easy / long-run cap ~162</b> (aim 150–158 avg, govern by HR not pace). LTHR 180 · max ~203 · RHR ~60.",
+  "hr_note": "<b>LTHR 185</b> (Dec 20 half marathon) · max ~202 · Friel zones. Retest with a solo 30′ time trial in mid-Feb.",
   "paces": [
    {
-    "l": "Comp-pace (sub-172)",
-    "v": "~7:00/km"
+    "l": "Half marathon effort",
+    "v": "~6:12/km"
    },
    {
-    "l": "HM (to earn)",
-    "v": "~6:47/km"
+    "l": "Threshold",
+    "v": "5:50–5:55/km"
    },
    {
-    "l": "Threshold / LT",
-    "v": "~5:40/km"
+    "l": "VO2 reps (1 km)",
+    "v": "5:15–5:25/km"
    },
    {
     "l": "Easy / long",
     "v": "HR-governed"
    }
   ],
-  "pace_note": "Off the Aug 26 speed run (LT 5:40) + Aug 23 long run. Re-validate after the Sep 2 5K TT."
+  "pace_note": "From real sessions and the race, never Garmin's LT pace."
  },
  "week_template_full": [
   {
@@ -2871,15 +3364,45 @@
     "m": "Jul",
     "km": 59.4,
     "longest": 14.6,
-    "flag": "Garmin era"
+    "flag": "Garmin era",
+    "garmin": true
    },
    {
     "m": "Aug",
-    "km": 98.1,
+    "km": 99.0,
     "longest": 18.0,
+    "garmin": true,
     "flag": "biggest ever"
+   },
+   {
+    "m": "Sep",
+    "km": 86.9,
+    "longest": 12.0,
+    "garmin": true
+   },
+   {
+    "m": "Oct",
+    "km": 56.9,
+    "longest": 10.0,
+    "garmin": true,
+    "flag": "toe, bike week"
+   },
+   {
+    "m": "Nov",
+    "km": 83.0,
+    "longest": 17.0,
+    "garmin": true
+   },
+   {
+    "m": "Dec",
+    "km": 87.1,
+    "longest": 20.4,
+    "garmin": true,
+    "flag": "to Dec 20"
    }
-  ]
+  ],
+  "longest": "~20.4 km (HM)",
+  "arc": "<b>The arc:</b> Feb start → ~56 km March peak (first 10k) → <b>April patellar-tendon reset</b> (16 km) → disciplined rebuild → biggest month in August (99 km) → October dip around the 10K and a cracked toenail → November and December block to the <b>first half marathon</b>."
  },
  "pre_garmin_runs": [
   {
@@ -3163,8 +3686,51 @@
     "km": 8.56,
     "era": "garmin",
     "loc": "Hosapete"
+   },
+   {
+    "d": "Nov 2",
+    "hr": 159,
+    "s": 435,
+    "km": 5.1,
+    "era": "garmin"
+   },
+   {
+    "d": "Nov 15",
+    "hr": 155,
+    "s": 473,
+    "km": 13.0,
+    "era": "garmin"
+   },
+   {
+    "d": "Nov 18",
+    "hr": 153,
+    "s": 490,
+    "km": 5.5,
+    "era": "garmin"
+   },
+   {
+    "d": "Nov 28",
+    "hr": 156,
+    "s": 494,
+    "km": 6.5,
+    "era": "garmin"
+   },
+   {
+    "d": "Dec 5",
+    "hr": 154,
+    "s": 503,
+    "km": 9.7,
+    "era": "garmin"
+   },
+   {
+    "d": "Dec 11",
+    "hr": 154,
+    "s": 479,
+    "km": 5.6,
+    "era": "garmin"
    }
-  ]
+  ],
+  "read": "<b>How to read it:</b> each dot is a run: avg HR (x) vs pace (y, faster = higher). Pre-Garmin dots all sit right of HR 160. Garmin-era easy runs cluster at 153–161. <b>Easy pace at the same HR has been about flat since August</b> (Aug 16: 7:50 @ 156; Nov 15: 7:53 @ 155), though most Nov–Dec runs were in the evening. Building that easy pace is the job of Phase 2."
  },
  "speed_block": {
   "title": "100m Speed Block — Monday sprint progression",
@@ -3226,16 +3792,16 @@
    {
     "sport": "run",
     "label": "Run volume",
-    "value": "357",
+    "value": "394",
     "unit": "km",
-    "note": "~58 runs, Aug 10 – Dec 12 · Aug 80 · Sep 87 · Oct 57 · Nov 83 · Dec (12 d) 49"
+    "note": "56 runs, Aug 10 – Dec 20 · by month: Aug 99 · Sep 87 · Oct 57 · Nov 83 · Dec 87"
    },
    {
     "sport": "run",
     "label": "Longest run",
-    "value": "19.0",
+    "value": "~20.4",
     "unit": "km",
-    "note": "Dec 6: 14 easy + 5 @ HM pace (was 14.6 km max before Aug)"
+    "note": "Dec 20: the half marathon (longest training run 19.0, Dec 6; was 14.6 max before Aug)"
    },
    {
     "sport": "run",
@@ -3497,7 +4063,92 @@
     "run": "3× 25–35′ easy, no long run",
     "legs": "Squat 3×5 @ ~80 · DL 3×3 @ ~110 · light step-ups (RPE 6)",
     "bench": "Power 6×3 @ 60 · top set 80×3 @ RPE 7 · 3×8 @ 70",
-    "walks": "1–2"
+    "walks": "1–2",
+    "days": [
+     {
+      "day": "Mon",
+      "sessions": [
+       {
+        "sport": "strength",
+        "slot": "PM",
+        "title": "Upper A, light",
+        "from": "bench",
+        "lines": [
+         "Keep it light: RPE 6–7"
+        ]
+       }
+      ]
+     },
+     {
+      "day": "Tue",
+      "sessions": [
+       {
+        "sport": "run",
+        "slot": "AM",
+        "title": "Easy run",
+        "detail": "30′ easy, by feel (HR 130–162)"
+       }
+      ]
+     },
+     {
+      "day": "Wed",
+      "sessions": [
+       {
+        "sport": "strength",
+        "slot": "PM",
+        "title": "Lower, light",
+        "from": "legs",
+        "lines": [
+         "Keep it light: RPE 6–7"
+        ]
+       }
+      ]
+     },
+     {
+      "day": "Thu",
+      "sessions": [
+       {
+        "sport": "run",
+        "slot": "AM",
+        "title": "Easy run",
+        "detail": "30′ easy, by feel (HR 130–162)"
+       }
+      ]
+     },
+     {
+      "day": "Fri",
+      "sessions": [
+       {
+        "sport": "strength",
+        "slot": "AM",
+        "title": "Upper B, light",
+        "detail": "before travel · RPE 6"
+       }
+      ]
+     },
+     {
+      "day": "Sat",
+      "sessions": [
+       {
+        "sport": "run",
+        "slot": "AM",
+        "title": "Easy run",
+        "detail": "30′ easy, by feel (HR 130–162)"
+       }
+      ]
+     },
+     {
+      "day": "Sun",
+      "sessions": [
+       {
+        "sport": "strength",
+        "title": "Hotel fallback",
+        "detail": "no gym needed, 25′ · optional"
+       }
+      ]
+     }
+    ],
+    "note": "Recovery week, laid out as scheduled on Garmin (not the usual template). Move sessions as needed; walks are optional."
    },
    {
     "wk": 2,
@@ -3559,7 +4210,7 @@
     "focus": "TEST WEEK",
     "run": "30′ · 30′ · 50′, all easy",
     "legs": "Light 2×3 or skip",
-    "bench": "Test: warm-up → 90 → 95 → 100 → 105 if 100 moves well · pull-up 3RM + BW max",
+    "bench": "Test: warm-up → 90 → 95 → 100 → 105 if 100 moves well · Sun pull-up 3RM + BW max",
     "walks": "2"
    }
   ],
@@ -3567,7 +4218,7 @@
    "Recomp at maintenance: about 2,900 kcal/day on average, scaled to load (more on heavy upper and long-run days, less on rest days). No flat daily number.",
    "Protein 150–180 g/day (1.8–2.2 g/kg), mostly vegetarian anchors.",
    "Weekly average weight 82–83 kg. Above 83.5: trim ~200 kcal/day.",
-   "Iron alternate-day AM continues · creatine daily · ferritin recheck, DEXA and bloods in Dec (tell the doctor about creatine).",
+   "Iron alternate-day AM continues · creatine off since ~Dec 10, restart after the bloods · ferritin recheck, DEXA and bloods in Dec.",
    "Dinner by 21:00 (RHR/HRV lever)."
   ],
   "checkpoints": [
@@ -3598,6 +4249,111 @@
     "text": "Swim 3, bike 3 (long ride to 3 h), run 4 (40–55 km). Long run lengthens by time (75 → 100′) once four runs of 45–60′ feel routine. Lift 2×: heavy maintenance + plyos, no strength-endurance circuits."
    }
   ],
-  "sources": "Magness: Don't Skip Steps (yh-D9QeT73k) and Strength Training for Runners (e9Gd8-UdhYc) · Nippard bench frequency · periodisation-plan.md §C · bench-pullup-plan.md Phase B"
+  "sources": "Magness: Don't Skip Steps (yh-D9QeT73k) and Strength Training for Runners (e9Gd8-UdhYc) · Nippard bench frequency · periodisation-plan.md §C · bench-pullup-plan.md Phase B",
+  "start": "2026-12-21",
+  "days": [
+   {
+    "day": "Mon",
+    "sessions": [
+     {
+      "sport": "strength",
+      "slot": "PM",
+      "title": "Lower (squat)",
+      "from": "legs",
+      "leg": 0,
+      "skip": "DL "
+     }
+    ]
+   },
+   {
+    "day": "Tue",
+    "sessions": [
+     {
+      "sport": "run",
+      "slot": "AM",
+      "title": "Easy run",
+      "run": 0,
+      "detail": "HR ≤162 · core 12′"
+     }
+    ]
+   },
+   {
+    "day": "Wed",
+    "sessions": [
+     {
+      "sport": "strength",
+      "slot": "PM",
+      "title": "Upper A (bench)",
+      "from": "bench",
+      "lines": [
+       "Bench speed 6×3 → top set → volume sets",
+       "Rows · arms",
+       "→ Incline walk 30′"
+      ],
+      "skip": "^Sun "
+     }
+    ]
+   },
+   {
+    "day": "Thu",
+    "sessions": [
+     {
+      "sport": "run",
+      "slot": "AM",
+      "title": "Easy run",
+      "run": 1,
+      "detail": "HR ≤162 · core 12′"
+     }
+    ]
+   },
+   {
+    "day": "Fri",
+    "sessions": [
+     {
+      "sport": "strength",
+      "slot": "PM",
+      "title": "Deadlift + Upper C",
+      "from": "legs",
+      "leg": 1,
+      "only": "DL |Light"
+     }
+    ]
+   },
+   {
+    "day": "Sat",
+    "sessions": [
+     {
+      "sport": "run",
+      "slot": "AM",
+      "title": "Long easy run",
+      "run": 2,
+      "detail": "by time, HR ≤162"
+     },
+     {
+      "sport": "swim",
+      "title": "Swim (optional)",
+      "detail": "easy, after the long run"
+     }
+    ]
+   },
+   {
+    "day": "Sun",
+    "sessions": [
+     {
+      "sport": "strength",
+      "slot": "PM",
+      "title": "Upper B",
+      "from": "bench",
+      "lines": [
+       "Weighted pull-up (first, fresh)",
+       "Bench: the Sunday sets",
+       "Overhead press",
+       "→ Incline walk 45′"
+      ],
+      "only": "^Sun "
+     }
+    ]
+   }
+  ]
  }
 }

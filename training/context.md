@@ -8,16 +8,16 @@ This file is the live state document. Update it after every session or at minimu
 
 | Field | Value |
 |-------|-------|
-| Current week | 9 — race week (Namma Run 10K Sun Oct 11) |
-| Current phase | HM-Specific (block weeks 9–12) · periodisation Meso 1.1 (Oct 6 – Dec 20) |
-| Week start date | 2026-10-05 (block start 2026-08-10) |
-| Bodyweight | ~81.5 kg (Oct 7, fasted after fluids) — +~2 kg in a week: creatine water + glycogen refill + fluids. Standard fasted weigh-ins 3–4×/wk from Oct 12, judge 7-day averages. |
+| Current week | Phase 2 · week 1 (Dec 21–27) — post-race recovery |
+| Current phase | Phase 2 = Meso 1.2 bench block + aerobic base (Dec 21 – Feb 14) |
+| Week start date | 2026-12-21 (phase start 2026-12-21) |
+| Bodyweight | ~82.5 kg (Dec 12, approximate); recomp at 82–83 |
 | Sleep quality | Protocol live (lights-out 22:30, 20 °C, nasal strips from Oct 5). Oct 5→6: 7.9 h / 85; Oct 6→7: 6.25 h / 68 (~1 h latency). Judge weekly. |
-| Overall fatigue (1–10) | ~5 — Oct 7 tempo bailed (sleep + fuel), HRV balanced, load ratio 0.9 |
-| Injury / pain notes | **Oct 11: cracked left toenail (barefoot finish of the 10K) — can't wear shoes yet; calves very sore (barefoot DOMS).** Runs paused until shoes are pain-free; no make-ups. Shin cleared (Jul). **Right medial hamstring insertion (inner knee, toward the inner calf) — recurred Dec 2 2026** during the W5 VO2 4×1 km (stopped after 3 reps; also short on time and HR high). Same spot as the Sep 25 niggle. Plan until it settles: self-check stairs / single-leg bridge / press test, rate 0–10 tonight and Dec 3 AM. ≤2 and improving → Fri easy run, no strides. ≥3 or worse → Fri bike/swim, decide Sat long run Fri evening (keep distance, all easy, drop the HM-pace block if still present). Sharp pain, pop, bruising or limp → stop running, see a physio. Lifting: no leg curls / RDLs / deadlifts; squats only if pain-free. **Dec 3:** 0/10 all day; felt it again after 1 set of SL RDL at Lower (stopped there). Squat 90×5×3 pain-free. Read: load-provoked (fast running, loaded hip-hinge stretch), quiet at rest. Fri easy run on, no strides; Sat long run decided on the Fri/Sat morning check. **Dec 5–6: clear.** 9.7k + 5 strides Sat and 19k (last 5 @ 6:14) Sun with no symptoms; "hamstring perfect" (Dec 6). Keep deadlifts/RDLs out until after the HM. |
-| Supplements | Creatine monohydrate daily (resumed ~early Oct) · iron (alternate-day AM) · magnesium (~21:30) |
-| Weight target | Maintenance through the HM (Dec 20) — no deficit while avg sleep < 7 h; lean bulk from Dec 21 (bench block) |
-| Calorie target | Eat to burn: ~2,700–2,900 single-session days, ~3,100–3,300 double days (≥400 g carbs); protein ~170 g |
+| Overall fatigue (1–10) | Recovery week after the Bangalore HM (Dec 20) |
+| Injury / pain notes | Right foot sore after the HM (inner edge + top): monitor in the recovery week. Hamstring settled by Dec 6; deadlift returns light this week. |
+| Supplements | Iron (alternate-day AM) · magnesium (~21:30) · creatine off since ~Dec 10, restart after the bloods |
+| Weight target | Recomp at 82–83 kg to Feb 14, then cut to 76–77 (Feb 15 – Apr 25) |
+| Calorie target | ~2,900 kcal/day average, scaled to load; protein 150–180 g |
 
 ## Race Calendar — revised 2026-08-09 (Procam Slam cancelled)
 
@@ -70,7 +70,7 @@ This file is the live state document. Update it after every session or at minimu
 | Easy/long HR cap | ~162 bpm (70% HRR), aim avg 150–158. Individualised Jul 23 off observed max ~203 / RHR 62 (was flat 150). See plan.md. |
 | Watch note | VO₂max **46.7** (Oct 7), LTHR 181, LT pace 5:24 (app; API reads 5:08 — trust app), endurance score 5,294. Runs programmed by Garmin Coach. |
 | Current running zones | See plan.md Running Zones + database.json |
-| Next race | **Namma Run 10K — Sun Oct 11, flag-off 06:10 (reporting 05:30, warm-up 05:45–06:00; per official Race Day Manual), NICE Rd** (plan 55:30) → Bangalore HM **Dec 20, 2026** |
+| Next race | Goa 70.3, ~Nov 2027. Bangalore HM done Dec 20 (2:06:37 over ~20.4 km, VDOT ~32.8) |
 
 ## Swimming Status
 
@@ -167,6 +167,7 @@ List any deviations from the plan here:
 | 2026-07-23 | Shin bridge retired | Shin cleared; `hm_block.active → false`. Running resumes normal Build-phase calendar (weeks 9–16). |
 | 2026-07-23 | Easy/long HR cap individualised | Flat 150 → ~162 bpm (70% HRR) off observed max HR ~203 / RHR 62. Jul 19 long run was 90% Z4 (threshold in disguise). Govern long runs by HR, run mornings. Watch still calibrating (~2–3 wks) — treat zones as provisional, reset at Week-8 5k TT. |
 | 2026-08-16 | Lifting split → Posterior / Anterior / Upper | Retired Upper 1 / Upper 2 / Legs for a kinetic-chain P/A/U split (`posterior-anterior-upper-split.md`). 2 sets/exercise, bench 3 on Anterior day. Lopsided by design — swimming already floods back, so gym protects press/arms. Bench actual barbell both days. 4-day P/A/P/A the better program but deferred: too much recovery load mid-cut with swim volume climbing. Built with Claude web. |
+| 2026-12-21 | Long-term plan re-based (v2.2) | HM gave VDOT 32.8 against the assumed 36. Dec 2027 targets: VDOT 37–38, HM ~1:57, Goa 6:05–6:35. Later running targets are under review until the April 5K. Dashboard now runs from `phase2` |
 
 ---
 

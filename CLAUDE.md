@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A static PWA training dashboard for "Project Ironman" — a single athlete's hybrid strength + endurance plan. Current focus is a 12-week Half-Ironman base→build block (A-race: Goa 70.3 ~Nov 2027; near-term Bangalore HM Dec 13 2026; 100 kg bench). There is no backend, no build step, and no package manager; it's plain HTML/CSS/JS deployed via GitHub Pages.
+A static PWA training dashboard for "Project Ironman" — a single athlete's hybrid strength + endurance plan. Current focus is a 12-week Half-Ironman base→build block (A-race: Goa 70.3 ~Nov 2027; Bangalore HM done Dec 20 2026; 100 kg bench test Feb 8–14 2027). There is no backend, no build step, and no package manager; it's plain HTML/CSS/JS deployed via GitHub Pages.
 
 ## Commands
 
@@ -22,7 +22,7 @@ Deployment is via GitHub Pages: Settings → Pages → Deploy from branch `main`
 
 ### Data flow: `training/plan-him.json` is the single source of truth
 
-The live dashboard is driven entirely by `training/plan-him.json`. `app.js` fetches it at load, computes the current block week from `meta.block_start` + today (`Math.floor(diff / WEEK_MS) + 1`, clamped to `meta.block_weeks`), finds the matching phase/week, and renders every section. **When the plan changes, edit `plan-him.json`.**
+The live dashboard is driven entirely by `training/plan-him.json`. `app.js` fetches it at load, computes the current block week from `meta.block_start` + today (`Math.floor(diff / WEEK_MS) + 1`, clamped to `meta.block_weeks`), finds the matching phase/week, and renders every section. **When the plan changes, edit `plan-him.json`.** Since Dec 21 2026 the dashboard (Today, This Week, week-nav) reads `phase2`: `start`, `weeks[]` (text per week) and `days[]` (weekly template; a week can override it with its own `days`). A day session takes its text from the week line through `run` (index), or `from` with `only` / `skip` regexes. When the phase ends, the dashboard says so until the next phase is written. `block`, `phases` and `week_template*` are archived Phase 1 data.
 
 Key top-level keys: `meta`, `athlete`, `weight` (manual weigh-in points → trajectory chart), `metrics`, `races`, `phases`, `block` (12-week table), `sessions` (logged session-review cards, newest-first), `swim` / `swim_sessions`, `strength_split`, `week_template` / `week_template_wk2` / `week_template_full`.
 
@@ -52,7 +52,7 @@ Any deviation from the plan should be recorded in `context.md`'s "Active Adjustm
 
 ### Service worker
 
-`sw.js` caches the shell (`index/plan/log/plan-5k.html`, `app.css`, `app.js`, icons, manifest). HTML, `app.js`, `app.css`, and data files (`plan-him.json`, `database.json`) are **network-first** (fresh on deploy); everything else is stale-while-revalidate. **On any shell change, bump `CACHE_NAME` (currently `ironman-v17`) and the matching `?v=N` busters on the `app.css` / `app.js` / `sw.js` references in every HTML file** — otherwise clients get stuck on stale cached assets.
+`sw.js` caches the shell (`index/plan/log/plan-5k.html`, `app.css`, `app.js`, icons, manifest). HTML, `app.js`, `app.css`, and data files (`plan-him.json`, `database.json`) are **network-first** (fresh on deploy); everything else is stale-while-revalidate. **On any shell change, bump `CACHE_NAME` (currently `ironman-v36`) and the matching `?v=N` busters on the `app.css` / `app.js` / `sw.js` references in every HTML file** — otherwise clients get stuck on stale cached assets.
 
 ### Legacy (pre-pivot, archived — not read by the live app)
 

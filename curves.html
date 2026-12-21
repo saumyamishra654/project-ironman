@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f1620">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icon-192.svg">
+  <title>Project Ironman — Long Term</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+(function() {
+  var parts = location.pathname.split("/").filter(Boolean);
+  if (parts.length && parts[parts.length - 1].indexOf(".") !== -1) parts.pop();
+  window.APP_BASE = parts.length ? "/" + parts.join("/") + "/" : "/";
+  window.appUrl = function(path) { return APP_BASE + String(path).replace(/^\//, ""); };
+  window.IRONMAN_PAGE = "curves";
+})();
+  </script>
+  <link rel="stylesheet" href="app.css?v=37">
+  <style>
+  .curves { --grid: #223142; --run: #2aa37a; --swim: #1499b8; --bike: #c9832a; --strength: #8f74e3; --transit: #5f7488; --ref: #7d93a8; --target: #fbbf24; --on-fill: #0b1219; --mono: inherit; line-height: 1.6; }
+  .curves section { display: grid; gap: 1.1rem; margin-top: 3rem; min-width: 0; }
+  .curves section > *, .curves .card, .curves .grid3 > *, .curves .grid2 > * { min-width: 0; }
+  .curves h2 { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; text-wrap: balance; }
+  .curves h3 { font-size: 0.9rem; font-weight: 700; color: var(--text); margin: 0; }
+  .curves p { max-width: 74ch; }
+  .curves .eyebrow { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+  .curves .lede { font-size: 18px; color: var(--muted); max-width: 64ch; }
+  .curves .muted { color: var(--muted); }
+  .curves .small { font-size: 13.5px; }
+  .curves .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  .curves .verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 8px; }
+  .curves .verdict { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; display: grid; gap: 6px; }
+  .curves .verdict b { font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+  .curves .verdict span { font-size: 15.5px; }
+  .curves section { display: grid; gap: 20px; }
+  .curves .section-head { display: grid; gap: 8px; }
+  .curves .disc { display: inline-flex; align-items: center; gap: 8px; }
+  .curves .disc i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .curves .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .curves .tile { background: var(--surface); padding: 14px 16px; display: grid; gap: 4px; align-content: start; }
+  .curves .tile .lab { font-family: var(--mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .curves .tile .val { font-size: 26px; font-weight: 600; line-height: 1.15; }
+  .curves .tile .val small { font-size: 14px; font-weight: 500; color: var(--muted); }
+  .curves .tile .src { font-size: 12.5px; color: var(--faint); line-height: 1.4; }
+  .curves .scen { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+  .curves .scen div { border-top: 2px solid var(--border); padding-top: 10px; }
+  .curves .scen h3 { margin-bottom: 4px; }
+  .curves .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 18px 14px; display: grid; gap: 10px; }
+  .curves .card-title { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; }
+  .curves .card-title h3 { font-size: 14px; }
+  .curves .key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--muted); font-family: var(--mono); }
+  .curves .key span { display: inline-flex; align-items: center; gap: 6px; }
+  .curves .key .ln { width: 16px; height: 2px; display: inline-block; }
+  .curves .key .band { width: 16px; height: 10px; display: inline-block; border-radius: 2px; opacity: 0.35; }
+  .curves .key .sw { width: 12px; height: 12px; display: inline-block; border-radius: 2px; }
+  .curves .chart { position: relative; width: 100%; }
+  .curves .chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .curves .chart svg text { font-family: var(--mono); font-size: 11px; fill: var(--muted); }
+  .curves .chart svg text.end { fill: var(--text); font-weight: 500; }
+  .curves .chart svg text.reflab { fill: var(--ref); font-size: 10.5px; }
+  .curves .tip { position: absolute; pointer-events: none; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-family: var(--mono); font-size: 12px; min-width: 150px; box-shadow: 0 6px 18px rgba(0,0,0,0.25); z-index: 2; }
+  .curves .tip[hidden] { display: none; }
+  .curves .tip .when { color: var(--muted); font-size: 11px; margin-bottom: 4px; }
+  .curves .tip .row { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+  .curves .tip .row strong { color: var(--text); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .curves .tip .row em { color: var(--muted); font-style: normal; display: inline-flex; align-items: center; gap: 6px; }
+  .curves .tip .row em i { width: 12px; height: 2px; display: inline-block; }
+  .curves .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .curves .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .curves .tablewrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+  .curves table { border-collapse: collapse; width: 100%; font-family: var(--mono); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .curves th, .curves td { padding: 9px 12px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--grid); }
+  .curves th { color: var(--muted); font-weight: 500; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.05em; background: var(--surface-2); }
+  .curves th:first-child, .curves td:first-child { text-align: left; }
+  .curves tr:last-child td { border-bottom: none; }
+  .curves td.mid { color: var(--text); font-weight: 700; }
+  .curves td.dim { color: var(--muted); }
+  .curves thead tr.grp th { text-align: center; border-bottom: 1px solid var(--border); }
+  .curves details summary { cursor: pointer; font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
+  .curves details[open] summary { margin-bottom: 10px; }
+  .curves ul.why { display: grid; gap: 10px; padding-left: 18px; max-width: 72ch; }
+  .curves ul.why li::marker { color: var(--faint); }
+  .curves .levers { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+  .curves .lever { border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; background: var(--surface); display: grid; gap: 4px; }
+  .curves .lever .eff { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  .curves .conf { display: grid; gap: 0; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .curves .conf > div { display: grid; grid-template-columns: 120px 90px 1fr; gap: 12px; padding: 12px 16px; background: var(--surface); border-bottom: 1px solid var(--grid); align-items: baseline; }
+  .curves .conf > div:last-child { border-bottom: none; }
+  .curves .conf .d { font-family: var(--mono); font-weight: 700; font-size: 13px; }
+  .curves .dots { font-family: var(--mono); letter-spacing: 2px; color: var(--text); font-size: 13px; }
+  .curves .dots .off { color: var(--faint); }
+  @media (max-width: 560px) { .curves .conf > div { grid-template-columns: 1fr; gap: 2px; } }
+  .curves .verdict span { font-size: 0.88rem; } .curves .tile .val { font-size: 1.4rem; }
+  .curves .small, .curves ul.why li { font-size: 0.82rem; } .curves .section-head p { font-size: 0.88rem; }
+  .curves .key .sw { width: 12px; height: 12px; } .curves .key .band { border: 0; padding: 0; }
+  .curves .key .dia { width: 9px; height: 9px; transform: rotate(45deg); border: 1.5px solid var(--target); background: var(--target); display: inline-block; } .curves .key .dia.o { background: transparent; }
+  .curves .chart svg text { font-family: inherit; }
+  .curves td.rev { color: var(--faint); } .curves td.yes { color: #4ade80; } .curves td.no { color: var(--muted); }
+  .curves table { min-width: 0; } .curves td { border-top: 0; }
+  .curves .phase-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem; }
+  .curves .ph { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 0.8rem 0.95rem; display: grid; gap: 0.25rem; align-content: start; }
+  .curves .ph.on { border-color: var(--accent); background: var(--accent-glow); }
+  .curves .ph b { font-size: 0.9rem; } .curves .ph span { font-size: 0.78rem; color: var(--muted); }
+  .curves .sources { columns: 2 320px; column-gap: 32px; font-size: 0.8rem; padding-left: 1.1rem; } .curves .sources li { break-inside: avoid; margin-bottom: 6px; }
+  .curves .verdict, .curves .lever { align-content: start; }
+  .curves .topverdict { margin-top: 1rem; }
+  @media (max-width: 560px) { .curves .card { padding: 14px 10px 10px; } .curves section { margin-top: 2.4rem; } }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header class="topbar">
+    <div class="brand">
+      <div>
+        <h1>Project <span>Ironman</span></h1>
+        <div class="sub" id="subtitle">Progress curves and the plan to 2036</div>
+      </div>
+    </div>
+    <nav class="topnav" id="topnav"></nav>
+  </header>
+
+  <div id="app" class="curves">
+
+  <div class="verdicts topverdict">
+    <div class="verdict"><b>So far</b><span>Running is <span data-v="sofar"></span> faster in 9 months (10K race in March to the Dec 20 half). New parkrun runners average 15.8% in a year, so this is a normal first year.</span></div>
+    <div class="verdict"><b>Median at 32</b><span>Half marathon <span data-v="hmMed"></span> · 10K <span data-v="k10Med"></span> · bench <span data-v="benchMed"></span> · squat <span data-v="squatMed"></span> · deadlift <span data-v="dlMed"></span> kg.</span></div>
+    <div class="verdict"><b>95th percentile</b><span>The strength goals sit on the fast curve. The running goals sit just past it: half marathon <span data-v="hmFast"></span> on the fast curve, about <span data-v="hmFastW"></span> with race weight, against a goal of 1:25.</span></div>
+  </div>
+
+  <section id="bars">
+    <div class="section-head">
+      <h2>The big goals against the curves</h2>
+      <p class="muted">Running goals are 95th-percentile times among men who race. Strength goals are the lower end of "Advanced", the 80th percentile for lifters at 75–80 kg. 95th percentile in both at one body weight is close to impossible.</p>
+    </div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Goal</th><th>Bar</th><th>Now</th><th>Median at 32</th><th>Fast at 32</th><th>Fast + race weight</th><th>On the best case</th></tr></thead>
+      <tbody id="t-bars"></tbody>
+    </table></div>
+    <p class="small muted">"Now" running times are equivalents of the Dec 20 half marathon, not race results. The marathon column adds 4%, because formulas are too optimistic at that distance. "Race weight" is up to 5% more speed from losing only fat, 80 to 76 kg. It is an upper limit.</p>
+  </section>
+
+  <section id="running">
+    <div class="section-head">
+      <div class="eyebrow disc"><i style="background: var(--run)"></i>Running</div>
+      <h2>Half marathon, 2026 to 2036</h2>
+      <p class="muted">The curves start at 2:11, what the Dec 20 race is worth over a full 21.1 km. They match the plan for Dec 2027 (<span data-v="hm27"></span> median, <span data-v="hm27f"></span> fast). After that, the old plan targets run at or above the fast curve, which is why they are under review.</p>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>Time · faster is up</h3>
+        <div class="key"><span><i class="band" style="background: var(--run)"></i>slow to fast</span><span><i class="ln" style="background: var(--run)"></i>median</span><span><i class="ln" style="background: var(--muted)"></i>races</span><span><i class="dia"></i>plan target</span><span><i class="dia o"></i>under review</span></div>
+      </div>
+      <div class="chart" id="c-run" aria-label="Half marathon time from 2026 to 2036 on slow, median and fast curves, with plan targets"></div>
+    </div>
+    <details><summary>Table: half marathon, 10K and threshold pace by year</summary>
+    <div class="tablewrap"><table>
+      <thead><tr class="grp"><th></th><th></th><th colspan="3">Half marathon</th><th colspan="3">10K</th><th colspan="3">Threshold /km</th></tr>
+      <tr><th>When</th><th>Age</th><th>slow</th><th>median</th><th>fast</th><th>slow</th><th>median</th><th>fast</th><th>slow</th><th>median</th><th>fast</th></tr></thead>
+      <tbody id="t-run"></tbody>
+    </table></div></details>
+    <ul class="why">
+      <li><strong>The first year gives the most.</strong> Untrained adults gained a median 16% VO₂max in a year, half of it in the first 3 months. On a constant dose, gains stopped after month 6 (Scharhag-Rosenberger 2009).</li>
+      <li><strong>More training restarts it.</strong> Every "non-responder" improved with about 2 more hours a week (Montero &amp; Lundby 2017).</li>
+      <li><strong>Later gains come from threshold and economy.</strong> One world-class runner got 8% faster while her VO₂max fell (Jones 1998).</li>
+    </ul>
+  </section>
+
+  <section id="lifting">
+    <div class="section-head">
+      <div class="eyebrow disc"><i style="background: var(--strength)"></i>Lifting</div>
+      <h2>Estimated 1RM, 2026 to 2036</h2>
+      <p class="muted">Starts: bench 93, squat ~105, deadlift ~143 kg. The grey line is the best estimated 1RM of each month in Hevy, and it updates after every lift sync. Squat targets for 2027 are below the median curve because the 70.3 build comes first.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>Bench press</h3><div class="chart" id="c-bench" aria-label="Bench press estimated 1RM projection"></div></div>
+      <div class="card"><h3>Squat</h3><div class="chart" id="c-squat" aria-label="Squat estimated 1RM projection"></div></div>
+      <div class="card"><h3>Deadlift</h3><div class="chart" id="c-deadlift" aria-label="Deadlift estimated 1RM projection"></div></div>
+    </div>
+    <div class="key"><span><i class="band" style="background: var(--strength)"></i>slow to fast</span><span><i class="ln" style="background: var(--strength)"></i>median</span><span><i class="ln" style="background: var(--muted)"></i>Hevy</span><span><i class="dia"></i>plan target</span><span><i class="dia o"></i>under review</span></div>
+    <details><summary>Table: bench, squat and deadlift by year (kg)</summary>
+    <div class="tablewrap"><table>
+      <thead><tr class="grp"><th></th><th></th><th colspan="3">Bench</th><th colspan="3">Squat</th><th colspan="3">Deadlift</th></tr>
+      <tr><th>When</th><th>Age</th><th>slow</th><th>median</th><th>fast</th><th>slow</th><th>median</th><th>fast</th><th>slow</th><th>median</th><th>fast</th></tr></thead>
+      <tbody id="t-lift"></tbody>
+    </table></div></details>
+    <ul class="why">
+      <li><strong>Gains shrink as you get stronger.</strong> Among 1,897 powerlifters, the strongest men gained at about half the rate of the weakest (Latella 2020).</li>
+      <li><strong>Food matters over years.</strong> Strength holds up in a deficit, but about 500 kcal/day stops muscle gain (Murphy &amp; Koehler 2022).</li>
+      <li><strong>Running costs the legs most.</strong> Keep hard runs and heavy legs hours apart.</li>
+    </ul>
+  </section>
+
+  <section id="tri">
+    <div class="section-head">
+      <div class="eyebrow disc"><i style="background: var(--swim)"></i><i style="background: var(--bike)"></i><i style="background: var(--run)"></i>Swim · bike · 70.3</div>
+      <h2>Goa 70.3, and the same distance at 27</h2>
+      <p class="muted">Lower confidence: the swim test is from August and there is no bike power test. The Goa bars are the plan's own range for a first race in heat. The later bars come from the curves.</p>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>Race time by leg</h3>
+        <div class="key"><span><i class="sw" style="background: var(--swim)"></i>swim</span><span><i class="sw" style="background: var(--transit)"></i>transitions</span><span><i class="sw" style="background: var(--bike)"></i>bike</span><span><i class="sw" style="background: var(--run)"></i>run</span></div>
+      </div>
+      <div class="chart" id="c-tri" aria-label="Half-ironman time by leg for Goa 2027 and at age 27"></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>Swim CSS per 100 m · faster is up</h3><div class="chart" id="c-css" aria-label="Critical swim speed projection"></div></div>
+      <div class="card"><h3>Bike FTP · W/kg (estimated start)</h3><div class="chart" id="c-ftp" aria-label="Cycling FTP projection in watts per kilogram"></div></div>
+    </div>
+    <ul class="why"><li><strong>The bike decides a 70.3.</strong> It is 50–60% of race time and the best single predictor of the total. It is also the least trained leg, so it has the most to give.</li></ul>
+  </section>
+
+  <section id="plan">
+    <div class="section-head">
+      <h2>The plan to get there</h2>
+      <p class="muted">One main target per phase, with everything else on a minimum dose. It is reviewed every December. The full version has the evidence for each choice: <a href="training/periodisation-plan.pdf">decade plan (PDF)</a>.</p>
+    </div>
+    <div class="phase-row">
+      <div class="ph on"><b>1. Foundation</b><span>Oct 2026 – Nov 2027 · age 22–23</span><span>Aerobic base, bench 100, cut to 76–77 kg, Goa 70.3</span></div>
+      <div class="ph"><b>2. Strength year</b><span>Dec 2027 – Nov 2028 · age 23–24</span><span>Lifting toward Advanced, sprint baseline</span></div>
+      <div class="ph"><b>3. Speed window</b><span>Dec 2028 – Nov 2031 · age 24–27</span><span>Mile, 5K, 400 m, 100 m</span></div>
+      <div class="ph"><b>4. Road + 70.3</b><span>Dec 2031 – Nov 2033 · age 27–29</span><span>Fast half, marathon and 70.3</span></div>
+      <div class="ph"><b>5. Capstone</b><span>2033 – 2037 · age 29–33</span><span>Full Ironman, then Norseman</span></div>
+    </div>
+    <h3>Targets (likely / reach)</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Goal</th><th>Dec 2027</th><th>Dec 2028</th><th>2030</th><th>2032</th><th>2034</th></tr></thead>
+      <tbody id="t-ladder"></tbody>
+    </table></div>
+    <p class="small muted">Dim numbers are under review: they were built on the October starting point, before the half marathon. The April 2027 5K re-dates running, and the February block re-dates squat and deadlift. Lifts are in kg.</p>
+  </section>
+
+  <section id="levers">
+    <div class="section-head"><h2>What moves you up a curve</h2></div>
+    <div class="levers">
+      <div class="lever"><h3>Run volume</h3><span class="eff">about one band</span><p class="small muted">Weekly km and training pace explain about 77% of marathon-time variance (Tanda 2011). The fast-curve goals need 50–80 km/week blocks.</p></div>
+      <div class="lever"><h3>Race weight</h3><span class="eff">up to 5% speed</span><p class="small muted">Fat loss only. This is what the February to April cut is for.</p></div>
+      <div class="lever"><h3>No long breaks</h3><span class="eff">avoids the slow curve</span><p class="small muted">The first 3 years hold about 75% of the 10-year median gain.</p></div>
+      <div class="lever"><h3>Bike hours</h3><span class="eff">biggest 70.3 lever</span><p class="small muted">Hours explain most of the gap between trained and untrained riders.</p></div>
+    </div>
+  </section>
+
+  <section id="trust">
+    <div class="section-head">
+      <h2>How much to trust this</h2>
+      <p class="muted">Slow, median and fast mean how strongly a body responds to the same training. Slow and fast are roughly the bottom and top fifth. The size of each gain is my estimate from published studies. Research is solid on year one and on elites, and thin for adults in years 2 to 6.</p>
+    </div>
+    <div class="conf">
+      <div><span class="d">Running</span><span class="small">medium</span><span class="small muted">Starts from a real race. The next check is the April 5K.</span></div>
+      <div><span class="d">Lifting</span><span class="small">medium</span><span class="small muted">Bench is well logged. Squat is estimated from sets at RPE 6–7, and has not climbed since October, so I slowed its return to the old best.</span></div>
+      <div><span class="d">Swim</span><span class="small">low</span><span class="small muted">August test, no swims since Oct 25. Youth PBs would set the ceiling better.</span></div>
+      <div><span class="d">Bike</span><span class="small">low</span><span class="small muted">No power data. One ramp test replaces the whole starting estimate.</span></div>
+    </div>
+    <details><summary>Model and sources</summary>
+    <p class="small muted">Race time = starting time ÷ (VO₂max × threshold × economy gains). Each gain approaches its total as G × (1 − e^(−t/τ)). Lifts first return toward the old best, then gain the same way. Equivalent times use the Daniels formula. Parameters are in <code>training/progress.json</code>.</p>
+    <ul class="sources">
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/19346973/">Scharhag-Rosenberger 2009</a>: 1-year VO₂max time course</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/10484570/">Bouchard 1999</a>: HERITAGE trainability, 47% heritable</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5451738/">Montero &amp; Lundby 2017</a>: non-responders respond to more dose</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/23954885/">Stevinson &amp; Hickson 2014</a>: parkrun, +15.8% for new runners</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2375555/">Joyner &amp; Coyle 2008</a>: VO₂max × threshold × economy</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1756052/">Jones 1998</a>: threshold and economy improve while VO₂max falls</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/3699009/">Scrimgeour 1986</a>: volume, economy, performance</li>
+      <li><a href="https://www.researchgate.net/publication/262686102_Prediction_of_marathon_performance_time_on_the_basis_of_training_indices">Tanda 2011</a>: km/week + pace → marathon time</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/29543080/">Haugen 2018</a>: peak age and the last 5 years before peak</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2375571/">Tanaka &amp; Seals 2008</a>: no endurance decline before ~35</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7448836/">Latella 2020</a>: 15 years of powerlifting progression</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/30958059/">Solberg 2019</a>: powerlifting peak age 35 ± 7</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/35591809/">Steele 2023</a>: strength plateau curve, n = 14,690</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/15947721/">Hubal 2005</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5005877/">Ahtiainen 2016</a>: how much strength responses vary</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/34623696/">Murphy &amp; Koehler 2022</a>: deficit vs muscle and strength</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/1827108/">Staron 1991</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39159314/">Cumming 2024</a>: muscle memory</li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/19290675/">Millet 2009</a>: cycling vs running fitness</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7560916/">Trained vs untrained critical power, 2020</a></li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13379040/">IRONMAN 70.3 systematic review, 2026</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/10999420/">Mujika &amp; Padilla 2000</a>: detraining</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1478803/">Cordain 1991</a>: wetsuit effect</li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3781853/">Rubin 2010</a>: masters swimming decline</li>
+    </ul></details>
+  </section>
+
+  </div>
+
+  <div class="footer">
+    Project Ironman · <span id="updated"></span> · curves from <code>training/progress.json</code> · lifts from <code>training/lifting.json</code>
+  </div>
+</div>
+<script src="curves.js?v=37"></script>
+<script src="app.js?v=37"></script>
+<script>
+if ("serviceWorker" in navigator) { navigator.serviceWorker.register(appUrl("sw.js?v=37")).catch(function() {}); }
+</script>
+</body>
+</html>

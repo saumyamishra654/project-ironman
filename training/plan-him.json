@@ -4069,12 +4069,15 @@
       "day": "Mon",
       "sessions": [
        {
-        "sport": "strength",
+        "sport": "rest",
         "slot": "PM",
-        "title": "Upper A, light",
-        "from": "bench",
+        "title": "Mobility, 22′",
+        "detail": "floor stretches at home, gentle (4–5/10)",
         "lines": [
-         "Keep it light: RPE 6–7"
+         "Legs up the wall · cat-cow · open books",
+         "Hip flexor · hamstring · figure-4 · adductor",
+         "Calves and ankles, easy on the right foot",
+         "Shoulders on a chair · child’s pose"
         ]
        }
       ]
@@ -4148,7 +4151,7 @@
       ]
      }
     ],
-    "note": "Recovery week, laid out as scheduled on Garmin (not the usual template). Move sessions as needed; walks are optional."
+    "note": "Recovery week, laid out as scheduled on Garmin (not the usual template). Monday’s Upper A was dropped for mobility; Friday’s Upper B covers it. Walks are optional."
    },
    {
     "wk": 2,

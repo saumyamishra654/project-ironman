@@ -497,6 +497,7 @@
     var items = [
       { id: "dashboard", label: "Dashboard", href: "index.html" },
       { id: "plan", label: "Plan", href: "plan.html" },
+      { id: "curves", label: "Long Term", href: "curves.html" },
       { id: "lifting", label: "Lifting", href: "lifting.html" },
       { id: "anatomy", label: "Anatomy", href: "anatomy.html" },
       { id: "log", label: "Log", href: "log.html" },
@@ -1171,6 +1172,10 @@
     if (PAGE === "lifting") {
       mountLifting(data);
       return;
+    }
+    if (PAGE === "curves") {
+      if (sub) sub.textContent = "Progress curves and the plan to 2036";
+      return window.IronmanCurves.mount();
     }
     if (PAGE === "anatomy") {
       if (window.IronmanAnatomy) window.IronmanAnatomy.mount(app);

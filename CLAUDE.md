@@ -37,9 +37,10 @@ Each HTML file is a lean shell (head + topbar with `#topnav` + `#app` + footer) 
 - **`plan.html`**: The Block (phase bands + build charts + 12-week table) → Strength split → Swim CSS zones → Run HR-zones & pace anchors.
 - **`log.html`**: full Session Log & Insights (all `sessions[]` cards).
 - **`anatomy.html`** + **`anatomy.js`**: lifting anatomy viewer — original SVG front/back figure; Exercise / Muscle / Volume (weekly sets per muscle) views. Reads `training/muscle-map.json` (exercise → primary/secondary muscles, cues; unmapped exercises fall back by Hevy group) + `training/lifting.json`. Add new Hevy exercises to `muscle-map.json`.
+- **`curves.html`** + **`curves.js`**: "Long Term" page: slow/median/fast progress curves, 95th-percentile goals and the decade plan. All numbers come from `training/progress.json` (start date, baselines, model gains, targets) and `training/lifting.json` (monthly best e1RM). To re-baseline after a test, edit `progress.json`, then the prose in `curves.html`; keep `targets` and `ladder` equal to `periodisation-plan.md` section J. It replaces the old "Hybrid Progress Curves" artifact and `training/research/progression-report.html`.
 - **`plan-5k.html`**: standalone, hardcoded draft for the *next* block (post-HIM 5K speed plan) — not data-driven, not active; keeps its own `<style>`.
 
-The shared top nav (`Dashboard · Plan · Log · 5K Draft`) is built by `renderNav()` on the data-driven pages and hardcoded in `plan-5k.html`.
+The shared top nav (`Dashboard · Plan · Long Term · Lifting · Anatomy · Log · 5K Draft`) is built by `renderNav()` on the data-driven pages and hardcoded in `plan-5k.html`.
 
 ### Live state vs. static plan
 
@@ -52,7 +53,7 @@ Any deviation from the plan should be recorded in `context.md`'s "Active Adjustm
 
 ### Service worker
 
-`sw.js` caches the shell (`index/plan/log/plan-5k.html`, `app.css`, `app.js`, icons, manifest). HTML, `app.js`, `app.css`, and data files (`plan-him.json`, `database.json`) are **network-first** (fresh on deploy); everything else is stale-while-revalidate. **On any shell change, bump `CACHE_NAME` (currently `ironman-v36`) and the matching `?v=N` busters on the `app.css` / `app.js` / `sw.js` references in every HTML file** — otherwise clients get stuck on stale cached assets.
+`sw.js` caches the shell (`index/plan/log/plan-5k.html`, `app.css`, `app.js`, icons, manifest). HTML, `app.js`, `app.css`, and data files (`plan-him.json`, `database.json`) are **network-first** (fresh on deploy); everything else is stale-while-revalidate. **On any shell change, bump `CACHE_NAME` (currently `ironman-v37`) and the matching `?v=N` busters on the `app.css` / `app.js` / `sw.js` references in every HTML file** — otherwise clients get stuck on stale cached assets.
 
 ### Legacy (pre-pivot, archived — not read by the live app)
 

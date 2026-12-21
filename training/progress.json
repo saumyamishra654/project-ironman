@@ -1,0 +1,41 @@
+{
+  "about": "Drives curves.html. To re-baseline after a test, change start/start_label/age and the base values, then check targets against periodisation-plan.md section J.",
+  "start": "2026-12-20",
+  "dob": "2004-05-06",
+  "run": {
+    "vdot": 32.8, "threshold_sec": 352,
+    "gain": { "slow": [0.04, 0.04, 0.04], "median": [0.09, 0.07, 0.09], "fast": [0.15, 0.10, 0.14] },
+    "tau": [1, 2.5, 4],
+    "history": [ { "date": "2026-03-15", "hm": 148.2, "note": "10K in 1:07" }, { "date": "2026-12-20", "hm": 131.2, "note": "Bangalore HM" } ]
+  },
+  "bench": { "base": 93, "gain": { "slow": 0.10, "median": 0.20, "fast": 0.32 }, "tau": 2.5 },
+  "squat": { "base": 105, "regain": { "slow": [106.25, 1.5], "median": [125, 1.0], "fast": [125, 0.35] }, "gain": { "slow": 0.08, "median": 0.20, "fast": 0.36 }, "tau": 3 },
+  "deadlift": { "base": 143, "regain": { "slow": [143, 1], "median": [145, 0.5], "fast": [145, 0.35] }, "gain": { "slow": 0.07, "median": 0.20, "fast": 0.33 }, "tau": 3 },
+  "css": { "base": 138, "gain": { "slow": 0.09, "median": 0.165, "fast": 0.24 }, "tau": 1.5 },
+  "ftp": { "base": 2.4, "gain": { "slow": 0.25, "median": 0.46, "fast": 0.70 }, "tau": 2 },
+  "goa": { "late end": [48, 8, 200, 139], "early end": [45, 8, 182, 130] },
+  "targets": {
+    "note": "Likely path from periodisation-plan.md section J (midpoint of a range). review = built on the old October baseline.",
+    "hm": [ { "date": "2027-12-15", "v": 117 }, { "date": "2028-12-15", "v": 104, "review": true }, { "date": "2030-12-15", "v": 95, "review": true }, { "date": "2032-12-15", "v": 90, "review": true }, { "date": "2034-12-15", "v": 87, "review": true } ],
+    "bench": [ { "date": "2027-12-15", "v": 99 }, { "date": "2028-12-15", "v": 108.5 }, { "date": "2030-12-15", "v": 113 }, { "date": "2032-12-15", "v": 117 }, { "date": "2034-12-15", "v": 118.5 } ],
+    "squat": [ { "date": "2027-12-15", "v": 117.5 }, { "date": "2028-12-15", "v": 145, "review": true }, { "date": "2030-12-15", "v": 157, "review": true }, { "date": "2032-12-15", "v": 162, "review": true }, { "date": "2034-12-15", "v": 163.5, "review": true } ],
+    "deadlift": [ { "date": "2027-12-15", "v": 152.5 }, { "date": "2028-12-15", "v": 172.5, "review": true }, { "date": "2030-12-15", "v": 184, "review": true }, { "date": "2032-12-15", "v": 188, "review": true }, { "date": "2034-12-15", "v": 191, "review": true } ]
+  },
+  "ladder": {
+    "head": ["Goal", "Dec 2027 (23)", "Dec 2028 (24)", "2030 (26)", "2032 (28)", "2034 (30)"],
+    "running": [
+      ["VDOT", "37–38 / 40", "43 / 46", "48 / 52", "51 / 55", "53 / 57"],
+      ["Mile", "7:07 / 6:44", "6:20 / 6:00", "5:47 / 5:24", "5:30 / 5:09", "5:20 / 5:00"],
+      ["5K", "25:30 / 24:05", "22:40 / 21:25", "20:40 / 19:15", "19:35 / 18:20", "19:00 / 17:50"],
+      ["Half marathon", "1:57 / 1:51", "1:44 / 1:38", "1:35 / 1:28", "1:30 / 1:24", "1:27 / 1:22"],
+      ["Marathon", "–", "–", "–", "3:15 / 3:00", "3:07 / 2:55"],
+      ["70.3", "6:05–6:35 / 5:50", "–", "5:15 / 4:55", "5:05 / 4:45", "4:55 / 4:35"],
+      ["100 m", "baseline", "−2–3%", "12.6–12.9 / 12.3", "maintain", "–"]
+    ],
+    "strength": [
+      ["Bench", "98–100 / 103", "107–110 / 115", "112–114 / 117", "117 / 120", "117–120 / 124"],
+      ["Squat", "115–120 / 130", "145 / 159", "155–159 / 168", "159–165 / 168", "159–168 / 168+"],
+      ["Deadlift", "150–155 / 162", "170–175 / 186", "182–186 / 196", "186–190 / 196", "186–196 / 196+"]
+    ]
+  }
+}

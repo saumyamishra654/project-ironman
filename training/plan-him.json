@@ -4076,10 +4076,17 @@
         "title": "Mobility, 22′",
         "detail": "floor stretches at home, gentle (4–5/10)",
         "lines": [
-         "Legs up the wall · cat-cow · open books",
-         "Hip flexor · hamstring · figure-4 · adductor",
-         "Calves and ankles, easy on the right foot",
-         "Shoulders on a chair · child’s pose"
+         "Legs up the wall 2′",
+         "Cat-cow 1′",
+         "Open books 60 s/side",
+         "Half-kneeling hip flexor 60 s/side",
+         "Hamstring with towel 60 s/side",
+         "Figure-4 glute 60 s/side",
+         "Adductor rock-back 45 s/side",
+         "Calf at wall 45 s straight + 45 s bent/side, easy on the right",
+         "Ankle circles + toe spreads 90 s",
+         "Shoulders on a chair 2′",
+         "Child’s pose 3′"
         ]
        }
       ]
@@ -4091,7 +4098,12 @@
         "sport": "run",
         "slot": "AM",
         "title": "Easy run",
-        "detail": "30′ easy, by feel (HR 130–162)"
+        "detail": "36′ total, easy, by feel",
+        "lines": [
+         "Warm-up 3′",
+         "Run 30′ at HR 130–162",
+         "Cool-down 3′"
+        ]
        }
       ]
      },
@@ -4101,12 +4113,18 @@
        {
         "sport": "strength",
         "slot": "PM",
-        "title": "Lower, light",
-        "from": "legs",
+        "title": "Lower, light + hip stability",
         "lines": [
-         "Step-downs 2×8/leg (slow, hips level) · side plank 2×30 s/side",
-         "Keep it light: RPE 6–7"
-        ]
+         "Goblet squat 1×8 + lunge matrix",
+         "Back squat 3×5 @ 80 (last 90×5×3, 80×5×2) · rest 3′",
+         "Deadlift 3×3 @ 110 (last 130×3, 120×5) · rest 3′",
+         "DB step-up 2×6/leg @ 2×15 kg · rest 90 s",
+         "Step-down 2×8/leg, bodyweight, 15–20 cm step, 3 s down, hips level · rest 60 s",
+         "Standing calf raise 2×10 @ 60 (last 65×11) · rest 60 s",
+         "Tibialis raise 2×15 · rest 60 s",
+         "Side plank 2×30 s/side · rest 30 s"
+        ],
+        "detail": "RPE 6"
        }
       ]
      },
@@ -4117,7 +4135,12 @@
         "sport": "run",
         "slot": "AM",
         "title": "Easy run",
-        "detail": "30′ easy, by feel (HR 130–162)"
+        "detail": "36′ total, easy, by feel",
+        "lines": [
+         "Warm-up 3′",
+         "Run 30′ at HR 130–162",
+         "Cool-down 3′"
+        ]
        }
       ]
      },
@@ -4128,7 +4151,15 @@
         "sport": "strength",
         "slot": "AM",
         "title": "Upper B, light",
-        "detail": "before travel · RPE 6"
+        "detail": "before travel · RPE 6",
+        "lines": [
+         "Weighted pull-up 3×5 @ +5 (last +17.5×4) · rest 2′30",
+         "Bench 3×5 @ 70 (last 75×6/6/5) · rest 2′30",
+         "DB shoulder press 2×8 @ 40 total (last 50×9/8) · rest 2′",
+         "Seated cable row 2×12 @ 60 (last 65×15/15) · rest 90 s",
+         "Face pull 2×12 @ 70 (last 80×12/12) · rest 60 s",
+         "Seated incline DB curl 2×10 @ 25 total (last 30×10/10) · rest 60 s"
+        ]
        }
       ]
      },
@@ -4139,7 +4170,12 @@
         "sport": "run",
         "slot": "AM",
         "title": "Easy run",
-        "detail": "30′ easy, by feel (HR 130–162)"
+        "detail": "36′ total, easy, by feel",
+        "lines": [
+         "Warm-up 3′",
+         "Run 30′ at HR 130–162",
+         "Cool-down 3′"
+        ]
        }
       ]
      },
@@ -4149,7 +4185,14 @@
        {
         "sport": "strength",
         "title": "Hotel fallback",
-        "detail": "no gym needed, 25′ · optional"
+        "detail": "no gym needed, 25′ · optional",
+        "lines": [
+         "Push-up 4×12 · rest 60 s",
+         "Pike push-up 3×8 · rest 60 s",
+         "Towel/table row 3×10 · rest 60 s",
+         "Split squat 3×10/leg · rest 60 s",
+         "Single-leg calf raise 2×15/leg · rest 45 s"
+        ]
        }
       ]
      }

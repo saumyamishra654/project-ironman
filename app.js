@@ -70,10 +70,14 @@
       day.appendChild(el("div", { class: "dow" }, [ el("span", { text: t.day }), isToday ? el("span", { class: "now", text: "TODAY" }) : null ]));
       var sessions = el("div", { class: "sessions" });
       t.sessions.forEach(function(s) {
+        var lines = sessLines(P, s);
         sessions.appendChild(el("div", { class: "sess", style: "--sport:var(--" + s.sport + ")" }, [
           el("div", { class: "sess-head" }, [ s.sport, s.slot ? el("span", { class: "slot", text: s.slot }) : null ]),
           el("div", { class: "sess-ttl", text: s.title }),
-          el("div", { class: "sess-tgt", text: sessDetail(P, wk, s) })
+          el("div", { class: "sess-tgt", text: sessDetail(P, wk, s) }),
+          // no per-week days -> the list is the usual template, and the target above carries this week's sets and loads
+          lines.length && !w.days ? el("div", { class: "sess-tpl", text: "Usual template" }) : null,
+          lines.length ? el("ul", { class: "sess-lines" }, lines.map(function(l) { return el("li", { text: l }); })) : null
         ]));
       });
       day.appendChild(sessions);

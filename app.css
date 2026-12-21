@@ -92,6 +92,9 @@
     .sess-head { display: flex; }
     .sess-ttl { font-size: 0.84rem; font-weight: 600; line-height: 1.22; margin: 0.15rem 0 0.2rem; }
     .sess-tgt { font-size: 0.72rem; color: var(--muted); line-height: 1.35; }
+    .sess-tpl { font-size: 0.62rem; color: var(--faint); margin-top: 0.4rem; }
+    .sess-lines { list-style: none; margin-top: 0.35rem; }
+    .sess-lines li { font-size: 0.72rem; line-height: 1.35; padding: 0.22rem 0; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
     .sess-status { font-size: 0.56rem; font-weight: 800; letter-spacing: 0.03em; padding: 0.08rem 0.32rem; border-radius: 4px; margin-left: auto; text-transform: uppercase; white-space: nowrap; align-self: flex-start; }
     .sess-status.done { background: rgba(74,222,128,0.18); color: var(--run); }
     .sess-status.missed { background: rgba(240,120,95,0.18); color: var(--red); }

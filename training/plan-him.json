@@ -4008,7 +4008,7 @@
    {
     "day": "Wed",
     "am": "–",
-    "pm": "Upper A: bench speed 6×3 → top set → 4×8, rows, arms → incline walk 30′"
+    "pm": "Upper A: speed bench 4×3 → top set → 4×8 → DB shoulder press 3×8, rows, arms → incline walk 30′"
    },
    {
     "day": "Thu",
@@ -4028,7 +4028,7 @@
    {
     "day": "Sun",
     "am": "–",
-    "pm": "Upper B: weighted pull-up → bench 5×5 → OHP → incline walk 45′ (long gym day)"
+    "pm": "Upper B: weighted pull-up → bench 5×5 → DB shoulder press 3×9, rows, arms → incline walk 45′ (long gym day)"
    }
   ],
   "week_rules": "Walks ride on lift days (no standalone walk sessions); weekends carry the long sessions. No pressing on consecutive days (Wed/Fri/Sun). Runs in the morning, so no bench after an evening run. Swim only after Sat long run (>24 h before Sun Upper). Core on run mornings. Leg loads by RPE 7–8 (2–3 reps in reserve): numbers are guides, +5 kg only when the bar moves fast. Every lift has a 'last X' progression target in its Garmin step name, plus a Hevy text block.",
@@ -4047,12 +4047,36 @@
     ]
    },
    {
+    "name": "Wed · Upper A (bench + overhead)",
+    "items": [
+     "Speed bench 4×3 @ 60",
+     "Bench top set, then 4×8 (this week’s loads)",
+     "Seated DB shoulder press 3×8 @ 25/hand (→ 3×10, then 27.5)",
+     "Wide-grip cable row 3×10",
+     "Overhead triceps 2×13 · incline curl 2×11",
+     "→ Incline walk 30′"
+    ]
+   },
+   {
     "name": "Fri · Deadlift + Upper C",
     "items": [
      "Deadlift 3×3 @ RPE 7–8 (first, fresh)",
-     "Upper C: close-grip bench 3×8 · incline DB 3×10 · BW pull-up volume · rows · arms",
+     "Close-grip bench 3×8 · incline DB press 3×10",
+     "Bodyweight pull-up 3 sets, 2 reps short",
+     "Iso-lateral row 2×13 · lateral raise 2×14",
      "Farmer carry 2×30–40 m",
      "→ Incline walk 30′"
+    ]
+   },
+   {
+    "name": "Sun · Upper B (pull-up + overhead)",
+    "items": [
+     "Weighted pull-up +17.5×5, then +10 2×6 (first, fresh)",
+     "Bench: the Sunday sets",
+     "Seated DB shoulder press 3×9 @ 25/hand (→ 3×10, then 27.5)",
+     "V-grip cable row 2×12",
+     "Hammer curl 2×12 · face pull 2×13",
+     "→ Incline walk 45′"
     ]
    }
   ],
@@ -4332,14 +4356,10 @@
      {
       "sport": "strength",
       "slot": "PM",
-      "title": "Upper A (bench)",
+      "title": "Upper A (bench + overhead)",
       "from": "bench",
-      "lines": [
-       "Bench speed 6×3 → top set → volume sets",
-       "Rows · arms",
-       "→ Incline walk 30′"
-      ],
-      "skip": "^Sun "
+      "skip": "^Sun ",
+      "leg": 1
      }
     ]
    },
@@ -4363,7 +4383,7 @@
       "slot": "PM",
       "title": "Deadlift + Upper C",
       "from": "legs",
-      "leg": 1,
+      "leg": 2,
       "only": "DL |Light"
      }
     ]
@@ -4393,13 +4413,8 @@
       "slot": "PM",
       "title": "Upper B",
       "from": "bench",
-      "lines": [
-       "Weighted pull-up (first, fresh)",
-       "Bench: the Sunday sets",
-       "Overhead press",
-       "→ Incline walk 45′"
-      ],
-      "only": "^Sun "
+      "only": "^Sun ",
+      "leg": 3
      }
     ]
    }

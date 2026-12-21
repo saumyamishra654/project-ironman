@@ -53,7 +53,7 @@ Any deviation from the plan should be recorded in `context.md`'s "Active Adjustm
 
 ### Service worker
 
-`sw.js` caches the shell (`index/plan/log/plan-5k.html`, `app.css`, `app.js`, icons, manifest). HTML, `app.js`, `app.css`, and data files (`plan-him.json`, `database.json`) are **network-first** (fresh on deploy); everything else is stale-while-revalidate. **On any shell change, bump `CACHE_NAME` (currently `ironman-v37`) and the matching `?v=N` busters on the `app.css` / `app.js` / `sw.js` references in every HTML file** — otherwise clients get stuck on stale cached assets.
+`sw.js` caches the shell (`index/plan/log/plan-5k.html`, `app.css`, `app.js`, icons, manifest). HTML, `app.js`, `app.css`, and data files (`plan-him.json`, `database.json`) are **network-first** (fresh on deploy); everything else is stale-while-revalidate. **On any shell change, bump `CACHE_NAME` (currently `ironman-v39`) and the matching `?v=N` busters on the `app.css` / `app.js` / `sw.js` references in every HTML file** — otherwise clients get stuck on stale cached assets.
 
 ### Legacy (pre-pivot, archived — not read by the live app)
 

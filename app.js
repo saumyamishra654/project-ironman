@@ -475,7 +475,7 @@
     sec.appendChild(simpleTable(["Day", "AM", "PM"], P.week.map(function(w) { return { cells: [w.day, w.am, w.pm] }; })));
     sec.appendChild(el("div", { class: "callout", text: P.week_rules }));
 
-    sec.appendChild(el("h3", { class: "pr-h3", text: "Leg days (heavy, never to failure)" }));
+    sec.appendChild(el("h3", { class: "pr-h3", text: "The four lifting days (never to failure)" }));
     var lc = el("div", { class: "pr-cards" });
     P.leg_days.forEach(function(d) { lc.appendChild(bulletCard(d.name, d.items, "")); });
     lc.appendChild(bulletCard("Incline walking", [P.walk], ""));

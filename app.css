@@ -392,6 +392,12 @@
     .pr-card h3 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 0.5rem; }
     .pr-card ul { margin: 0; padding-left: 1.1rem; }
     .pr-card li { font-size: 0.82rem; line-height: 1.45; margin: 0.25rem 0; }
+    .lift-table { width: 100%; min-width: 0; border-collapse: collapse; font-size: 0.82rem; }
+    .lift-table th { font-size: 0.66rem; font-weight: 600; color: var(--faint); text-align: left; padding: 0 0 0.3rem; background: none; }
+    .lift-table td { padding: 0.35rem 0; border-top: 1px solid var(--border); vertical-align: top; line-height: 1.35; }
+    .lift-table th:last-child, .lift-table td:last-child { text-align: right; white-space: nowrap; padding-left: 0.75rem; font-variant-numeric: tabular-nums; }
+    .lift-table small { display: block; font-size: 0.7rem; color: var(--faint); }
+    .lift-sum { font-size: 0.72rem; color: var(--muted); margin-top: 0.5rem; padding-top: 0.45rem; border-top: 1px solid var(--border); }
     .pr-h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 1.4rem 0 0.5rem; }
     .pr-details { margin: 1rem 0 0; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0.6rem 1rem; }
     .pr-details summary { cursor: pointer; font-size: 0.8rem; font-weight: 600; color: var(--muted); }

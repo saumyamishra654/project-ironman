@@ -4032,54 +4032,6 @@
    }
   ],
   "week_rules": "Walks ride on lift days (no standalone walk sessions); weekends carry the long sessions. No pressing on consecutive days (Wed/Fri/Sun). Pull sets at least 0.9 of push sets (24 : 26 a week). Runs in the morning, so no bench after an evening run. Swim only after Sat long run (>24 h before Sun Upper). Core on run mornings. Leg loads by RPE 7–8 (2–3 reps in reserve): numbers are guides, +5 kg only when the bar moves fast. Every lift has a 'last X' progression target in its Garmin step name, plus a Hevy text block.",
-  "leg_days": [
-   {
-    "name": "Mon · Lower (squat day)",
-    "items": [
-     "Lunge matrix (1 round) + goblet squat 1×8",
-     "Back squat 4×3–5 @ RPE 7–8 · 3′ rest",
-     "DB step-up, heavy 2×5/leg",
-     "Step-down 2×8/leg, slow, hips level (→ 2×10 → 2×12, then add 5 kg)",
-     "Standing calf raise 3×8, heavy",
-     "Tibialis raise 2×15",
-     "Side plank 2×30 s/side (+5 s a week, up to 45 s)",
-     "→ Incline walk 30′"
-    ]
-   },
-   {
-    "name": "Wed · Upper A (bench + overhead)",
-    "items": [
-     "Speed bench 4×3 @ 60",
-     "Bench top set, then 4×8 (this week’s loads)",
-     "Seated DB shoulder press 3×8 @ 25/hand (→ 3×10, then 27.5)",
-     "Wide-grip cable row 4×10 · face pull 2×13",
-     "Overhead triceps 2×13 · incline curl 2×11",
-     "→ Incline walk 30′"
-    ]
-   },
-   {
-    "name": "Fri · Deadlift + Upper C",
-    "items": [
-     "Deadlift 3×3 @ RPE 7–8 (first, fresh)",
-     "Close-grip bench 3×8 · incline DB press 3×10",
-     "Bodyweight pull-up 4 sets, 2 reps short",
-     "Iso-lateral row 4×12 · lateral raise 2×14",
-     "Farmer carry 2×30–40 m",
-     "→ Incline walk 30′"
-    ]
-   },
-   {
-    "name": "Sun · Upper B (pull-up + overhead)",
-    "items": [
-     "Weighted pull-up +17.5×5, then +10 3×6 (first, fresh)",
-     "Bench: the Sunday sets",
-     "Seated DB shoulder press 3×9 @ 25/hand (→ 3×10, then 27.5)",
-     "V-grip cable row 3×12 · face pull 3×13",
-     "Hammer curl 2×12",
-     "→ Incline walk 45′"
-    ]
-   }
-  ],
   "walk": "Incline walk 8–12% @ 4.5–5.5 km/h, HR 125–145, no handrails. Build the incline over 2–3 weeks (calves/Achilles). Log as Treadmill Walk.",
   "weeks": [
    {
@@ -4333,8 +4285,8 @@
       "slot": "PM",
       "title": "Lower (squat)",
       "from": "legs",
-      "leg": 0,
-      "skip": "DL "
+      "skip": "DL ",
+      "lift": 0
      }
     ]
    },
@@ -4359,7 +4311,7 @@
       "title": "Upper A (bench + overhead)",
       "from": "bench",
       "skip": "^Sun ",
-      "leg": 1
+      "lift": 1
      }
     ]
    },
@@ -4383,8 +4335,8 @@
       "slot": "PM",
       "title": "Deadlift + Upper C",
       "from": "legs",
-      "leg": 2,
-      "only": "DL |Light"
+      "only": "DL |Light",
+      "lift": 2
      }
     ]
    },
@@ -4414,7 +4366,199 @@
       "title": "Upper B",
       "from": "bench",
       "only": "^Sun ",
-      "leg": 3
+      "lift": 3
+     }
+    ]
+   }
+  ],
+  "lift_days": [
+   {
+    "name": "Mon · Lower (squat day)",
+    "lifts": [
+     {
+      "ex": "Lunge matrix",
+      "sets": "1 round",
+      "note": "warm-up"
+     },
+     {
+      "ex": "Goblet squat",
+      "sets": "1×8",
+      "note": "warm-up"
+     },
+     {
+      "ex": "Back squat",
+      "sets": "4×3–5",
+      "note": "RPE 7–8 · 3′ rest"
+     },
+     {
+      "ex": "DB step-up",
+      "sets": "2×5/leg",
+      "note": "heavy"
+     },
+     {
+      "ex": "Step-down",
+      "sets": "2×8/leg",
+      "note": "slow, hips level · → 2×12, then add 5 kg"
+     },
+     {
+      "ex": "Standing calf raise",
+      "sets": "3×8",
+      "note": "heavy"
+     },
+     {
+      "ex": "Tibialis raise",
+      "sets": "2×15"
+     },
+     {
+      "ex": "Side plank",
+      "sets": "2×30 s/side",
+      "note": "+5 s a week, up to 45 s"
+     },
+     {
+      "ex": "Incline walk",
+      "sets": "30′"
+     }
+    ]
+   },
+   {
+    "name": "Wed · Upper A (bench + overhead)",
+    "lifts": [
+     {
+      "ex": "Speed bench",
+      "sets": "4×3",
+      "note": "60 kg, fast off the chest",
+      "type": "push"
+     },
+     {
+      "ex": "Bench, top set",
+      "sets": "1×2–3",
+      "note": "this week’s load",
+      "type": "push"
+     },
+     {
+      "ex": "Bench, volume",
+      "sets": "4×8",
+      "note": "this week’s load",
+      "type": "push"
+     },
+     {
+      "ex": "Seated DB shoulder press",
+      "sets": "3×8",
+      "note": "→ 3×10, then 27.5 kg per hand",
+      "type": "push"
+     },
+     {
+      "ex": "Wide-grip cable row",
+      "sets": "4×10",
+      "type": "pull"
+     },
+     {
+      "ex": "Face pull",
+      "sets": "2×13",
+      "type": "pull"
+     },
+     {
+      "ex": "Overhead cable triceps",
+      "sets": "2×13"
+     },
+     {
+      "ex": "Incline DB curl",
+      "sets": "2×11"
+     },
+     {
+      "ex": "Incline walk",
+      "sets": "30′"
+     }
+    ]
+   },
+   {
+    "name": "Fri · Deadlift + Upper C",
+    "lifts": [
+     {
+      "ex": "Deadlift",
+      "sets": "3×3",
+      "note": "RPE 7–8, first while fresh"
+     },
+     {
+      "ex": "Close-grip bench",
+      "sets": "3×8",
+      "type": "push"
+     },
+     {
+      "ex": "Bodyweight pull-up",
+      "sets": "4×8",
+      "note": "stop 2 reps short",
+      "type": "pull"
+     },
+     {
+      "ex": "Incline DB press",
+      "sets": "3×10",
+      "note": "leave 2–3 reps",
+      "type": "push"
+     },
+     {
+      "ex": "Iso-lateral row",
+      "sets": "4×12",
+      "type": "pull"
+     },
+     {
+      "ex": "Seated lateral raise",
+      "sets": "2×14"
+     },
+     {
+      "ex": "Farmer carry",
+      "sets": "2×30–40 m",
+      "note": "heavy"
+     },
+     {
+      "ex": "Incline walk",
+      "sets": "30′"
+     }
+    ]
+   },
+   {
+    "name": "Sun · Upper B (pull-up + overhead)",
+    "lifts": [
+     {
+      "ex": "Weighted pull-up, top set",
+      "sets": "1×5",
+      "note": "first while fresh",
+      "type": "pull"
+     },
+     {
+      "ex": "Weighted pull-up, back-off",
+      "sets": "3×6",
+      "type": "pull"
+     },
+     {
+      "ex": "Bench",
+      "sets": "5×5",
+      "note": "this week’s load",
+      "type": "push"
+     },
+     {
+      "ex": "Seated DB shoulder press",
+      "sets": "3×9",
+      "note": "→ 3×10, then 27.5 kg per hand",
+      "type": "push"
+     },
+     {
+      "ex": "V-grip cable row",
+      "sets": "3×12",
+      "type": "pull"
+     },
+     {
+      "ex": "Face pull",
+      "sets": "3×13",
+      "type": "pull"
+     },
+     {
+      "ex": "Hammer curl",
+      "sets": "2×12"
+     },
+     {
+      "ex": "Incline walk",
+      "sets": "45′"
      }
     ]
    }

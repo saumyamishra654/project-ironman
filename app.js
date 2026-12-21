@@ -52,7 +52,10 @@
     }
     return s.detail || "";
   }
-  function sessLines(P, s) { return s.leg != null ? P.leg_days[s.leg].items : (s.lines || []); }
+  function sessLines(P, s) { 
+    if (s.lift == null) return s.lines || [];
+    return P.lift_days[s.lift].lifts.map(function(l) { return l.ex + " " + l.sets + (l.note ? " · " + l.note : ""); });
+  }
 
   function renderThisWeek(data, wk, curWk) {
     var P = data.phase2, w = P.weeks[wk - 1];
@@ -422,6 +425,25 @@
     c.appendChild(ul);
     return c;
   }
+  // One lifting day: exercise + sets, one per row. Set counts per type feed the push : pull line.
+  function liftSets(day, type) {
+    return day.lifts.reduce(function(n, l) { return n + (l.type === type ? parseInt(l.sets, 10) : 0); }, 0);
+  }
+  function liftCard(day) {
+    var c = el("div", { class: "pr-card" }), tb = el("tbody");
+    c.appendChild(el("h3", { text: day.name }));
+    day.lifts.forEach(function(l) {
+      tb.appendChild(el("tr", {}, [
+        el("td", {}, [ el("span", { text: l.ex }), l.note ? el("small", { text: l.note }) : null ]),
+        el("td", { text: l.sets })
+      ]));
+    });
+    c.appendChild(el("table", { class: "lift-table" }, [
+      el("thead", {}, [ el("tr", {}, [ el("th", { text: "Exercise" }), el("th", { text: "Sets × reps" }) ]) ]), tb ]));
+    var push = liftSets(day, "push"), pull = liftSets(day, "pull");
+    if (push + pull) c.appendChild(el("div", { class: "lift-sum", text: push + " push sets · " + pull + " pull sets" }));
+    return c;
+  }
   function simpleTable(head, rows) {
     var wrap = el("div", { class: "table-wrap" });
     var t = el("table");
@@ -477,7 +499,9 @@
 
     sec.appendChild(el("h3", { class: "pr-h3", text: "The four lifting days (never to failure)" }));
     var lc = el("div", { class: "pr-cards" });
-    P.leg_days.forEach(function(d) { lc.appendChild(bulletCard(d.name, d.items, "")); });
+    var push = 0, pull = 0;
+    P.lift_days.forEach(function(d) { lc.appendChild(liftCard(d)); push += liftSets(d, "push"); pull += liftSets(d, "pull"); });
+    sec.appendChild(el("div", { class: "callout", text: "Weekly balance: " + push + " push sets, " + pull + " pull sets (" + (pull / push).toFixed(2) + " pull per push). Arms, lateral raises and deadlifts are not counted." }));
     lc.appendChild(bulletCard("Incline walking", [P.walk], ""));
     sec.appendChild(lc);
 

@@ -3992,7 +3992,7 @@
    "Stay tall when tired (Magness): lift heavy and low-rep (3–5 reps, long rests, never to failure), plus calf/tib prep work. High-rep leg work mostly repeats what running already gives.",
    "Heavy strength goes in the base, while running is easy. Power and plyos come in Phase 1.3.",
    "Walking is extra aerobic time that barely costs legs or lifting: incline walks ride on the lift days (Mon/Wed/Fri 30′, Sun 45′), Z1.",
-   "Bench 3×/wk (Nippard DUP), never on consecutive days: speed sets + top set + volume Wed, close-grip / incline volume Fri (after deadlift), strength 5×5 Sun."
+   "Bench 3×/wk (Nippard DUP), never on consecutive days: top set + volume Wed, close-grip / incline volume Fri (after deadlift), strength 5×5 Sun."
   ],
   "week": [
    {
@@ -4008,7 +4008,7 @@
    {
     "day": "Wed",
     "am": "–",
-    "pm": "Upper A: speed bench 4×3 → top set → 4×8 → DB shoulder press 3×8, rows, arms → incline walk 30′"
+    "pm": "Upper A: bench top set → 4×8 → DB shoulder press 3×8, rows 4×10, face pull, arms → incline walk 30′"
    },
    {
     "day": "Thu",
@@ -4031,7 +4031,7 @@
     "pm": "Upper B: weighted pull-up → bench 5×5 → DB shoulder press 3×9, rows, arms → incline walk 45′ (long gym day)"
    }
   ],
-  "week_rules": "Walks ride on lift days (no standalone walk sessions); weekends carry the long sessions. No pressing on consecutive days (Wed/Fri/Sun). Runs in the morning, so no bench after an evening run. Swim only after Sat long run (>24 h before Sun Upper). Core on run mornings. Leg loads by RPE 7–8 (2–3 reps in reserve): numbers are guides, +5 kg only when the bar moves fast. Every lift has a 'last X' progression target in its Garmin step name, plus a Hevy text block.",
+  "week_rules": "Walks ride on lift days (no standalone walk sessions); weekends carry the long sessions. No pressing on consecutive days (Wed/Fri/Sun). Pull sets match push sets, about 22 each a week. Runs in the morning, so no bench after an evening run. Swim only after Sat long run (>24 h before Sun Upper). Core on run mornings. Leg loads by RPE 7–8 (2–3 reps in reserve): numbers are guides, +5 kg only when the bar moves fast. Every lift has a 'last X' progression target in its Garmin step name, plus a Hevy text block.",
   "leg_days": [
    {
     "name": "Mon · Lower (squat day)",
@@ -4049,10 +4049,9 @@
    {
     "name": "Wed · Upper A (bench + overhead)",
     "items": [
-     "Speed bench 4×3 @ 60",
      "Bench top set, then 4×8 (this week’s loads)",
      "Seated DB shoulder press 3×8 @ 25/hand (→ 3×10, then 27.5)",
-     "Wide-grip cable row 3×10",
+     "Wide-grip cable row 4×10 · face pull 2×13",
      "Overhead triceps 2×13 · incline curl 2×11",
      "→ Incline walk 30′"
     ]
@@ -4063,7 +4062,7 @@
      "Deadlift 3×3 @ RPE 7–8 (first, fresh)",
      "Close-grip bench 3×8 · incline DB press 3×10",
      "Bodyweight pull-up 3 sets, 2 reps short",
-     "Iso-lateral row 2×13 · lateral raise 2×14",
+     "Iso-lateral row 4×12 · lateral raise 2×14",
      "Farmer carry 2×30–40 m",
      "→ Incline walk 30′"
     ]
@@ -4074,8 +4073,8 @@
      "Weighted pull-up +17.5×5, then +10 2×6 (first, fresh)",
      "Bench: the Sunday sets",
      "Seated DB shoulder press 3×9 @ 25/hand (→ 3×10, then 27.5)",
-     "V-grip cable row 2×12",
-     "Hammer curl 2×12 · face pull 2×13",
+     "V-grip cable row 3×12 · face pull 3×13",
+     "Hammer curl 2×12",
      "→ Incline walk 45′"
     ]
    }

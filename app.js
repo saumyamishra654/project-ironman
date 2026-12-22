@@ -52,7 +52,7 @@
     }
     return s.detail || "";
   }
-  function sessLines(P, s) { 
+  function sessLines(P, s) {
     if (s.lift == null) return s.lines || [];
     return P.lift_days[s.lift].lifts.map(function(l) { return l.ex + " " + l.sets + (l.note ? " · " + l.note : ""); });
   }
@@ -64,7 +64,7 @@
     sec.appendChild(h2(wk === curWk ? "This Week" : "Week " + wk + (wk < curWk ? " — past" : " — planned")));
     var head = el("div", { class: "week-head" });
     head.appendChild(el("div", { class: "phase", html: w.focus + " <small>· " + w.dates + "</small>" }));
-    head.appendChild(el("div", { class: "focus", html: '<span class="sp">Run</span> ' + w.run + ' &nbsp;·&nbsp; <span style="color:var(--strength)">Walks</span> ' + w.walks }));
+    head.appendChild(el("div", { class: "focus", html: '<span class="sp">Run</span> ' + w.run + ' &nbsp;·&nbsp; <span style="color:var(--strength)">Swim / bike</span> ' + w.cross }));
     sec.appendChild(head);
     var grid = el("div", { class: "week-grid" });
     daysFor(P, wk).forEach(function(t, idx) {
@@ -501,13 +501,13 @@
     var lc = el("div", { class: "pr-cards" });
     var push = 0, pull = 0;
     P.lift_days.forEach(function(d) { lc.appendChild(liftCard(d)); push += liftSets(d, "push"); pull += liftSets(d, "pull"); });
-    sec.appendChild(el("div", { class: "callout", text: "Weekly balance: " + push + " push sets, " + pull + " pull sets (" + (pull / push).toFixed(2) + " pull per push). Arms, lateral raises and deadlifts are not counted." }));
-    lc.appendChild(bulletCard("Incline walking", [P.walk], ""));
+    sec.appendChild(el("p", { text: "Build-week template. Follow dated sessions during recovery and taper." }));
+    lc.appendChild(bulletCard("Recovery", [P.walk], ""));
     sec.appendChild(lc);
 
     sec.appendChild(el("h3", { class: "pr-h3", text: "Week by week" }));
-    sec.appendChild(simpleTable(["Wk", "Dates", "Focus", "Runs", "Legs", "Bench", "Walks"], P.weeks.map(function(w) {
-      return { cls: w.focus.indexOf("TEST") !== -1 ? "deload" : "", cells: ["W" + w.wk, w.dates, w.focus, w.run, w.legs, w.bench, w.walks] };
+    sec.appendChild(simpleTable(["Wk", "Dates", "Focus", "Runs", "Legs", "Bench", "Swim / bike"], P.weeks.map(function(w) {
+      return { cls: w.focus.indexOf("TEST") !== -1 ? "deload" : "", cells: ["W" + w.wk, w.dates, w.focus, w.run, w.legs, w.bench, w.cross] };
     })));
 
     sec.appendChild(el("h3", { class: "pr-h3", text: "Checkpoints" }));
@@ -525,7 +525,9 @@
     var items = [
       { id: "dashboard", label: "Dashboard", href: "index.html" },
       { id: "plan", label: "Plan", href: "plan.html" },
+      { id: "year", label: "2027", href: "year.html" },
       { id: "curves", label: "Long Term", href: "curves.html" },
+      { id: "progress", label: "Progress", href: "progress.html" },
       { id: "lifting", label: "Lifting", href: "lifting.html" },
       { id: "anatomy", label: "Anatomy", href: "anatomy.html" },
       { id: "log", label: "Log", href: "log.html" },
@@ -698,14 +700,14 @@
       var weeks = Math.floor(d / 7);
       var race = el("div", { class: "race" });
       var rl = el("div", { class: "rl" });
-      rl.appendChild(el("span", { class: "pri " + r.priority, text: r.priority === "A" ? "A-RACE" : "TARGET" }));
+      rl.appendChild(el("span", { class: "pri " + r.priority, text: r.provisional ? "PROVISIONAL" : r.priority === "A" ? "A-RACE" : "TARGET" }));
       rl.appendChild(el("div", { class: "rn", text: r.name }));
-      rl.appendChild(el("div", { class: "rr", text: fmtDate(r.date) + " · " + r.role }));
+      rl.appendChild(el("div", { class: "rr", text: (r.provisional ? "Nov 2027 · provisional" : fmtDate(r.date)) + " · " + r.role }));
       race.appendChild(rl);
       var cd = el("div", { class: "cd" });
       cd.appendChild(el("div", { class: "n", text: d > 0 ? (weeks >= 3 ? weeks : d) : "—" }));
       cd.appendChild(el("div", { class: "l", text: d > 0 ? (weeks >= 3 ? "weeks out" : "days out") : "done" }));
-      race.appendChild(cd);
+      if (!r.provisional) race.appendChild(cd);
       races.appendChild(race);
     });
     sec.appendChild(races);

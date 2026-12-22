@@ -1,136 +1,148 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#0f1620">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="apple-touch-icon" href="icon-192.svg">
-  <title>Project Ironman — Dashboard</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
-  <script>
-(function() {
-  var parts = location.pathname.split("/").filter(Boolean);
-  if (parts.length && parts[parts.length - 1].indexOf(".") !== -1) parts.pop();
-  window.APP_BASE = parts.length ? "/" + parts.join("/") + "/" : "/";
-  window.appUrl = function(path) { return APP_BASE + String(path).replace(/^\//, ""); };
-  window.IRONMAN_PAGE = "dashboard";
-})();
-  </script>
-  <link rel="stylesheet" href="app.css?v=40">
-</head>
-<body>
-<div class="container">
-  <header class="topbar">
-    <div class="brand">
-      <div>
-        <h1>Project <span>Ironman</span></h1>
-        <div class="sub" id="subtitle">Loading…</div>
-      </div>
-    </div>
-    <nav class="topnav" id="topnav"></nav>
-  </header>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.svg"><meta name="theme-color" content="#0f1620"><title>Project Ironman · Training</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap">
+<style>    :root {
+      --bg: #0f1620;
+      --surface: #16212e;
+      --surface-2: #1d2b3a;
+      --surface-3: #24384a;
+      --border: #2a3b4d;
+      --text: #e8f0f7;
+      --muted: #8ba3b8;
+      --faint: #5f7488;
+      --accent: #22d3ee;
+      --accent-glow: rgba(34, 211, 238, 0.12);
+      --run: #4ade80;
+      --swim: #22d3ee;
+      --bike: #fbbf24;
+      --strength: #a78bfa;
+      --rest: #64748b;
+      --amber: #fbbf24;
+      --red: #f0785f;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+      background: var(--bg);
+      color: var(--text); line-height: 1.55; min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
 
-  <section class="sleep-panel" id="sleep">
-    <div class="sp-h">
-      <span>Sleep protocol</span>
-      <span class="sp-sub">Wake 06:30 · Lights out 22:30 · 8 h in bed</span>
-    </div>
-    <div class="sp-now" id="sleep-now"></div>
-    <ol class="sp-steps">
-      <li data-t="06:30"><b>06:30</b><span class="sp-t">Wake</span><span class="sp-d">Same time every day, weekends ±30 min. Outdoor light within an hour (morning run/swim covers it).</span></li>
-      <li data-t="12:00"><b>12:00</b><span class="sp-t">Caffeine cutoff</span><span class="sp-d">Includes chai, green tea, dark chocolate.</span></li>
-      <li data-t="18:00" data-days="1,3,5"><b>18:00</b><span class="sp-t">Lift (Mon/Wed/Fri)</span><span class="sp-d">Done by 18:45. Hard cardio stays in the morning.</span></li>
-      <li data-t="19:30"><b>19:30</b><span class="sp-t">Dinner done</span><span class="sp-d">Most filling meal: protein + veg + slow carbs. Don't take the day's deficit out of dinner.</span></li>
-      <li data-t="20:30"><b>20:30</b><span class="sp-t">Taper fluids</span><span class="sp-d">Most water before this, to avoid waking up to pee.</span></li>
-      <li data-t="21:30"><b>21:30</b><span class="sp-t">Screens off · magnesium · optional snack</span><span class="sp-d">Dim lights. Read, brush, prep oats, podcasts. Snack from the list below, if hungry.</span></li>
-      <li data-t="22:15"><b>22:15</b><span class="sp-t">In bed</span><span class="sp-d">Book or audio only. Phone out of reach.</span></li>
-      <li data-t="22:30"><b>22:30</b><span class="sp-t">Lights out</span><span class="sp-d">Cool, dark, quiet room.</span></li>
-    </ol>
-    <details class="sp-snacks">
-      <summary>Pre-bed snacks (~150–250 kcal, mostly protein, ~21:30)</summary>
-      <div class="sp-cols">
-        <div>
-          <div class="sp-lh ok">Go-to</div>
-          <ul>
-            <li>Greek yogurt / hung curd</li>
-            <li>Amul HP milk / a glass of milk</li>
-            <li>Dahi (plain)</li>
-            <li>Paneer, a few cubes</li>
-            <li>1–2 boiled eggs</li>
-            <li>Chia pudding made with milk</li>
-          </ul>
-        </div>
-        <div>
-          <div class="sp-lh mid">Fine, keep it small</div>
-          <ul>
-            <li>Blueberries / berries (a handful, ideally with yogurt)</li>
-            <li>Kiwi (1–2), half a banana</li>
-            <li>Almonds / walnuts (~15–20 g)</li>
-            <li>Peanut butter (1 tbsp)</li>
-            <li>David bar (if it sits well; sweeteners bother some guts)</li>
-          </ul>
-        </div>
-        <div>
-          <div class="sp-lh no">Avoid</div>
-          <ul>
-            <li>Big carb meals, desserts, ice cream</li>
-            <li>Spicy / fried / heavy</li>
-            <li>Chai, coffee, dark chocolate</li>
-            <li>Alcohol (&lt; 3 h before bed)</li>
-            <li>Big drinks (watermelon, juice)</li>
-          </ul>
-        </div>
-      </div>
-    </details>
-    <a class="sp-cal" href="sleep-schedule.ics" download>+ Add weekday alerts to calendar</a>
-  </section>
-
-  <div id="toolbar"></div>
-  <div id="app"></div>
-
-  <div class="footer">
-    Project Ironman · <span id="updated"></span> · driven by <code>training/plan-him.json</code>
-  </div>
-</div>
-<script src="app.js?v=40"></script>
+body{max-width:1180px;margin:auto;padding:32px 22px;font-size:14px}
+header,section,.th{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{font-size:24px;letter-spacing:-.6px;font-weight:800;flex-wrap:wrap}
+header span,.th{color:var(--accent)}
+header small,footer,small{color:var(--muted);font-size:12px;font-weight:500;letter-spacing:0}
+article{background:var(--surface);border:1px solid var(--accent);border-radius:12px;padding:18px 20px;margin:22px 0 28px}
+.th,button b,em,summary{text-transform:uppercase;font-size:12px;font-weight:700;letter-spacing:.08em}
+.session{border-left:3px solid var(--sport);padding:12px 16px;border-radius:8px;background:var(--surface-2);margin-top:12px}
+em{font-style:normal;color:var(--sport);font-size:11px}
+h1{font-size:22px;letter-spacing:-.5px;margin:2px 0}
+p{color:#b5c8d9;font-size:13px}
+select,button{font:inherit;cursor:pointer}
+select{border:none;border-radius:6px;background:var(--accent);color:#04141a;padding:9px 12px;font-size:13px;font-weight:800}
+#thisweek{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin:14px 0 26px}
+button{position:relative;overflow:hidden;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);display:flex;flex-direction:column;align-items:start;text-align:left;padding:14px 12px;gap:8px;min-height:132px}
+button:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--sport)}
+button b{color:var(--muted);font-size:11px}
+button span{font-weight:700;font-size:14px}
+button small{margin-top:auto;color:var(--sport);font-size:11px}
+button:hover,button[aria-pressed=true]{border-color:var(--accent);background:var(--surface-2)}
+button[aria-pressed=true] b{color:var(--accent)}
+details{border-top:1px solid var(--border);padding:16px 0}summary{cursor:pointer;color:var(--muted)}summary::marker,summary:hover{color:var(--accent)}
+footer{margin-top:12px}i{display:inline-block;background:var(--run);height:7px;border-radius:4px}
+td,th{text-align:left;padding:5px 2px;font-size:12px}table{width:100%;margin:12px 0}td:nth-child(2){width:32%}
+details p{margin:10px 0}
+@media(max-width:900px){
+body{padding:18px 14px}header{gap:0;font-size:21px}header small{display:block;width:100%}
+article{padding:13px;margin:16px 0 20px}.session{padding:10px 12px}h1,h2{font-size:18px}
+#thisweek{grid-template-columns:1fr;gap:6px;margin:10px 0 18px}
+button{min-height:48px;flex-direction:row;align-items:center;padding:9px 12px;gap:6px;border-radius:7px}
+button:before{inset:0 auto 0 0;width:3px;height:auto}button b{width:53px}button span{flex:1;font-size:13px}button small{margin:0}
+summary,.th,select{font-size:11px}td:nth-child(2){width:18%}td,th{font-size:10px}
+}
+.routine{list-style:none;counter-reset:step;margin-top:12px}
+.routine li{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--border);padding:8px 0;color:var(--text);font-size:13px}
+.routine li:before{counter-increment:step;content:counter(step,decimal-leading-zero);color:var(--sport);font-size:11px}
+.routine li:last-child{padding-bottom:0}
+#todaypanel{scroll-margin:12px}
+nav{display:flex;flex-wrap:wrap;gap:6px 16px;border-bottom:1px solid var(--border);margin:14px 0 20px}nav a{font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;padding:9px 0;text-decoration:none;color:var(--muted)}nav a:hover,nav a[aria-current]{color:var(--accent);border-bottom:2px solid}
+.actual{background:var(--bg);border-radius:7px;padding:12px;margin:10px 0}
+.actual p{margin-top:5px;overflow-wrap:anywhere}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.status{color:var(--run);font-size:11px}
+@media(max-width:760px){.compare{display:flex;flex-direction:column-reverse;gap:0}.actual{margin:8px 0}}
+</style>
+<header><b>Project <span>Ironman</span></b><small>100 kg bench · Dec 21 – Feb 14</small></header><nav><a aria-current="page" href="index.html">Training</a><a href="year.html">2027</a><a href="curves.html">Long term</a><a href="progress.html">Progress</a></nav>
+<main><article id=todaypanel aria-live=polite></article><section><h2 id=focus></h2><select aria-label="Training week"></select></section>
+<small id=total></small><div id=thisweek></div></main>
+<details><summary>Swim + bike · optional</summary><p>W1 · Recovery</p><p>W2 · Relaxed swim</p><p>W3 · 1,000–1,200 m easy · 30 min easy</p><p>W4 · 1,200–1,500 m easy · 40 min easy</p><p>W5 · 1,500 m easy · 45 min easy</p><p>W6 · CSS check if ready · timed 400 m and 200 m with full recovery · 45 min easy</p><p>W7 · Easy technique swim · Submaximal check · repeat a steady effort on the same bike and record power, HR and effort</p><p>W8 · Optional easy swim or rest · Optional easy spin or rest</p></details>
+<details><summary>Bench progression · 8 weeks</summary><p>Wed top set and volume · Fri paused power · Sun strength. All bench loads in kg. Cap top sets at RPE 8 until test day. Hold or reduce loads if reps slow. Friday stays light, with no deadlifts or extra pressing.</p><div id="progression"></div></details>
+<details><summary>Previous eight weeks · Garmin + Hevy</summary>
+<table><thead><tr><th>Week of</th><th colspan=2>Run minutes</th><th>Gym</th><th>Bench sets</th></tr></thead><tbody></tbody></table>
+<p>22 runs · 183.2 km · 13 gym days · 40 flat bench work sets</p><small>Garmin timer time includes the post-race jog. Hevy gym days exclude Dec 19 bodyweight work. Warm-ups and close-grip sets excluded from bench.</small></details>
+<details><summary>How to adjust the week</summary><p>Keep easy runs conversational, HR ≤162. Shorten Saturday first if recovery is slipping. Skip strides if sore. Keep two reps in reserve on most lifts. Repeat the load if you miss the rep target. Drop the optional swim and ride first to protect key sessions.</p><p>Weeks 3 and 7 · Compare 30 minutes on the same flat route at similar HR and weather. Record pace, HR and perceived effort.</p></details>
+<details><summary>How matching works</summary><p>Same local date and sport. Garmin supplies time and distance. Hevy supplies working sets. One gym visit counts once. Completed means a session match, not that every target was hit. Below 80% of scheduled time or swim distance, or missing primary lifts or bench sets, shows Partial. Logged means Garmin recorded strength without Hevy details. Review means an ambiguous match. No log means no matching record yet. Rest and optional sessions are excluded from the main count.</p></details><p><a style="color:var(--accent)" href="plan.html">Detailed plan</a> · <a style="color:var(--accent)" href="classic.html">Original dashboard</a></p><footer id="sync"></footer>
 <script>
-(function() {
-  // Highlight the current step of the sleep protocol and count down to the next one.
-  var steps = Array.prototype.slice.call(document.querySelectorAll("#sleep .sp-steps li"));
-  var nowEl = document.getElementById("sleep-now");
-  function mins(t) { var p = t.split(":"); return +p[0] * 60 + +p[1]; }
-  function fmt(m) { var h = Math.floor(m / 60), r = m % 60; return (h ? h + " h " : "") + r + " min"; }
-  function tick() {
-    var d = new Date(), now = d.getHours() * 60 + d.getMinutes(), dow = d.getDay();
-    var live = steps.filter(function(li) {
-      var days = li.getAttribute("data-days");
-      var on = !days || days.split(",").indexOf(String(dow)) !== -1;
-      li.classList.toggle("off", !on);
-      return on;
-    });
-    var cur = null, next = null;
-    live.forEach(function(li) {
-      li.classList.remove("cur");
-      if (mins(li.getAttribute("data-t")) <= now) cur = li; else if (!next) next = li;
-    });
-    if (!cur) cur = live[live.length - 1];
-    cur.classList.add("cur");
-    var n = next || live[0];
-    var wait = (mins(n.getAttribute("data-t")) - now + 1440) % 1440;
-    nowEl.textContent = "Next: " + n.querySelector(".sp-t").textContent + " in " + fmt(wait);
-  }
-  tick();
-  setInterval(tick, 60000);
-})();
-</script>
-<script>
-if ("serviceWorker" in navigator) { navigator.serviceWorker.register(appUrl("sw.js?v=40")).catch(function() {}); }
-</script>
-</body>
-</html>
+const hist=[["2026-10-26", "2", "13.08", "100.2", "51.1", "2", "1", "4", "25", "4"], ["2026-11-02", "2", "10.45", "72.8", "37.1", "1", "1", "4", "27", "4"], ["2026-11-09", "3", "20.77", "161.2", "102.6", "2", "1", "4", "27", "6"], ["2026-11-16", "3", "23.12", "172.6", "109.9", "2", "2", "7", "40", "5"], ["2026-11-23", "3", "28.64", "216.0", "127.5", "2", "2", "8", "52", "7"], ["2026-11-30", "4", "37.94", "282.0", "125.8", "3", "2", "9", "54", "10"], ["2026-12-07", "3", "23.29", "170.5", "86.4", "1", "1", "4", "25", "6"], ["2026-12-14", "2", "25.88", "165.5", "131.3", "0", "0", "0", "0", "2"]];
+const fmt=d=>d.toLocaleDateString('en-US',{month:'short',day:'numeric'}),date=n=>new Date(2026,11,21+n),q=s=>document.querySelector(s);
+q('tbody').innerHTML=hist.map((r,i)=>'<tr><td>'+fmt(date(7*i-56))+'</td><td><i style="width:'+r[3]/2.82+'%"></i></td><td>'+Math.round(r[3])+'</td><td>'+r[5]+'</td><td>'+r[7]+'</td></tr>').join('');
+let n=Math.floor((Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Kolkata'})) - Date.UTC(2026,11,21))/86400000);
+const weeks=[{"wk": 1, "dates": "Dec 21–27", "focus": "Recovery", "run": "0 min · 30 min · 30 min", "legs": "Light lower body.", "bench": "Wed 2×5 at 50–55 · Fri 3×3 at 50 · Sun 2×5 at 60 if equipped (kg)", "walks": "None scheduled", "days": [{"day": "Mon", "sessions": [{"sport": "rest", "slot": "PM", "title": "Mobility, 22′", "detail": "floor stretches at home, gentle (4–5/10)", "lines": ["Legs up the wall 2′", "Cat-cow 1′", "Open books 60 s/side", "Half-kneeling hip flexor 60 s/side", "Hamstring with towel 60 s/side", "Figure-4 glute 60 s/side", "Adductor rock-back 45 s/side", "Calf at wall 45 s straight + 45 s bent/side, easy on the right", "Ankle circles + toe spreads 90 s", "Shoulders on a chair 2′", "Child’s pose 3′"]}]}, {"day": "Tue", "sessions": [{"sport": "rest", "slot": "PM", "title": "Mobility, 22′", "detail": "floor stretches at home, gentle · run dropped (post-race soreness, short sleep)", "lines": ["Legs up the wall 2′", "Cat-cow 1′", "Open books 60 s/side", "Half-kneeling hip flexor 60 s/side", "Hamstring with towel 60 s/side", "Figure-4 glute 60 s/side", "Adductor rock-back 45 s/side", "Calf at wall 45 s straight + 45 s bent/side, easy on the right", "Ankle circles + toe spreads 90 s", "Shoulders on a chair 2′", "Child’s pose 3′"]}]}, {"day": "Wed", "sessions": [{"title": "Light bench + legs", "sport": "strength", "detail": "2×5 at 50–55 kg. Add two easy sets each of squats and hinges if comfortable.", "slot": "PM"}]}, {"day": "Thu", "sessions": [{"title": "Easy run", "sport": "run", "detail": "30 min · HR ≤162.", "slot": "AM"}]}, {"day": "Fri", "sessions": [{"title": "Power bench", "sport": "strength", "detail": "3×3 at 50 kg. Pause one second, then press fast. Stop if speed drops. Before travel.", "slot": "AM"}]}, {"day": "Sat", "sessions": [{"title": "Easy run", "sport": "run", "detail": "30 min easy · HR ≤162.", "slot": "AM"}]}, {"day": "Sun", "sessions": [{"title": "Hotel bench", "sport": "strength", "detail": "2×5 at 60 kg if equipped. Without a bench, do 2 easy sets of push-ups or rest.", "slot": "PM"}]}], "note": "Travel week. Sunday bench depends on hotel equipment. Skip it if needed.", "cross": "Recovery"}, {"wk": 2, "dates": "Dec 28 – Jan 3", "focus": "Return", "run": "45 min · 45 min · 90 min", "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "bench": "Wed 80 × 3 + 3×8 at 70 · Fri 6×3 at 60 · Sun 4×5 at 75 (kg)", "walks": "None scheduled", "days": [{"day": "Mon", "sessions": [{"title": "Lower body", "sport": "strength", "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "slot": "PM", "lines": ["Step-ups and step-downs 2×8 each side", "Calves 3×10–15", "Tibialis raises 2×15", "Side plank 2×30 s"]}]}, {"day": "Tue", "sessions": [{"title": "Easy run", "sport": "run", "detail": "45 min · HR ≤162.", "slot": "AM"}]}, {"day": "Wed", "sessions": [{"title": "Bench volume", "sport": "strength", "detail": "80 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8.", "slot": "PM", "lines": ["Weighted pull-ups 3×4–6", "Rows 3×8–12", "DB shoulder press 2×8–10", "Face pulls 2×12–15", "Curls and triceps 2×10 each"]}, {"sport": "swim", "slot": "AM", "title": "Optional swim", "detail": "Relaxed swim"}]}, {"day": "Thu", "sessions": [{"title": "Easy run", "sport": "run", "detail": "45 min · HR ≤162.", "slot": "AM"}]}, {"day": "Fri", "sessions": [{"title": "Power bench", "sport": "strength", "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.", "slot": "PM", "lines": ["Optional band rows 2×12"]}]}, {"day": "Sat", "sessions": [{"title": "Long run", "sport": "run", "detail": "90 min easy · HR ≤162.", "slot": "AM"}]}, {"day": "Sun", "sessions": [{"title": "Strength bench", "sport": "strength", "detail": "4×5 at 75 kg.", "slot": "PM", "lines": ["Weighted pull-ups 1×5 + 3×6", "Rows 3×8–12", "Incline DB press 2×8–10", "Lateral raises 2×12", "Rear delts 2×12"]}]}], "cross": "Relaxed swim"}, {"wk": 3, "dates": "Jan 4–10", "focus": "Benchmark", "run": "50 min · 50 min · 100 min", "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "bench": "Wed 82.5 × 3 + 3×8 at 70 · Fri 6×3 at 60 · Sun 4×5 at 75 (kg)", "walks": "None scheduled", "days": [{"day": "Mon", "sessions": [{"title": "Lower body", "sport": "strength", "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "slot": "PM", "lines": ["Step-ups and step-downs 2×8 each side", "Calves 3×10–15", "Tibialis raises 2×15", "Side plank 2×30 s"]}]}, {"day": "Tue", "sessions": [{"title": "Easy run", "sport": "run", "detail": "50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.", "slot": "AM"}]}, {"day": "Wed", "sessions": [{"title": "Bench volume", "sport": "strength", "detail": "82.5 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8.", "slot": "PM", "lines": ["Weighted pull-ups 3×4–6", "Rows 3×8–12", "DB shoulder press 2×8–10", "Face pulls 2×12–15", "Curls and triceps 2×10 each"]}, {"sport": "swim", "slot": "AM", "title": "Optional swim", "detail": "1,000–1,200 m easy"}]}, {"day": "Thu", "sessions": [{"title": "Easy run", "sport": "run", "detail": "50 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.", "slot": "AM"}]}, {"day": "Fri", "sessions": [{"title": "Power bench", "sport": "strength", "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.", "slot": "PM", "lines": ["Optional band rows 2×12"]}, {"sport": "bike", "slot": "PM", "title": "Optional bike", "detail": "30 min easy"}]}, {"day": "Sat", "sessions": [{"title": "Long run", "sport": "run", "detail": "100 min easy · HR ≤162.", "slot": "AM"}]}, {"day": "Sun", "sessions": [{"title": "Strength bench", "sport": "strength", "detail": "4×5 at 75 kg.", "slot": "PM", "lines": ["Weighted pull-ups 1×5 + 3×6", "Rows 3×8–12", "Incline DB press 2×8–10", "Lateral raises 2×12", "Rear delts 2×12"]}]}], "cross": "1,000–1,200 m easy · 30 min easy"}, {"wk": 4, "dates": "Jan 11–17", "focus": "Build", "run": "55 min · 55 min · 110 min", "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "bench": "Wed 85 × 2 + 3×8 at 70–72.5 · Fri 6×3 at 60 · Sun 4×5 at 77.5 (kg)", "walks": "None scheduled", "days": [{"day": "Mon", "sessions": [{"title": "Lower body", "sport": "strength", "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "slot": "PM", "lines": ["Step-ups and step-downs 2×8 each side", "Calves 3×10–15", "Tibialis raises 2×15", "Side plank 2×30 s"]}]}, {"day": "Tue", "sessions": [{"title": "Easy run", "sport": "run", "detail": "55 min · HR ≤162.", "slot": "AM"}]}, {"day": "Wed", "sessions": [{"title": "Bench volume", "sport": "strength", "detail": "85 × 2 + 3×8 at 70–72.5 kg. Keep the top set at RPE ≤8.", "slot": "PM", "lines": ["Weighted pull-ups 3×4–6", "Rows 3×8–12", "DB shoulder press 2×8–10", "Face pulls 2×12–15", "Curls and triceps 2×10 each"]}, {"sport": "swim", "slot": "AM", "title": "Optional swim", "detail": "1,200–1,500 m easy"}]}, {"day": "Thu", "sessions": [{"title": "Easy run", "sport": "run", "detail": "55 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.", "slot": "AM"}]}, {"day": "Fri", "sessions": [{"title": "Power bench", "sport": "strength", "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.", "slot": "PM", "lines": ["Optional band rows 2×12"]}, {"sport": "bike", "slot": "PM", "title": "Optional bike", "detail": "40 min easy"}]}, {"day": "Sat", "sessions": [{"title": "Long run", "sport": "run", "detail": "110 min easy · HR ≤162.", "slot": "AM"}]}, {"day": "Sun", "sessions": [{"title": "Strength bench", "sport": "strength", "detail": "4×5 at 77.5 kg.", "slot": "PM", "lines": ["Weighted pull-ups 1×5 + 3×6", "Rows 3×8–12", "Incline DB press 2×8–10", "Lateral raises 2×12", "Rear delts 2×12"]}]}], "cross": "1,200–1,500 m easy · 40 min easy"}, {"wk": 5, "dates": "Jan 18–24", "focus": "Full week", "run": "60 min · 60 min · 120 min", "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "bench": "Wed 85 × 3 + 3×8 at 72.5 · Fri 6×3 at 60–62.5 · Sun 4×5 at 77.5–80 (kg)", "walks": "None scheduled", "days": [{"day": "Mon", "sessions": [{"title": "Lower body", "sport": "strength", "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "slot": "PM", "lines": ["Step-ups and step-downs 2×8 each side", "Calves 3×10–15", "Tibialis raises 2×15", "Side plank 2×30 s"]}]}, {"day": "Tue", "sessions": [{"title": "Easy run", "sport": "run", "detail": "60 min · HR ≤162.", "slot": "AM"}]}, {"day": "Wed", "sessions": [{"title": "Bench volume", "sport": "strength", "detail": "85 × 3 + 3×8 at 72.5 kg. Keep the top set at RPE ≤8.", "slot": "PM", "lines": ["Weighted pull-ups 3×4–6", "Rows 3×8–12", "DB shoulder press 2×8–10", "Face pulls 2×12–15", "Curls and triceps 2×10 each"]}, {"sport": "swim", "slot": "AM", "title": "Optional swim", "detail": "1,500 m easy"}]}, {"day": "Thu", "sessions": [{"title": "Easy run", "sport": "run", "detail": "60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.", "slot": "AM"}]}, {"day": "Fri", "sessions": [{"title": "Power bench", "sport": "strength", "detail": "6×3 at 60–62.5 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.", "slot": "PM", "lines": ["Optional band rows 2×12"]}, {"sport": "bike", "slot": "PM", "title": "Optional bike", "detail": "45 min easy"}]}, {"day": "Sat", "sessions": [{"title": "Long run", "sport": "run", "detail": "120 min easy · HR ≤162.", "slot": "AM"}]}, {"day": "Sun", "sessions": [{"title": "Strength bench", "sport": "strength", "detail": "4×5 at 77.5–80 kg.", "slot": "PM", "lines": ["Weighted pull-ups 1×5 + 3×6", "Rows 3×8–12", "Incline DB press 2×8–10", "Lateral raises 2×12", "Rear delts 2×12"]}]}], "cross": "1,500 m easy · 45 min easy"}, {"wk": 6, "dates": "Jan 25–31", "focus": "Consolidate", "run": "60 min · 60 min · 120 min", "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "bench": "Wed One single at 87.5–90 + 3×3 at 77.5 · Fri 4×2 at 60 · Sun 3×3 at 80–82.5 (kg)", "walks": "None scheduled", "days": [{"day": "Mon", "sessions": [{"title": "Lower body", "sport": "strength", "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.", "slot": "PM", "lines": ["Step-ups and step-downs 2×8 each side", "Calves 3×10–15", "Tibialis raises 2×15", "Side plank 2×30 s"]}]}, {"day": "Tue", "sessions": [{"title": "Easy run", "sport": "run", "detail": "60 min · HR ≤162.", "slot": "AM"}]}, {"day": "Wed", "sessions": [{"title": "Heavy bench", "sport": "strength", "detail": "One single at 87.5–90 + 3×3 at 77.5 kg. Keep the top set at RPE ≤8.", "slot": "PM", "lines": ["Weighted pull-ups 3×4–6", "Rows 3×8–12", "Face pulls 2×12–15", "Curls and triceps 2×10 each"]}, {"sport": "swim", "slot": "AM", "title": "Optional swim", "detail": "CSS check if ready · timed 400 m and 200 m with full recovery"}]}, {"day": "Thu", "sessions": [{"title": "Easy run", "sport": "run", "detail": "60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.", "slot": "AM"}]}, {"day": "Fri", "sessions": [{"title": "Power bench", "sport": "strength", "detail": "4×2 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.", "slot": "PM", "lines": ["Optional band rows 2×12"]}, {"sport": "bike", "slot": "PM", "title": "Optional bike", "detail": "45 min easy"}]}, {"day": "Sat", "sessions": [{"title": "Long run", "sport": "run", "detail": "120 min easy · HR ≤162.", "slot": "AM"}]}, {"day": "Sun", "sessions": [{"title": "Strength bench", "sport": "strength", "detail": "3×3 at 80–82.5 kg.", "slot": "PM", "lines": ["Weighted pull-ups 1×5 + 3×6", "Rows 3×8–12", "Lateral raises 2×12", "Rear delts 2×12"]}]}], "cross": "CSS check if ready · timed 400 m and 200 m with full recovery · 45 min easy"}, {"wk": 7, "dates": "Feb 1–7", "focus": "Taper", "run": "50 min · 50 min · 90 min", "legs": "Squat 2×3 and deadlift 1×3 easy.", "bench": "Wed One single at RPE 8 + 2×2 at 80 · Fri 3×2 at 55 · Sun 2×3 at 65 (kg)", "walks": "None scheduled", "days": [{"day": "Mon", "sessions": [{"title": "Lower body", "sport": "strength", "detail": "Squat 2×3 and deadlift 1×3 easy.", "slot": "PM"}]}, {"day": "Tue", "sessions": [{"title": "Easy run", "sport": "run", "detail": "50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.", "slot": "AM"}]}, {"day": "Wed", "sessions": [{"title": "Heavy bench", "sport": "strength", "detail": "One single at RPE 8 + 2×2 at 80 kg. Keep the top set at RPE ≤8.", "slot": "PM"}, {"sport": "swim", "slot": "AM", "title": "Optional swim", "detail": "Easy technique swim"}]}, {"day": "Thu", "sessions": [{"title": "Easy run", "sport": "run", "detail": "50 min · HR ≤162.", "slot": "AM"}]}, {"day": "Fri", "sessions": [{"title": "Power bench", "sport": "strength", "detail": "3×2 at 55 kg. Pause one second, then press fast. Stop if speed drops. No accessories.", "slot": "PM"}, {"sport": "bike", "slot": "PM", "title": "Optional bike", "detail": "Submaximal check · repeat a steady effort on the same bike and record power, HR and effort"}]}, {"day": "Sat", "sessions": [{"title": "Long run", "sport": "run", "detail": "90 min easy · HR ≤162.", "slot": "AM"}]}, {"day": "Sun", "sessions": [{"title": "Light bench", "sport": "strength", "detail": "2×3 at 65 kg.", "slot": "PM"}]}], "cross": "Easy technique swim · Submaximal check · repeat a steady effort on the same bike and record power, HR and effort"}, {"wk": 8, "dates": "Feb 8–14", "focus": "Test week", "run": "30 min · 30 min · 60 min", "legs": "Rest.", "bench": "Wed 2×2 at 70 · Fri 2×2 at 50 · Sun Test singles at 90, 95, then 100 if 95 moves well (kg)", "walks": "None scheduled", "days": [{"day": "Mon", "sessions": [{"title": "Rest", "sport": "rest", "detail": "Rest.", "slot": "PM"}]}, {"day": "Tue", "sessions": [{"title": "Easy run", "sport": "run", "detail": "30 min · HR ≤162.", "slot": "AM"}]}, {"day": "Wed", "sessions": [{"title": "Bench primer", "sport": "strength", "detail": "2×2 at 70 kg. Fast reps only.", "slot": "PM"}, {"sport": "swim", "slot": "AM", "title": "Optional swim", "detail": "Optional easy swim or rest"}]}, {"day": "Thu", "sessions": [{"title": "Easy run", "sport": "run", "detail": "30 min · HR ≤162.", "slot": "AM"}]}, {"day": "Fri", "sessions": [{"title": "Power bench", "sport": "strength", "detail": "2×2 at 50 kg. Pause one second, then press fast. Stop if speed drops. No accessories.", "slot": "PM"}, {"sport": "bike", "slot": "PM", "title": "Optional bike", "detail": "Optional easy spin or rest"}]}, {"day": "Sat", "sessions": [{"title": "Long run", "sport": "run", "detail": "60 min easy · HR ≤162.", "slot": "AM"}]}, {"day": "Sun", "sessions": [{"title": "Bench test", "sport": "strength", "detail": "Warm up with a spotter or safeties. Try 90 kg, then 95 if smooth. Attempt 100 only if 95 moves well. Defer if needed.", "slot": "PM"}]}], "cross": "Optional easy swim or rest · Optional easy spin or rest"}];
+q('#progression').innerHTML=weeks.map((v,i)=>'<p><strong style="color:var(--strength)">W'+(i+1)+' · '+v.focus+'</strong><br>'+v.bench+'</p>').join('');
+const syncData={"actual": {"0-0": {"status": "Completed", "source": "Garmin", "lines": ["22:03 timer · 90 bpm avg", "22:00 planned · +0:03"]}}, "asof": 2, "stamp": "Last checks · Garmin 23 Dec 2026 00:23 · Hevy 23 Dec 2026 00:21 IST · Reload for updates"};
+const {actual,asof,stamp}=syncData;
+q('#sync').textContent=stamp;
+const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+function result(x,j,s){
+ let m=actual[x+'-'+j],past=x<Math.min(n,asof);
+ let status=m?.status||(s.title==='Rest'?'Rest':past?'No log':x===n?'Due today':x<n?'Awaiting sync':'Planned');
+ let color=status==='Completed'?'run':m?'amber':'muted';
+ return {status,color,html:'<div class="actual"><em style="color:var(--'+color+')">Actual · '+status+'</em>'+(m?'<small> · '+esc(m.source)+'</small>'+m.lines.map(line=>'<p>'+esc(line)+'</p>').join(''):'')+'</div>'}
+}
+const sel=q('select');weeks.forEach((_,i)=>sel.add(new Option('W'+(i+1)+' · '+fmt(date(i*7)),i)));
+sel.value=n>=0&&n<56?Math.floor(n/7):0;
+function draw(day){
+let w=+sel.value,[a,b,c]=weeks[w].run.split(' · ').map(x=>parseInt(x));
+let sessions=weeks[w].days.map((d,i)=>{
+ const s=d.sessions[0],steps=[s.detail];
+ if(s.sport==='strength'){
+   const bench=/bench/i.test(s.title);
+   if(bench && !(w===0&&i===6)) steps.unshift('Bench warm-up · Start with the empty bar and build up in easy sets.');
+   if(i===0)steps.unshift('Warm up with bodyweight squats and hinges, then lighter barbell sets.');
+   if(i===0 && w>0 && w<6)steps.splice(1,1,'Squat · 3×5 at RPE 6–7','Deadlift · 2×3 at RPE 6–7');
+   if(i===2&&w>=1&&w<=4)steps.splice(1,1,'Bench top set · '+s.detail.split(' + ')[0].replace(' × ',' kg × ')+' reps at RPE ≤8','Bench back-offs · '+s.detail.split(' + ')[1].split(' kg')[0]+' kg');
+ }
+ for(const line of s.lines||[]){
+   if(line==='Curls and triceps 2×10 each')steps.push('Curls · 2×10','Triceps extensions · 2×10');
+   else steps.push(line);
+ }
+ const extra=d.sessions[1];
+ const add=extra?'<div style="margin-top:12px;border-top:1px solid var(--border);padding-top:10px"><b style="color:var(--'+extra.sport+')">'+extra.slot+' · '+extra.title+'</b><p>'+extra.detail+'</p></div>':'';
+ const measured=result(w*7+i,0,s), opt=extra?result(w*7+i,1,extra):null;
+ return [s.title,'<div class="compare"><div><em>Planned · '+s.slot+'</em><ol class="routine">'+steps.map(step=>'<li>'+step+'</li>').join('')+'</ol></div>'+measured.html+'</div>'+add+(opt?opt.html:'')];
+});
+if(day===undefined)day=w===Math.floor(n/7)?n%7:0;
+q('#focus').textContent=['Recovery','Return','Benchmark','Build','Full week','Consolidate','Taper','Test week'][w];
+q('#total').textContent=(a+b+c)+' run min · '+(w?3:2)+' runs · '+(w?'3 bench days':'2 bench days + hotel option');
+let primary=weeks[w].days.map((d,i)=>[i,d.sessions[0]]).filter(([i,s])=>s.title!=='Rest'&&s.title!=='Hotel bench');
+let done=primary.filter(([i,s])=>result(w*7+i,0,s).status==='Completed').length;
+q('#total').textContent+=' · '+done+'/'+primary.length+' completed';
+q('#thisweek').innerHTML='';
+sessions.forEach(([title,detail],i)=>{
+let x=7*w+i,dt=date(x),name=dt.toLocaleDateString('en-US',{weekday:'short'});
+let sport=/run/i.test(title)?'run':/Rest|Recovery|Mobility/.test(title)?'rest':'strength';
+let tone='var(--'+(sport==='rest'?'muted':sport)+')';
+let btn=document.createElement('button');btn.style.setProperty('--sport',tone);btn.setAttribute('aria-pressed',i===day);btn.innerHTML='<b>'+name+' '+dt.getDate()+'</b><span>'+title+'</span><small>'+([1,3,5].includes(i)&&x!==1?[a,b,c][(i-1)/2]+' min':x===n?'Today':sport==='strength'?'Strength':'Recovery')+'</small>';let other=weeks[w].days[i].sessions[1];if(other){let label=btn.querySelector('small');label.textContent='+ '+other.sport;label.style.color='var(--'+other.sport+')'}let status=result(x,0,weeks[w].days[i].sessions[0]);
+let label=btn.querySelector('small');
+if(!['Planned','Due today'].includes(status.status)){
+ label.textContent=(status.status==='Completed'?'✓ ':'')+status.status;
+ label.style.color='var(--'+status.color+')'
+}
+if(other&&actual[x+'-1'])label.textContent+=' · '+other.sport+' '+actual[x+'-1'].status;
+btn.onclick=()=>{draw(i);q("#todaypanel").scrollIntoView({block:"start"})};q('#thisweek').append(btn);
+if(day===i){
+let panel=q('#todaypanel');panel.style.setProperty('--sport',tone);
+panel.innerHTML='<div class="th">'+(x===n?'Today':'Selected session')+'<small>'+name+' · '+fmt(dt)+'</small></div><div class="session"><em>'+sport+'</em><h1>'+title+'</h1><div style="color:#b5c8d9;font-size:13px">'+detail+'</div></div>';
+}
+})}sel.onchange=()=>{draw();q("#todaypanel").scrollIntoView({block:"start"})};draw();
+</script><script>if("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js?v=42");</script></html>

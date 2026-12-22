@@ -1,8 +1,10 @@
-var CACHE_NAME = "ironman-v40";
+var CACHE_NAME = "ironman-v42";
 
 var SHELL_FILES = [
   "./index.html",
+  "./progress.html",
   "./plan.html",
+  "./year.html",
   "./curves.html",
   "./curves.js",
   "./lifting.html",
@@ -19,7 +21,9 @@ var SHELL_FILES = [
 
 var NETWORK_FIRST = [
   "index.html",
+  "progress.html",
   "plan.html",
+  "year.html",
   "curves.html",
   "curves.js",
   "progress.json",

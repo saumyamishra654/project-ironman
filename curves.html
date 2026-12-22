@@ -1,298 +1,123 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#0f1620">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="apple-touch-icon" href="icon-192.svg">
-  <title>Project Ironman — Long Term</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script>
-(function() {
-  var parts = location.pathname.split("/").filter(Boolean);
-  if (parts.length && parts[parts.length - 1].indexOf(".") !== -1) parts.pop();
-  window.APP_BASE = parts.length ? "/" + parts.join("/") + "/" : "/";
-  window.appUrl = function(path) { return APP_BASE + String(path).replace(/^\//, ""); };
-  window.IRONMAN_PAGE = "curves";
-})();
-  </script>
-  <link rel="stylesheet" href="app.css?v=40">
-  <style>
-  .curves { --grid: #223142; --run: #2aa37a; --swim: #1499b8; --bike: #c9832a; --strength: #8f74e3; --transit: #5f7488; --ref: #7d93a8; --target: #fbbf24; --on-fill: #0b1219; --mono: inherit; line-height: 1.6; }
-  .curves section { display: grid; gap: 1.1rem; margin-top: 3rem; min-width: 0; }
-  .curves section > *, .curves .card, .curves .grid3 > *, .curves .grid2 > * { min-width: 0; }
-  .curves h2 { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; text-wrap: balance; }
-  .curves h3 { font-size: 0.9rem; font-weight: 700; color: var(--text); margin: 0; }
-  .curves p { max-width: 74ch; }
-  .curves .eyebrow { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
-  .curves .lede { font-size: 18px; color: var(--muted); max-width: 64ch; }
-  .curves .muted { color: var(--muted); }
-  .curves .small { font-size: 13.5px; }
-  .curves .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
-  .curves .verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 8px; }
-  .curves .verdict { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; display: grid; gap: 6px; }
-  .curves .verdict b { font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
-  .curves .verdict span { font-size: 15.5px; }
-  .curves section { display: grid; gap: 20px; }
-  .curves .section-head { display: grid; gap: 8px; }
-  .curves .disc { display: inline-flex; align-items: center; gap: 8px; }
-  .curves .disc i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
-  .curves .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
-  .curves .tile { background: var(--surface); padding: 14px 16px; display: grid; gap: 4px; align-content: start; }
-  .curves .tile .lab { font-family: var(--mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
-  .curves .tile .val { font-size: 26px; font-weight: 600; line-height: 1.15; }
-  .curves .tile .val small { font-size: 14px; font-weight: 500; color: var(--muted); }
-  .curves .tile .src { font-size: 12.5px; color: var(--faint); line-height: 1.4; }
-  .curves .scen { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
-  .curves .scen div { border-top: 2px solid var(--border); padding-top: 10px; }
-  .curves .scen h3 { margin-bottom: 4px; }
-  .curves .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 18px 14px; display: grid; gap: 10px; }
-  .curves .card-title { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; }
-  .curves .card-title h3 { font-size: 14px; }
-  .curves .key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--muted); font-family: var(--mono); }
-  .curves .key span { display: inline-flex; align-items: center; gap: 6px; }
-  .curves .key .ln { width: 16px; height: 2px; display: inline-block; }
-  .curves .key .band { width: 16px; height: 10px; display: inline-block; border-radius: 2px; opacity: 0.35; }
-  .curves .key .sw { width: 12px; height: 12px; display: inline-block; border-radius: 2px; }
-  .curves .chart { position: relative; width: 100%; }
-  .curves .chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
-  .curves .chart svg text { font-family: var(--mono); font-size: 11px; fill: var(--muted); }
-  .curves .chart svg text.end { fill: var(--text); font-weight: 500; }
-  .curves .chart svg text.reflab { fill: var(--ref); font-size: 10.5px; }
-  .curves .tip { position: absolute; pointer-events: none; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-family: var(--mono); font-size: 12px; min-width: 150px; box-shadow: 0 6px 18px rgba(0,0,0,0.25); z-index: 2; }
-  .curves .tip[hidden] { display: none; }
-  .curves .tip .when { color: var(--muted); font-size: 11px; margin-bottom: 4px; }
-  .curves .tip .row { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
-  .curves .tip .row strong { color: var(--text); font-weight: 700; font-variant-numeric: tabular-nums; }
-  .curves .tip .row em { color: var(--muted); font-style: normal; display: inline-flex; align-items: center; gap: 6px; }
-  .curves .tip .row em i { width: 12px; height: 2px; display: inline-block; }
-  .curves .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-  .curves .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-  .curves .tablewrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
-  .curves table { border-collapse: collapse; width: 100%; font-family: var(--mono); font-size: 13px; font-variant-numeric: tabular-nums; }
-  .curves th, .curves td { padding: 9px 12px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--grid); }
-  .curves th { color: var(--muted); font-weight: 500; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.05em; background: var(--surface-2); }
-  .curves th:first-child, .curves td:first-child { text-align: left; }
-  .curves tr:last-child td { border-bottom: none; }
-  .curves td.mid { color: var(--text); font-weight: 700; }
-  .curves td.dim { color: var(--muted); }
-  .curves thead tr.grp th { text-align: center; border-bottom: 1px solid var(--border); }
-  .curves details summary { cursor: pointer; font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
-  .curves details[open] summary { margin-bottom: 10px; }
-  .curves ul.why { display: grid; gap: 10px; padding-left: 18px; max-width: 72ch; }
-  .curves ul.why li::marker { color: var(--faint); }
-  .curves .levers { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
-  .curves .lever { border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; background: var(--surface); display: grid; gap: 4px; }
-  .curves .lever .eff { font-family: var(--mono); font-size: 12px; color: var(--muted); }
-  .curves .conf { display: grid; gap: 0; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
-  .curves .conf > div { display: grid; grid-template-columns: 120px 90px 1fr; gap: 12px; padding: 12px 16px; background: var(--surface); border-bottom: 1px solid var(--grid); align-items: baseline; }
-  .curves .conf > div:last-child { border-bottom: none; }
-  .curves .conf .d { font-family: var(--mono); font-weight: 700; font-size: 13px; }
-  .curves .dots { font-family: var(--mono); letter-spacing: 2px; color: var(--text); font-size: 13px; }
-  .curves .dots .off { color: var(--faint); }
-  @media (max-width: 560px) { .curves .conf > div { grid-template-columns: 1fr; gap: 2px; } }
-  .curves .verdict span { font-size: 0.88rem; } .curves .tile .val { font-size: 1.4rem; }
-  .curves .small, .curves ul.why li { font-size: 0.82rem; } .curves .section-head p { font-size: 0.88rem; }
-  .curves .key .sw { width: 12px; height: 12px; } .curves .key .band { border: 0; padding: 0; }
-  .curves .key .dia { width: 9px; height: 9px; transform: rotate(45deg); border: 1.5px solid var(--target); background: var(--target); display: inline-block; } .curves .key .dia.o { background: transparent; }
-  .curves .chart svg text { font-family: inherit; }
-  .curves td.rev { color: var(--faint); } .curves td.yes { color: #4ade80; } .curves td.no { color: var(--muted); }
-  .curves table { min-width: 0; } .curves td { border-top: 0; }
-  .curves .phase-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem; }
-  .curves .ph { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 0.8rem 0.95rem; display: grid; gap: 0.25rem; align-content: start; }
-  .curves .ph.on { border-color: var(--accent); background: var(--accent-glow); }
-  .curves .ph b { font-size: 0.9rem; } .curves .ph span { font-size: 0.78rem; color: var(--muted); }
-  .curves .sources { columns: 2 320px; column-gap: 32px; font-size: 0.8rem; padding-left: 1.1rem; } .curves .sources li { break-inside: avoid; margin-bottom: 6px; }
-  .curves .verdict, .curves .lever { align-content: start; }
-  .curves .topverdict { margin-top: 1rem; }
-  @media (max-width: 560px) { .curves .card { padding: 14px 10px 10px; } .curves section { margin-top: 2.4rem; } }
-  </style>
-</head>
-<body>
-<div class="container">
-  <header class="topbar">
-    <div class="brand">
-      <div>
-        <h1>Project <span>Ironman</span></h1>
-        <div class="sub" id="subtitle">Progress curves and the plan to 2036</div>
-      </div>
-    </div>
-    <nav class="topnav" id="topnav"></nav>
-  </header>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Project Ironman · Long term</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap">
+<style>    :root {
+      --bg: #0f1620;
+      --surface: #16212e;
+      --surface-2: #1d2b3a;
+      --surface-3: #24384a;
+      --border: #2a3b4d;
+      --text: #e8f0f7;
+      --muted: #8ba3b8;
+      --faint: #5f7488;
+      --accent: #22d3ee;
+      --accent-glow: rgba(34, 211, 238, 0.12);
+      --run: #4ade80;
+      --swim: #22d3ee;
+      --bike: #fbbf24;
+      --strength: #a78bfa;
+      --rest: #64748b;
+      --amber: #fbbf24;
+      --red: #f0785f;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+      background: var(--bg);
+      color: var(--text); line-height: 1.55; min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
 
-  <div id="app" class="curves">
-
-  <div class="verdicts topverdict">
-    <div class="verdict"><b>So far</b><span>Running is <span data-v="sofar"></span> faster in 9 months (10K race in March to the Dec 20 half). New parkrun runners average 15.8% in a year, so this is a normal first year.</span></div>
-    <div class="verdict"><b>Median at 32</b><span>Half marathon <span data-v="hmMed"></span> · 10K <span data-v="k10Med"></span> · bench <span data-v="benchMed"></span> · squat <span data-v="squatMed"></span> · deadlift <span data-v="dlMed"></span> kg.</span></div>
-    <div class="verdict"><b>95th percentile</b><span>The strength goals sit on the fast curve. The running goals sit just past it: half marathon <span data-v="hmFast"></span> on the fast curve, about <span data-v="hmFastW"></span> with race weight, against a goal of 1:25.</span></div>
-  </div>
-
-  <section id="bars">
-    <div class="section-head">
-      <h2>The big goals against the curves</h2>
-      <p class="muted">Running goals are 95th-percentile times among men who race. Strength goals are the lower end of "Advanced", the 80th percentile for lifters at 75–80 kg. 95th percentile in both at one body weight is close to impossible.</p>
-    </div>
-    <div class="tablewrap"><table>
-      <thead><tr><th>Goal</th><th>Bar</th><th>Now</th><th>Median at 32</th><th>Fast at 32</th><th>Fast + race weight</th><th>On the best case</th></tr></thead>
-      <tbody id="t-bars"></tbody>
-    </table></div>
-    <p class="small muted">"Now" running times are equivalents of the Dec 20 half marathon, not race results. The marathon column adds 4%, because formulas are too optimistic at that distance. "Race weight" is up to 5% more speed from losing only fat, 80 to 76 kg. It is an upper limit.</p>
-  </section>
-
-  <section id="running">
-    <div class="section-head">
-      <div class="eyebrow disc"><i style="background: var(--run)"></i>Running</div>
-      <h2>Half marathon, 2026 to 2036</h2>
-      <p class="muted">The curves start at 2:11, what the Dec 20 race is worth over a full 21.1 km. They match the plan for Dec 2027 (<span data-v="hm27"></span> median, <span data-v="hm27f"></span> fast). After that, the old plan targets run at or above the fast curve, which is why they are under review.</p>
-    </div>
-    <div class="card">
-      <div class="card-title"><h3>Time · faster is up</h3>
-        <div class="key"><span><i class="band" style="background: var(--run)"></i>slow to fast</span><span><i class="ln" style="background: var(--run)"></i>median</span><span><i class="ln" style="background: var(--muted)"></i>races</span><span><i class="dia"></i>plan target</span><span><i class="dia o"></i>under review</span></div>
-      </div>
-      <div class="chart" id="c-run" aria-label="Half marathon time from 2026 to 2036 on slow, median and fast curves, with plan targets"></div>
-    </div>
-    <details><summary>Table: half marathon, 10K and threshold pace by year</summary>
-    <div class="tablewrap"><table>
-      <thead><tr class="grp"><th></th><th></th><th colspan="3">Half marathon</th><th colspan="3">10K</th><th colspan="3">Threshold /km</th></tr>
-      <tr><th>When</th><th>Age</th><th>slow</th><th>median</th><th>fast</th><th>slow</th><th>median</th><th>fast</th><th>slow</th><th>median</th><th>fast</th></tr></thead>
-      <tbody id="t-run"></tbody>
-    </table></div></details>
-    <ul class="why">
-      <li><strong>The first year gives the most.</strong> Untrained adults gained a median 16% VO₂max in a year, half of it in the first 3 months. On a constant dose, gains stopped after month 6 (Scharhag-Rosenberger 2009).</li>
-      <li><strong>More training restarts it.</strong> Every "non-responder" improved with about 2 more hours a week (Montero &amp; Lundby 2017).</li>
-      <li><strong>Later gains come from threshold and economy.</strong> One world-class runner got 8% faster while her VO₂max fell (Jones 1998).</li>
-    </ul>
-  </section>
-
-  <section id="lifting">
-    <div class="section-head">
-      <div class="eyebrow disc"><i style="background: var(--strength)"></i>Lifting</div>
-      <h2>Estimated 1RM, 2026 to 2036</h2>
-      <p class="muted">Starts: bench 93, squat ~105, deadlift ~143 kg. The grey line is the best estimated 1RM of each month in Hevy, and it updates after every lift sync. Squat targets for 2027 are below the median curve because the 70.3 build comes first.</p>
-    </div>
-    <div class="grid3">
-      <div class="card"><h3>Bench press</h3><div class="chart" id="c-bench" aria-label="Bench press estimated 1RM projection"></div></div>
-      <div class="card"><h3>Squat</h3><div class="chart" id="c-squat" aria-label="Squat estimated 1RM projection"></div></div>
-      <div class="card"><h3>Deadlift</h3><div class="chart" id="c-deadlift" aria-label="Deadlift estimated 1RM projection"></div></div>
-    </div>
-    <div class="key"><span><i class="band" style="background: var(--strength)"></i>slow to fast</span><span><i class="ln" style="background: var(--strength)"></i>median</span><span><i class="ln" style="background: var(--muted)"></i>Hevy</span><span><i class="dia"></i>plan target</span><span><i class="dia o"></i>under review</span></div>
-    <details><summary>Table: bench, squat and deadlift by year (kg)</summary>
-    <div class="tablewrap"><table>
-      <thead><tr class="grp"><th></th><th></th><th colspan="3">Bench</th><th colspan="3">Squat</th><th colspan="3">Deadlift</th></tr>
-      <tr><th>When</th><th>Age</th><th>slow</th><th>median</th><th>fast</th><th>slow</th><th>median</th><th>fast</th><th>slow</th><th>median</th><th>fast</th></tr></thead>
-      <tbody id="t-lift"></tbody>
-    </table></div></details>
-    <ul class="why">
-      <li><strong>Gains shrink as you get stronger.</strong> Among 1,897 powerlifters, the strongest men gained at about half the rate of the weakest (Latella 2020).</li>
-      <li><strong>Food matters over years.</strong> Strength holds up in a deficit, but about 500 kcal/day stops muscle gain (Murphy &amp; Koehler 2022).</li>
-      <li><strong>Running costs the legs most.</strong> Keep hard runs and heavy legs hours apart.</li>
-    </ul>
-  </section>
-
-  <section id="tri">
-    <div class="section-head">
-      <div class="eyebrow disc"><i style="background: var(--swim)"></i><i style="background: var(--bike)"></i><i style="background: var(--run)"></i>Swim · bike · 70.3</div>
-      <h2>Goa 70.3, and the same distance at 27</h2>
-      <p class="muted">Lower confidence: the swim test is from August and there is no bike power test. The Goa bars are the plan's own range for a first race in heat. The later bars come from the curves.</p>
-    </div>
-    <div class="card">
-      <div class="card-title"><h3>Race time by leg</h3>
-        <div class="key"><span><i class="sw" style="background: var(--swim)"></i>swim</span><span><i class="sw" style="background: var(--transit)"></i>transitions</span><span><i class="sw" style="background: var(--bike)"></i>bike</span><span><i class="sw" style="background: var(--run)"></i>run</span></div>
-      </div>
-      <div class="chart" id="c-tri" aria-label="Half-ironman time by leg for Goa 2027 and at age 27"></div>
-    </div>
-    <div class="grid2">
-      <div class="card"><h3>Swim CSS per 100 m · faster is up</h3><div class="chart" id="c-css" aria-label="Critical swim speed projection"></div></div>
-      <div class="card"><h3>Bike FTP · W/kg (estimated start)</h3><div class="chart" id="c-ftp" aria-label="Cycling FTP projection in watts per kilogram"></div></div>
-    </div>
-    <ul class="why"><li><strong>The bike decides a 70.3.</strong> It is 50–60% of race time and the best single predictor of the total. It is also the least trained leg, so it has the most to give.</li></ul>
-  </section>
-
-  <section id="plan">
-    <div class="section-head">
-      <h2>The plan to get there</h2>
-      <p class="muted">One main target per phase, with everything else on a minimum dose. It is reviewed every December. The full version has the evidence for each choice: <a href="training/periodisation-plan.pdf">decade plan (PDF)</a>.</p>
-    </div>
-    <div class="phase-row">
-      <div class="ph on"><b>1. Foundation</b><span>Oct 2026 – Nov 2027 · age 22–23</span><span>Aerobic base, bench 100, cut to 76–77 kg, Goa 70.3</span></div>
-      <div class="ph"><b>2. Strength year</b><span>Dec 2027 – Nov 2028 · age 23–24</span><span>Lifting toward Advanced, sprint baseline</span></div>
-      <div class="ph"><b>3. Speed window</b><span>Dec 2028 – Nov 2031 · age 24–27</span><span>Mile, 5K, 400 m, 100 m</span></div>
-      <div class="ph"><b>4. Road + 70.3</b><span>Dec 2031 – Nov 2033 · age 27–29</span><span>Fast half, marathon and 70.3</span></div>
-      <div class="ph"><b>5. Capstone</b><span>2033 – 2037 · age 29–33</span><span>Full Ironman, then Norseman</span></div>
-    </div>
-    <h3>Targets (likely / reach)</h3>
-    <div class="tablewrap"><table>
-      <thead><tr><th>Goal</th><th>Dec 2027</th><th>Dec 2028</th><th>2030</th><th>2032</th><th>2034</th></tr></thead>
-      <tbody id="t-ladder"></tbody>
-    </table></div>
-    <p class="small muted">Dim numbers are under review: they were built on the October starting point, before the half marathon. The April 2027 5K re-dates running, and the February block re-dates squat and deadlift. Lifts are in kg.</p>
-  </section>
-
-  <section id="levers">
-    <div class="section-head"><h2>What moves you up a curve</h2></div>
-    <div class="levers">
-      <div class="lever"><h3>Run volume</h3><span class="eff">about one band</span><p class="small muted">Weekly km and training pace explain about 77% of marathon-time variance (Tanda 2011). The fast-curve goals need 50–80 km/week blocks.</p></div>
-      <div class="lever"><h3>Race weight</h3><span class="eff">up to 5% speed</span><p class="small muted">Fat loss only. This is what the February to April cut is for.</p></div>
-      <div class="lever"><h3>No long breaks</h3><span class="eff">avoids the slow curve</span><p class="small muted">The first 3 years hold about 75% of the 10-year median gain.</p></div>
-      <div class="lever"><h3>Bike hours</h3><span class="eff">biggest 70.3 lever</span><p class="small muted">Hours explain most of the gap between trained and untrained riders.</p></div>
-    </div>
-  </section>
-
-  <section id="trust">
-    <div class="section-head">
-      <h2>How much to trust this</h2>
-      <p class="muted">Slow, median and fast mean how strongly a body responds to the same training. Slow and fast are roughly the bottom and top fifth. The size of each gain is my estimate from published studies. Research is solid on year one and on elites, and thin for adults in years 2 to 6.</p>
-    </div>
-    <div class="conf">
-      <div><span class="d">Running</span><span class="small">medium</span><span class="small muted">Starts from a real race. The next check is the April 5K.</span></div>
-      <div><span class="d">Lifting</span><span class="small">medium</span><span class="small muted">Bench is well logged. Squat is estimated from sets at RPE 6–7, and has not climbed since October, so I slowed its return to the old best.</span></div>
-      <div><span class="d">Swim</span><span class="small">low</span><span class="small muted">August test, no swims since Oct 25. Youth PBs would set the ceiling better.</span></div>
-      <div><span class="d">Bike</span><span class="small">low</span><span class="small muted">No power data. One ramp test replaces the whole starting estimate.</span></div>
-    </div>
-    <details><summary>Model and sources</summary>
-    <p class="small muted">Race time = starting time ÷ (VO₂max × threshold × economy gains). Each gain approaches its total as G × (1 − e^(−t/τ)). Lifts first return toward the old best, then gain the same way. Equivalent times use the Daniels formula. Parameters are in <code>training/progress.json</code>.</p>
-    <ul class="sources">
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/19346973/">Scharhag-Rosenberger 2009</a>: 1-year VO₂max time course</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/10484570/">Bouchard 1999</a>: HERITAGE trainability, 47% heritable</li>
-      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5451738/">Montero &amp; Lundby 2017</a>: non-responders respond to more dose</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/23954885/">Stevinson &amp; Hickson 2014</a>: parkrun, +15.8% for new runners</li>
-      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2375555/">Joyner &amp; Coyle 2008</a>: VO₂max × threshold × economy</li>
-      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1756052/">Jones 1998</a>: threshold and economy improve while VO₂max falls</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/3699009/">Scrimgeour 1986</a>: volume, economy, performance</li>
-      <li><a href="https://www.researchgate.net/publication/262686102_Prediction_of_marathon_performance_time_on_the_basis_of_training_indices">Tanda 2011</a>: km/week + pace → marathon time</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/29543080/">Haugen 2018</a>: peak age and the last 5 years before peak</li>
-      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2375571/">Tanaka &amp; Seals 2008</a>: no endurance decline before ~35</li>
-      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7448836/">Latella 2020</a>: 15 years of powerlifting progression</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/30958059/">Solberg 2019</a>: powerlifting peak age 35 ± 7</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/35591809/">Steele 2023</a>: strength plateau curve, n = 14,690</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/15947721/">Hubal 2005</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5005877/">Ahtiainen 2016</a>: how much strength responses vary</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/34623696/">Murphy &amp; Koehler 2022</a>: deficit vs muscle and strength</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/1827108/">Staron 1991</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39159314/">Cumming 2024</a>: muscle memory</li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/19290675/">Millet 2009</a>: cycling vs running fitness</li>
-      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7560916/">Trained vs untrained critical power, 2020</a></li>
-      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13379040/">IRONMAN 70.3 systematic review, 2026</a></li>
-      <li><a href="https://pubmed.ncbi.nlm.nih.gov/10999420/">Mujika &amp; Padilla 2000</a>: detraining</li>
-      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1478803/">Cordain 1991</a>: wetsuit effect</li>
-      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3781853/">Rubin 2010</a>: masters swimming decline</li>
-    </ul></details>
-  </section>
-
-  </div>
-
-  <div class="footer">
-    Project Ironman · <span id="updated"></span> · curves from <code>training/progress.json</code> · lifts from <code>training/lifting.json</code>
-  </div>
-</div>
-<script src="curves.js?v=40"></script>
-<script src="app.js?v=40"></script>
+body{max-width:1180px;margin:auto;padding:32px 22px;font-size:14px}
+header,section,.th{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{font-size:24px;letter-spacing:-.6px;font-weight:800;flex-wrap:wrap}
+header span,.th{color:var(--accent)}
+header small,footer,small{color:var(--muted);font-size:12px;font-weight:500;letter-spacing:0}
+article{background:var(--surface);border:1px solid var(--accent);border-radius:12px;padding:18px 20px;margin:22px 0 28px}
+.th,button b,em,summary{text-transform:uppercase;font-size:12px;font-weight:700;letter-spacing:.08em}
+.session{border-left:3px solid var(--sport);padding:12px 16px;border-radius:8px;background:var(--surface-2);margin-top:12px}
+em{font-style:normal;color:var(--sport);font-size:11px}
+h1{font-size:22px;letter-spacing:-.5px;margin:2px 0}
+p{color:#b5c8d9;font-size:13px}
+select,button{font:inherit;cursor:pointer}
+select{border:none;border-radius:6px;background:var(--accent);color:#04141a;padding:9px 12px;font-size:13px;font-weight:800}
+#thisweek{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin:14px 0 26px}
+button{position:relative;overflow:hidden;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);display:flex;flex-direction:column;align-items:start;text-align:left;padding:14px 12px;gap:8px;min-height:132px}
+button:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--sport)}
+button b{color:var(--muted);font-size:11px}
+button span{font-weight:700;font-size:14px}
+button small{margin-top:auto;color:var(--sport);font-size:11px}
+button:hover,button[aria-pressed=true]{border-color:var(--accent);background:var(--surface-2)}
+button[aria-pressed=true] b{color:var(--accent)}
+details{border-top:1px solid var(--border);padding:16px 0}summary{cursor:pointer;color:var(--muted)}summary::marker,summary:hover{color:var(--accent)}
+footer{margin-top:12px}i{display:inline-block;background:var(--run);height:7px;border-radius:4px}
+td,th{text-align:left;padding:5px 2px;font-size:12px}table{width:100%;margin:12px 0}td:nth-child(2){width:32%}
+details p{margin:10px 0}
+@media(max-width:900px){
+body{padding:18px 14px}header{gap:0;font-size:21px}header small{display:block;width:100%}
+article{padding:13px;margin:16px 0 20px}.session{padding:10px 12px}h1,h2{font-size:18px}
+#thisweek{grid-template-columns:1fr;gap:6px;margin:10px 0 18px}
+button{min-height:48px;flex-direction:row;align-items:center;padding:9px 12px;gap:6px;border-radius:7px}
+button:before{inset:0 auto 0 0;width:3px;height:auto}button b{width:53px}button span{flex:1;font-size:13px}button small{margin:0}
+summary,.th,select{font-size:11px}td:nth-child(2){width:18%}td,th{font-size:10px}
+}
+.routine{list-style:none;counter-reset:step;margin-top:12px}
+.routine li{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--border);padding:8px 0;color:var(--text);font-size:13px}
+.routine li:before{counter-increment:step;content:counter(step,decimal-leading-zero);color:var(--sport);font-size:11px}
+.routine li:last-child{padding-bottom:0}
+#todaypanel{scroll-margin:12px}
+nav{display:flex;flex-wrap:wrap;gap:6px 16px;border-bottom:1px solid var(--border);margin:14px 0 20px}nav a{font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;padding:9px 0;text-decoration:none;color:var(--muted)}nav a:hover,nav a[aria-current]{color:var(--accent);border-bottom:2px solid}
+</style>
+<style>
+.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:18px;align-items:start}
+article{margin:0 0 18px;padding:18px;border-color:var(--border)}
+#goal{border-color:var(--accent)}
+h1{font-size:24px}h2{font-size:17px;margin-bottom:12px}
+h3,label{font-size:11px;text-transform:uppercase;letter-spacing:.075em;color:var(--muted);margin:16px 0 5px;display:block}
+select{max-width:100%;font-size:13px}#pick{background:var(--surface-3);color:var(--text)}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.metrics b{font-size:clamp(17px,2vw,24px);color:var(--run)}.metrics div+div b{color:var(--amber)}
+#steps{font-weight:700;line-height:2;color:var(--text);padding:8px 12px;border-left:3px solid var(--accent);background:var(--surface-2);border-radius:5px}
+#seasons{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:10px 0}
+#seasons button{min-height:62px;padding:9px 6px;gap:2px;align-items:center;justify-content:center;border-radius:6px}
+button span{font-size:11px}a{color:var(--accent)}#season{min-height:44px}
+input{width:100%;font:inherit;border:1px solid var(--border);border-radius:6px;background:var(--surface-2);color:var(--text);padding:7px}
+.inputs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+output{display:block;color:var(--run);margin-top:10px;font-weight:700}
+td:nth-child(2){width:auto}td{border-top:1px solid var(--border);padding:9px 2px}
+#anchor{border-left:3px solid var(--strength);padding-left:12px}
+@media(max-width:820px){.grid{display:block}#seasons{grid-template-columns:repeat(5,1fr)}article{padding:14px;margin:0 0 14px}select{font-size:12px}h3,label{font-size:10px}.inputs{grid-template-columns:1fr 1fr}#goal .th{flex-wrap:wrap}}
+</style>
+<header><b>Project <span>Ironman</span></b><small>Decade plan · 2027–2036</small></header><nav><a href="index.html">Training</a><a href="year.html">2027</a><a aria-current="page" href="curves.html">Long term</a><a href="progress.html">Progress</a></nav>
+<main class="grid"><div>
+<article id="goal"><div class="th">Lifetime goal<select id="event" aria-label="Lifetime goal"></select></div>
+<div class="metrics"><div><h3>Personal goal</h3><b id="target"></b></div><div><h3 id="ref">Stretch</h3><b id="stretch"></b></div></div>
+<p id="base"></p><h3>Milestones</h3><p id="steps"></p>
+<h3>Training priorities</h3><p id="work"></p><h3>What decides the next block?</h3><p id="check"></p>
+<div id="budget"><h3>70.3 split budget · minutes</h3>
+<div class="inputs"><label>Total<input type=number min=1 value=275></label><label>Swim<input type=number min=1 value=33></label><label>Bike<input type=number min=1 value=145></label><label>T1 + T2<input type=number min=0 value=7></label></div>
+<output aria-live="polite"></output><small>Example splits. Beat the total to go under the target.</small></div>
+</article></div>
+<div><article><div class="th">Season focus<select id="pick" aria-label="Choose a season"></select></div>
+<h3 id="tag"></h3><p id="why"></p><h3>Priorities</h3><p id="train"></p><h3>Test</h3><p id="test"></p><h3>Review</h3><p id="decision"></p></article>
+<article id="anchor"><h2 style="color:var(--strength)">100 kg bench · 2027</h2><p id="fixed"></p><p style="margin-top:12px"><a href="index.html">View the 8-week plan →</a> · <a href="year.html">2027 season</a></p></article></div></main>
+<article><div class="th">Season priorities <small>Age reached that year</small></div><div id="seasons"></div><p id="season"></p></article>
+<details><summary>Age windows · planning guide</summary><p>Explore speed early, then build toward longer events. These windows guide priorities and do not predict personal peaks.</p><p>100 m · 22–26</p><p>400 m / mile · 23–27</p><p>5K · 24–28</p><p>10K · 25–29</p><p>Half marathon · 26–31</p><p>Olympic triathlon · 24–29</p><p>70.3 · 26–32</p><p>Marathon · 28–34</p><p>Strength · 25–35+</p><p>Ironman · 30–37</p><p>Norseman · 30–38</p></details><details><summary>All goals · original 95th-percentile project</summary><p id="note"></p><table><thead><tr><th>Event</th><th>Personal</th><th>Original</th><th>Baseline</th></tr></thead><tbody></tbody></table></details>
+<details><summary>How to review the plan</summary><p>Review one test every four weeks. Change the next block to address the gap. Revisit the season order each December. Track lifetime bests and results in the same 12 months separately. Only verified results count toward achievements.</p><p>Weight maintenance is the starting point. A cut is a separate decision. Goa and the bench test are provisional.</p></details>
+<footer>Dec 2026 · Ages are reached in the indicated year. Selections do not change your calendar.</footer>
 <script>
-if ("serviceWorker" in navigator) { navigator.serviceWorker.register(appUrl("sw.js?v=40")).catch(function() {}); }
-</script>
-</body>
-</html>
+const {goals,years,paths,note,anchor}={"goals": [["70.3", "bike", "Sub-5:00", "Sub-4:35", "No finish · bike power untested", "Swim, bike and run tests → controlled bike-to-run session → first finish → sub-5:30 → sub-5:00", "Start with bike access, handling and repeatable power. Test a pool 400 and 200, then a flat 5K on a separate day. Build the longest ride before chasing bike speed.", "Compare a short run after the same ride with a fresh run. If the run fades, revisit pacing and fuelling before extending the ride."], ["5K", "run", "Sub-20:00", "Sub-19:00", "~28:30 equivalent · no fresh test", "27:00 → 25:00 → 23:00 → 21:00 → 20:00", "Start with three consistent easy runs and short relaxed strides. Add one controlled faster session only once the easy week is repeatable.", "Race a measured 5K. If the closing kilometres fade, develop endurance. If the split is even but pace stalls, target speed in the next block."], ["Bench", "strength", "120 kg", "117–124 kg", "85 kg tested · 80 × 5 logged", "90 → 95 → 100 → 110 → 120 kg", "For a bench priority block, separate volume, paused speed and strength. Start with repeatable submaximal sets and earn heavier singles.", "Compare reps at 80 kg and effort at the same load. If quality falls twice, trim accessory pressing before adding weight."], ["Half marathon", "run", "Sub-1:30", "Sub-1:25", "~2:11 equivalent · short race distance", "2:00 → 1:50 → 1:40 → 1:35 → 1:30", "Use shorter races to establish speed. Build steady long runs and sustained tempo work in a dedicated road season.", "Compare a measured 10K and half. If short speed improves alone, put the next block into sustained running and pacing."], ["10K", "run", "Sub-41:30", "Sub-39:00", "1:03:28 standalone · Oct 2026", "60 → 55 → 50 → 45 → 41:30", "Make easy running repeatable, then extend controlled tempo intervals before adding speed.", "Use an accurately measured 10K. Compare halves and 5K fitness to decide between speed and endurance."], ["Mile", "run", "Sub-5:30", "Sub-5:08", "Baseline pending", "Timed mile → 6:30 → 6:00 → 5:30", "Establish a track mile. Use relaxed strides, then short repetitions with full recovery during the speed season.", "Compare lap splits. If speed is there but the third lap falls apart, work on sustained pace."], ["100 m", "run", "12.6 s", "12.3 s", "Baseline pending", "Timed baseline → repeatable starts → 12.6 s", "Treat as an optional track project. Practise acceleration and relaxed fast running separately from hard endurance sessions.", "Compare times only under similar timing and wind conditions. Keep this secondary unless sprinting becomes the priority."], ["Marathon", "run", "Sub-3:15", "Sub-3:10", "No result", "Choose the distance → finish → 3:35 → 3:15", "Only activate after choosing a marathon and lifting the current 21 km cap. Reserve a season for sustained running and fuelling practice.", "Use long-run execution and a measured half to set race pace. Keep sub-3 as a further ambition."], ["Squat", "strength", "160 kg", "159–168 kg", "90 × 5 × 3 logged", "Test depth → 110 → 130 → 145 → 160 kg", "Build consistent full-depth work. Prioritise squat first during a strength block, keeping the hinge secondary.", "Compare a filmed set of five at consistent depth. Increase load when the last rep still meets the standard."], ["Deadlift", "strength", "200 kg", "186–196 kg", "130 × 3 logged", "140 → 160 → 180 → 200 kg", "Rebuild hinge consistency with controlled triples. Reserve heavier pulling for a strength season away from key long runs.", "Check lockout and speed at the same load. If long runs suffer, reduce pulling volume first."], ["Weighted pull-up", "strength", "+40 kg", "+51–53 kg", "+17.5 × 4 logged", "+20 × 5 → +30 single → +40 single", "Pair one weighted session with a lighter volume exposure. Use a full hang and record bodyweight.", "Retest with the same grip and range. Track total system weight alongside added load."], ["Ironman", "bike", "Sub-11:00", "Sub-10:30", "No finish", "70.3 → full-distance rehearsal blocks → finish → sub-11", "Build sustained cycling and open-water skills. Rehearse equipment, transitions and nutrition before prioritising the clock.", "Check whether a long ride leaves a controlled run and a manageable following week. Defer the race if the training time is unavailable."], ["Norseman", "swim", "Finish", "Black T-shirt", "Entry and readiness pending", "Long-course finish → mountain event → supported rehearsal → finish", "Develop sustained climbing, technical descending and a support crew. Plan supervised cold-water preparation and check the event manual for the chosen edition.", "Review entry, equipment, crew and course-specific readiness separately. Use a mountain triathlon if no slot is available."]], "years": [["70.3", "Foundation + bench", "Bench 100 first, then running, then first 70.3. Establish speed baselines.", "SPPP"], ["Bench", "Strength + acceleration", "Build toward 120 kg bench, 160 kg squat and 200 kg deadlift in separate blocks. Retest starts. Maintain bike skills.", "PSPM"], ["100 m", "Track speed", "Give 100 m, 400 m and mile separate race opportunities. Retain strength and an easy aerobic base.", "PPSM"], ["Mile", "Mile + 5K", "Convert speed to sustained pace. Target a mile first, then a measured 5K. Maintain cycling.", "PPSS"], ["5K", "5K + 10K", "Use a 5K season to attack sub-20. Extend the work to 10K and compare race splits.", "SPSS"], ["Half marathon", "Half + 70.3", "Pursue sub-90 in a road block and sub-5 in a separate triathlon build. Check bike-to-run durability.", "MPSP"], ["70.3", "Road PBs + competitive 70.3", "Choose the largest measured gap to the stretch marks. Separate the road and triathlon peaks.", "MPSP"], ["Marathon", "Marathon + long course", "Only lift the 21 km cap after committing to a marathon. Otherwise continue half-marathon and bike development.", "MPMP"], ["Ironman", "First full Ironman", "Prioritise long-ride execution and fuelling. Commit when training fits a normal week. Maintain strength.", "MSMP"], ["Norseman", "Mountain readiness", "Check entry, crew, climbing, descent skills and equipment separately. Use a mountain event if no slot is available.", "MSMP"]], "paths": [["2027", "Turning 23 · Foundation + bench", "Bench 100 first, then running, then first 70.3. Establish speed baselines.", "Speed — secondary · Road — primary · Strength — primary · Triathlon — primary", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."], ["2028", "Turning 24 · Strength + acceleration", "Build toward 120 kg bench, 160 kg squat and 200 kg deadlift in separate blocks. Retest starts. Maintain bike skills.", "Speed — primary · Road — secondary · Strength — primary · Triathlon — maintain", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."], ["2029", "Turning 25 · Track speed", "Give 100 m, 400 m and mile separate race opportunities. Retain strength and an easy aerobic base.", "Speed — primary · Road — primary · Strength — secondary · Triathlon — maintain", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."], ["2030", "Turning 26 · Mile + 5K", "Convert speed to sustained pace. Target a mile first, then a measured 5K. Maintain cycling.", "Speed — primary · Road — primary · Strength — secondary · Triathlon — secondary", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."], ["2031", "Turning 27 · 5K + 10K", "Use a 5K season to attack sub-20. Extend the work to 10K and compare race splits.", "Speed — secondary · Road — primary · Strength — secondary · Triathlon — secondary", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."], ["2032", "Turning 28 · Half + 70.3", "Pursue sub-90 in a road block and sub-5 in a separate triathlon build. Check bike-to-run durability.", "Speed — maintain · Road — primary · Strength — secondary · Triathlon — primary", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."], ["2033", "Turning 29 · Road PBs + competitive 70.3", "Choose the largest measured gap to the stretch marks. Separate the road and triathlon peaks.", "Speed — maintain · Road — primary · Strength — secondary · Triathlon — primary", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."], ["2034", "Turning 30 · Marathon + long course", "Only lift the 21 km cap after committing to a marathon. Otherwise continue half-marathon and bike development.", "Speed — maintain · Road — primary · Strength — maintain · Triathlon — primary", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."], ["2035", "Turning 31 · First full Ironman", "Prioritise long-ride execution and fuelling. Commit when training fits a normal week. Maintain strength.", "Speed — maintain · Road — secondary · Strength — maintain · Triathlon — primary", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."], ["2036", "Turning 32 · Mountain readiness", "Check entry, crew, climbing, descent skills and equipment separately. Use a mountain event if no slot is available.", "Speed — maintain · Road — secondary · Strength — maintain · Triathlon — primary", "Retest the priority discipline before shifting focus.", "Use separate blocks for primary goals. Revisit the sequence each December."]], "note": "The original 95th-percentile project supplies the endurance stretch marks. Exact ranks depend on the field. The 70.3 mark is an estimate. Strength ranges are the original Advanced references at 75–80 kg. Some personal goals already exceed them. Sprint and long-course milestones are personal ambitions.", "anchor": "Bench · Three weekly exposures after recovery. Review singles in late January. Test on Feb 14 only if 95 kg moves well. Extend the block if needed."};
+const q=s=>document.querySelector(s),set=(k,v)=>q('#'+k).textContent=v;
+set('fixed',anchor.split(' · ')[1]);set('note',note);
+const ev=q('#event'),pick=q('#pick');
+goals.forEach(([name,c,t,r,b],i)=>{ev.add(new Option(name,i));let row=q('tbody').insertRow();for(const x of [name,t,r,b])row.insertCell().textContent=x});
+paths.forEach(([name],i)=>pick.add(new Option(name,i)));
+function show(){const [name,c,...values]=goals[ev.value];['target','stretch','base','steps','work','check'].forEach((k,i)=>set(k,values[i]));set('ref',c==='strength'?'Original advanced':'Stretch');q('#budget').hidden=name!=='70.3';q('#target').style.color='var(--'+c+')'}
+ev.onchange=show;
+pick.onchange=()=>['tag','why','train','test','decision'].forEach((k,i)=>set(k,paths[pick.value][i+1]));
+pick.onchange();show();
+function calc(){const inputs=[...document.querySelectorAll('input')], [t,s,b,x]=inputs.map(v=>v.valueAsNumber),r=t-s-b-x,pace=Math.round(r*60/21.0975);
+q('output').textContent=inputs.every(v=>v.checkValidity())&&r>0?'Run budget '+r+' min · '+Math.floor(pace/60)+':'+String(pace%60).padStart(2,'0')+'/km · Bike '+(5400/b).toFixed(1)+' km/h':'Check the splits and leave time for the run.'}
+q('#budget').oninput=calc;calc();
+years.forEach(([name,title,why],i)=>{let b=document.createElement('button'),idx=goals.findIndex(g=>g[0]===name);b.style.setProperty('--sport','var(--'+goals[idx][1]+')');b.innerHTML='<b>'+(2027+i)+'</b><small>Age '+(23+i)+'</small><span>'+name.replace('Half marathon','Half')+'</span>';b.onclick=()=>{pick.value=i;['tag','why','train','test','decision'].forEach((k,j)=>set(k,paths[i][j+1]));document.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));set('season',title+' · '+why);ev.value=idx;show();};q('#seasons').append(b);if(i===0)b.click()})
+const renderPlan=pick.onchange;pick.onchange=()=>document.querySelectorAll('#seasons button')[pick.selectedIndex].click();
+</script></html>

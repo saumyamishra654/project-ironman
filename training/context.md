@@ -6,6 +6,8 @@ This file is the live state document. Update it after every session or at minimu
 
 ## Current State
 
+Use [eight-week-plan.md](eight-week-plan.md) and [periodisation-plan.md](periodisation-plan.md) v3.1 for dated sessions, 2027 and age priorities. These supersede the old forecasts, PDF and automatic cut.
+
 | Field | Value |
 |-------|-------|
 | Current week | Phase 2 · week 1 (Dec 21–27) — post-race recovery |
@@ -16,7 +18,7 @@ This file is the live state document. Update it after every session or at minimu
 | Overall fatigue (1–10) | Recovery week after the Bangalore HM (Dec 20) |
 | Injury / pain notes | Right foot sore after the HM (inner edge + top): monitor in the recovery week. Hamstring settled by Dec 6; deadlift returns light this week. |
 | Supplements | Iron (alternate-day AM) · magnesium (~21:30) · creatine off since ~Dec 10, restart after the bloods |
-| Weight target | Recomp at 82–83 kg to Feb 14, then cut to 76–77 (Feb 15 – Apr 25) |
+| Weight target | Recomp at 82–83 kg to Feb 14, then review recovery and body composition |
 | Calorie target | ~2,900 kcal/day average, scaled to load; protein 150–180 g |
 
 ## Race Calendar — revised 2026-08-09 (Procam Slam cancelled)
@@ -27,7 +29,7 @@ This file is the live state document. Update it after every session or at minimu
 |---|------|------|-------|
 | 1 | **Bangalore Half Marathon** | **Dec 20, 2026** (moved from Dec 13) | Near-term focus. Local, ideal temp, no travel. |
 | — | Bench 1RM test | ~Feb 8–14, 2027 | Strength goal (100 kg) still stands. |
-| A | **Goa 70.3 (half-ironman)** | ~Nov 2027 (TBD) | A-race — direct target of the whole plan. |
+| A | **Goa 70.3 (half-ironman)** | ~Nov 2027 (TBD) | Provisional first finish. Confirm the date before taper. |
 | opt | Sprinkled HM / 10k tune-ups | TBD | Optional road races en route to the HIM. |
 
 ~~Vedanta Delhi HM (Oct 18) · Kolkata 25k (Dec 20) · Mumbai Marathon (Jan 17) · TCS 10k (Apr 25)~~ — **cancelled with the Procam Slam.**
@@ -56,7 +58,7 @@ This file is the live state document. Update it after every session or at minimu
 | Stall weeks | **Broken Oct 14** (93.3 cap Mar–Oct). Confirm with a heavy 3–5 (80×5 / 82.5×4) in an Upper A |
 | Data source | Hevy manual export (`training/hevy-export.csv`, 76 sessions Mar 1 – Oct 14 2026) |
 | Year-end target | Projected 100 kg by Dec (92.5×3 / 90×4) |
-| Real 1RM target | 100 kg, test ~Feb 8–14 2027 (end of the Dec 21 – Feb 14 lean-bulk bench block) |
+| Real 1RM target | 100 kg, test ~Feb 8–14 2027 (end of the Dec 21 – Feb 14 maintenance bench block) |
 
 ## Running Status
 
@@ -94,7 +96,7 @@ This file is the live state document. Update it after every session or at minimu
 
 _Updated Oct 7 2026 — supersedes the May–Aug 2,500 kcal deficit notes (see git history)._
 
-- **Phase: maintenance through the HM (Dec 20).** Periodisation rule: no deficit while average sleep < 7 h. Lean bulk (10–20% surplus, +0.25–0.5% BW/wk) starts Dec 21 with the bench block.
+- Maintenance during bench development. Review in February before deciding on any deficit.
 - **Eat to burn.** Single-session days ~2,700–2,900 kcal; double days (run + lift) ~3,100–3,300 with **≥400 g carbs** (5–7 g/kg). Oct 6 showed what a ~470 kcal / low-carb gap on a double day does to the next morning's quality run.
 - **Protein ~170 g/day**; typical anchors: HP paneer, Amul HP milk (35 g), skyr/Greek yoghurt, protein atta rotis, David bar.
 - **Before AM quality:** water + a small carb snack (banana / toast + honey) 30–45 min before.

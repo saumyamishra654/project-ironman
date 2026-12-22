@@ -5,7 +5,7 @@
   "block_name": "Block 1 — HIM Base → Build",
   "block_start": "2026-08-10",
   "block_weeks": 12,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Phase 2 (Dec 21 – Feb 14) drives the dashboard from phase2.weeks / phase2.days. The 12-week block below meta.block_start is archived history. A-race: Goa 70.3 (~Nov 2027). No running past 21k."
  },
  "bloodwork": {
@@ -128,7 +128,7 @@
    "value": "32.8",
    "unit": "",
    "sport": "run",
-   "note": "from the half marathon · target 37–38 by Dec 2027"
+   "note": "Estimated from the December race. Recheck with a measured 5K."
   },
   {
    "id": "vo2max",
@@ -400,7 +400,8 @@
    "date": "2027-11-01",
    "distance_km": 113,
    "priority": "A",
-   "role": "A-race — the whole plan points here"
+   "role": "First finish · set pacing after brick assessments",
+   "provisional": true
   }
  ],
  "week_template": [
@@ -3949,33 +3950,33 @@
  "phase2": {
   "title": "Phase 2 · Bench block + aerobic base (Meso 1.2)",
   "dates": "Dec 21 2026 – Feb 14 2027 · 8 weeks",
-  "summary": "Bench 100 is the headline. Underneath it: build the aerobic base with easy running by time plus incline walking, and lift legs heavy while running intensity is low (Magness: heavy strength belongs in the base phase). Nutrition changes from a lean bulk to a recomp at ~82.5 kg so the Feb–Apr cut to 76–77 stays at a safe 0.6–0.7%/wk.",
+  "summary": "100 kg bench first. Build easy running toward 240 minutes. Add swimming and cycling gradually, dropping them first if recovery slips. Review body composition separately in February.",
   "goals": [
    {
     "sport": "strength",
     "label": "Bench 1RM",
     "value": "100",
     "unit": "kg",
-    "note": "test Feb 8–14 · likely 95–100, reach 105"
+    "note": "Feb 14 if ready. Extend if necessary."
    },
    {
     "sport": "strength",
     "label": "Weighted pull-up",
     "value": "+20",
     "unit": "×5",
-    "note": "3RM test in week 8 · BW max 18–20"
+    "note": "Secondary target. Defer max testing until after bench week."
    },
    {
     "sport": "strength",
     "label": "Squat / deadlift",
-    "value": "115 / 150",
-    "unit": "e1RM",
-    "note": "realistic from 105 / 143; plan reach 125–130 / 155"
+    "value": "6–7",
+    "unit": "RPE",
+    "note": "Maintain squat and deadlift without peaking."
    },
    {
     "sport": "run",
     "label": "Long run",
-    "value": "75",
+    "value": "120",
     "unit": "min",
     "note": "easy, by time · 3 runs/wk, all easy + strides"
    },
@@ -3991,57 +3992,57 @@
    "Don't skip steps (Magness): easy volume is the weak link. Plan runs by time, increase gradually, strides fast and smooth, never hard.",
    "Stay tall when tired (Magness): lift heavy and low-rep (3–5 reps, long rests, never to failure), plus calf/tib prep work. High-rep leg work mostly repeats what running already gives.",
    "Heavy strength goes in the base, while running is easy. Power and plyos come in Phase 1.3.",
-   "Walking is extra aerobic time that barely costs legs or lifting: incline walks ride on the lift days (Mon/Wed/Fri 30′, Sun 45′), Z1.",
-   "Bench 3×/wk (Nippard DUP), never on consecutive days: speed sets + top set + volume Wed, close-grip / incline volume Fri (after deadlift), strength 5×5 Sun."
+   "No prescribed incline walks. Wednesday swim is optional. Friday bike follows power bench if equipment and energy allow.",
+   "Wed top set and volume · Fri paused power · Sun strength. All bench loads in kg. Cap top sets at RPE 8 until test day. Hold or reduce loads if reps slow. Friday stays light, with no deadlifts or extra pressing."
   ],
   "week": [
    {
     "day": "Mon",
     "am": "–",
-    "pm": "Lower: squat, step-ups, step-downs, calves, side plank → incline walk 30′"
+    "pm": "Lower body"
    },
    {
     "day": "Tue",
-    "am": "Easy run 60′ · core 12′",
+    "am": "Easy run",
     "pm": "–"
    },
    {
     "day": "Wed",
-    "am": "–",
-    "pm": "Upper A: speed bench 4×3 → top set → 4×8 → DB shoulder press 3×8, rows 4×10, face pull, arms → incline walk 30′"
+    "am": "Optional swim from week 2",
+    "pm": "Bench volume"
    },
    {
     "day": "Thu",
-    "am": "Easy run 60′ + hill strides · core 12′",
+    "am": "Easy run",
     "pm": "–"
    },
    {
     "day": "Fri",
     "am": "–",
-    "pm": "Deadlift 3×3 → Upper C → farmer carry → incline walk 30′"
+    "pm": "Power bench + optional easy bike from week 3"
    },
    {
     "day": "Sat",
-    "am": "Long easy run 120′ (by time) → optional easy swim",
+    "am": "Long run",
     "pm": "–"
    },
    {
     "day": "Sun",
     "am": "–",
-    "pm": "Upper B: weighted pull-up → bench 5×5 → DB shoulder press 3×9, rows, arms → incline walk 20–30′ after a 2 h long run (long gym day)"
+    "pm": "Strength bench"
    }
   ],
-  "week_rules": "Walks ride on lift days (no standalone walk sessions); weekends carry the long sessions. No pressing on consecutive days (Wed/Fri/Sun). Pull sets at least 0.9 of push sets (24 : 26 a week). Runs in the morning, so no bench after an evening run. Swim only after Sat long run (>24 h before Sun Upper). Core on run mornings. Leg loads by RPE 7–8 (2–3 reps in reserve): numbers are guides, +5 kg only when the bar moves fast. Every lift has a 'last X' progression target in its Garmin step name, plus a Hevy text block. Runs: weeks 2–7 flat at 60′ · 60′ · 120′ (~240′, ~32 km), all easy by HR ≤162; pace follows HR. Progress when adapting (long-run HR drift <3–4%, easy-HR test faster): long run +10–15′ first, up to ~2:30 or 21 km, then a steady last 20–30′ at HR 166–174.",
-  "walk": "Incline walk 8–12% @ 4.5–5.5 km/h, HR 125–145, no handrails. Build the incline over 2–3 weeks (calves/Achilles). Log as Treadmill Walk.",
+  "week_rules": "Wed top set and volume · Fri paused power · Sun strength. All bench loads in kg. Cap top sets at RPE 8 until test day. Hold or reduce loads if reps slow. Friday stays light, with no deadlifts or extra pressing. Easy runs at HR ≤162. No prescribed incline walks. Wednesday swim is optional. Friday bike follows power bench if equipment and energy allow.",
+  "walk": "No scheduled walks. Protect the key lifts and runs.",
   "weeks": [
    {
     "wk": 1,
     "dates": "Dec 21–27",
-    "focus": "Post-race recovery",
-    "run": "2× 25–35′ easy (Tue dropped), no long run",
-    "legs": "Squat 3×5 @ ~80 · DL 3×3 @ ~110 · light step-ups (RPE 6)",
-    "bench": "Power 6×3 @ 60 · top set 80×3 @ RPE 7 · 3×8 @ 70",
-    "walks": "1–2",
+    "focus": "Recovery",
+    "run": "0 min · 30 min · 30 min",
+    "legs": "Light lower body.",
+    "bench": "Wed 2×5 at 50–55 · Fri 3×3 at 50 · Sun 2×5 at 60 if equipped (kg)",
+    "walks": "None scheduled",
     "days": [
      {
       "day": "Mon",
@@ -4095,20 +4096,10 @@
       "day": "Wed",
       "sessions": [
        {
+        "title": "Light bench + legs",
         "sport": "strength",
-        "slot": "PM",
-        "title": "Lower, light + hip stability",
-        "lines": [
-         "Goblet squat 1×8 + lunge matrix",
-         "Back squat 3×5 @ 80 (last 90×5×3, 80×5×2) · rest 3′",
-         "Deadlift 3×3 @ 110 (last 130×3, 120×5) · rest 3′",
-         "DB step-up 2×6/leg @ 2×15 kg · rest 90 s",
-         "Step-down 2×8/leg, bodyweight, 15–20 cm step, 3 s down, hips level · rest 60 s",
-         "Standing calf raise 2×10 @ 60 (last 65×11) · rest 60 s",
-         "Tibialis raise 2×15 · rest 60 s",
-         "Side plank 2×30 s/side · rest 30 s"
-        ],
-        "detail": "RPE 6"
+        "detail": "2×5 at 50–55 kg. Add two easy sets each of squats and hinges if comfortable.",
+        "slot": "PM"
        }
       ]
      },
@@ -4116,15 +4107,10 @@
       "day": "Thu",
       "sessions": [
        {
-        "sport": "run",
-        "slot": "AM",
         "title": "Easy run",
-        "detail": "36′ total, easy, by feel",
-        "lines": [
-         "Warm-up 3′",
-         "Run 30′ at HR 130–162",
-         "Cool-down 3′"
-        ]
+        "sport": "run",
+        "detail": "30 min · HR ≤162.",
+        "slot": "AM"
        }
       ]
      },
@@ -4132,17 +4118,121 @@
       "day": "Fri",
       "sessions": [
        {
+        "title": "Power bench",
         "sport": "strength",
-        "slot": "AM",
-        "title": "Upper B, light",
-        "detail": "before travel · RPE 6",
+        "detail": "3×3 at 50 kg. Pause one second, then press fast. Stop if speed drops. Before travel.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Sat",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "30 min easy · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Sun",
+      "sessions": [
+       {
+        "title": "Hotel bench",
+        "sport": "strength",
+        "detail": "2×5 at 60 kg if equipped. Without a bench, do 2 easy sets of push-ups or rest.",
+        "slot": "PM"
+       }
+      ]
+     }
+    ],
+    "note": "Travel week. Sunday bench depends on hotel equipment. Skip it if needed.",
+    "cross": "Recovery"
+   },
+   {
+    "wk": 2,
+    "dates": "Dec 28 – Jan 3",
+    "focus": "Return",
+    "run": "45 min · 45 min · 90 min",
+    "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+    "bench": "Wed 80 × 3 + 3×8 at 70 · Fri 6×3 at 60 · Sun 4×5 at 75 (kg)",
+    "walks": "None scheduled",
+    "days": [
+     {
+      "day": "Mon",
+      "sessions": [
+       {
+        "title": "Lower body",
+        "sport": "strength",
+        "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+        "slot": "PM",
         "lines": [
-         "Weighted pull-up 3×5 @ +5 (last +17.5×4) · rest 2′30",
-         "Bench 3×5 @ 70 (last 75×6/6/5) · rest 2′30",
-         "DB shoulder press 2×8 @ 40 total (last 50×9/8) · rest 2′",
-         "Seated cable row 2×12 @ 60 (last 65×15/15) · rest 90 s",
-         "Face pull 2×12 @ 70 (last 80×12/12) · rest 60 s",
-         "Seated incline DB curl 2×10 @ 25 total (last 30×10/10) · rest 60 s"
+         "Step-ups and step-downs 2×8 each side",
+         "Calves 3×10–15",
+         "Tibialis raises 2×15",
+         "Side plank 2×30 s"
+        ]
+       }
+      ]
+     },
+     {
+      "day": "Tue",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "45 min · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Wed",
+      "sessions": [
+       {
+        "title": "Bench volume",
+        "sport": "strength",
+        "detail": "80 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8.",
+        "slot": "PM",
+        "lines": [
+         "Weighted pull-ups 3×4–6",
+         "Rows 3×8–12",
+         "DB shoulder press 2×8–10",
+         "Face pulls 2×12–15",
+         "Curls and triceps 2×10 each"
+        ]
+       },
+       {
+        "sport": "swim",
+        "slot": "AM",
+        "title": "Optional swim",
+        "detail": "Relaxed swim"
+       }
+      ]
+     },
+     {
+      "day": "Thu",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "45 min · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Fri",
+      "sessions": [
+       {
+        "title": "Power bench",
+        "sport": "strength",
+        "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
+        "slot": "PM",
+        "lines": [
+         "Optional band rows 2×12"
         ]
        }
       ]
@@ -4151,15 +4241,10 @@
       "day": "Sat",
       "sessions": [
        {
+        "title": "Long run",
         "sport": "run",
-        "slot": "AM",
-        "title": "Easy run",
-        "detail": "36′ total, easy, by feel",
-        "lines": [
-         "Warm-up 3′",
-         "Run 30′ at HR 130–162",
-         "Cool-down 3′"
-        ]
+        "detail": "90 min easy · HR ≤162.",
+        "slot": "AM"
        }
       ]
      },
@@ -4167,90 +4252,724 @@
       "day": "Sun",
       "sessions": [
        {
+        "title": "Strength bench",
         "sport": "strength",
-        "title": "Hotel fallback",
-        "detail": "no gym needed, 25′ · optional",
+        "detail": "4×5 at 75 kg.",
+        "slot": "PM",
         "lines": [
-         "Push-up 4×12 · rest 60 s",
-         "Pike push-up 3×8 · rest 60 s",
-         "Towel/table row 3×10 · rest 60 s",
-         "Split squat 3×10/leg · rest 60 s",
-         "Single-leg calf raise 2×15/leg · rest 45 s"
+         "Weighted pull-ups 1×5 + 3×6",
+         "Rows 3×8–12",
+         "Incline DB press 2×8–10",
+         "Lateral raises 2×12",
+         "Rear delts 2×12"
         ]
        }
       ]
      }
     ],
-    "note": "Recovery week, laid out as scheduled on Garmin (not the usual template). Monday’s Upper A was dropped for mobility; Friday’s Upper B covers it. Walks are optional. Tuesday’s run was swapped for the same mobility session (sore and short on sleep)."
-   },
-   {
-    "wk": 2,
-    "dates": "Dec 28 – Jan 3",
-    "focus": "Build 1",
-    "run": "60′ · 60′ + hill strides · long 120′",
-    "legs": "Squat 4×4 @ ~85 · DL 3×3 @ ~120",
-    "bench": "Top set 85×2–3 → 4×8 @ 70 · Sun 5×5 @ 75",
-    "walks": "4"
+    "cross": "Relaxed swim"
    },
    {
     "wk": 3,
     "dates": "Jan 4–10",
-    "focus": "Build 2 · easy-HR test",
-    "run": "60′ · 60′ + hill strides · long 120′",
-    "legs": "Squat 4×4 @ ~90 · DL 3×3 @ ~125",
-    "bench": "Top set 85–90 · 4×8 @ 70 (→ 4×10 then 75)",
-    "walks": "4"
+    "focus": "Benchmark",
+    "run": "50 min · 50 min · 100 min",
+    "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+    "bench": "Wed 82.5 × 3 + 3×8 at 70 · Fri 6×3 at 60 · Sun 4×5 at 75 (kg)",
+    "walks": "None scheduled",
+    "days": [
+     {
+      "day": "Mon",
+      "sessions": [
+       {
+        "title": "Lower body",
+        "sport": "strength",
+        "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+        "slot": "PM",
+        "lines": [
+         "Step-ups and step-downs 2×8 each side",
+         "Calves 3×10–15",
+         "Tibialis raises 2×15",
+         "Side plank 2×30 s"
+        ]
+       }
+      ]
+     },
+     {
+      "day": "Tue",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Wed",
+      "sessions": [
+       {
+        "title": "Bench volume",
+        "sport": "strength",
+        "detail": "82.5 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8.",
+        "slot": "PM",
+        "lines": [
+         "Weighted pull-ups 3×4–6",
+         "Rows 3×8–12",
+         "DB shoulder press 2×8–10",
+         "Face pulls 2×12–15",
+         "Curls and triceps 2×10 each"
+        ]
+       },
+       {
+        "sport": "swim",
+        "slot": "AM",
+        "title": "Optional swim",
+        "detail": "1,000–1,200 m easy"
+       }
+      ]
+     },
+     {
+      "day": "Thu",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "50 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Fri",
+      "sessions": [
+       {
+        "title": "Power bench",
+        "sport": "strength",
+        "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
+        "slot": "PM",
+        "lines": [
+         "Optional band rows 2×12"
+        ]
+       },
+       {
+        "sport": "bike",
+        "slot": "PM",
+        "title": "Optional bike",
+        "detail": "30 min easy"
+       }
+      ]
+     },
+     {
+      "day": "Sat",
+      "sessions": [
+       {
+        "title": "Long run",
+        "sport": "run",
+        "detail": "100 min easy · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Sun",
+      "sessions": [
+       {
+        "title": "Strength bench",
+        "sport": "strength",
+        "detail": "4×5 at 75 kg.",
+        "slot": "PM",
+        "lines": [
+         "Weighted pull-ups 1×5 + 3×6",
+         "Rows 3×8–12",
+         "Incline DB press 2×8–10",
+         "Lateral raises 2×12",
+         "Rear delts 2×12"
+        ]
+       }
+      ]
+     }
+    ],
+    "cross": "1,000–1,200 m easy · 30 min easy"
    },
    {
     "wk": 4,
     "dates": "Jan 11–17",
-    "focus": "Build 3 · bench checkpoint",
-    "run": "60′ · 60′ + hill strides · long 120′",
-    "legs": "Squat 4×4 @ ~95 · DL 3×3 @ ~130",
-    "bench": "Checkpoint: e1RM heading to ~95? If not, +200–300 kcal on upper days",
-    "walks": "4"
+    "focus": "Build",
+    "run": "55 min · 55 min · 110 min",
+    "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+    "bench": "Wed 85 × 2 + 3×8 at 70–72.5 · Fri 6×3 at 60 · Sun 4×5 at 77.5 (kg)",
+    "walks": "None scheduled",
+    "days": [
+     {
+      "day": "Mon",
+      "sessions": [
+       {
+        "title": "Lower body",
+        "sport": "strength",
+        "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+        "slot": "PM",
+        "lines": [
+         "Step-ups and step-downs 2×8 each side",
+         "Calves 3×10–15",
+         "Tibialis raises 2×15",
+         "Side plank 2×30 s"
+        ]
+       }
+      ]
+     },
+     {
+      "day": "Tue",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "55 min · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Wed",
+      "sessions": [
+       {
+        "title": "Bench volume",
+        "sport": "strength",
+        "detail": "85 × 2 + 3×8 at 70–72.5 kg. Keep the top set at RPE ≤8.",
+        "slot": "PM",
+        "lines": [
+         "Weighted pull-ups 3×4–6",
+         "Rows 3×8–12",
+         "DB shoulder press 2×8–10",
+         "Face pulls 2×12–15",
+         "Curls and triceps 2×10 each"
+        ]
+       },
+       {
+        "sport": "swim",
+        "slot": "AM",
+        "title": "Optional swim",
+        "detail": "1,200–1,500 m easy"
+       }
+      ]
+     },
+     {
+      "day": "Thu",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "55 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Fri",
+      "sessions": [
+       {
+        "title": "Power bench",
+        "sport": "strength",
+        "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
+        "slot": "PM",
+        "lines": [
+         "Optional band rows 2×12"
+        ]
+       },
+       {
+        "sport": "bike",
+        "slot": "PM",
+        "title": "Optional bike",
+        "detail": "40 min easy"
+       }
+      ]
+     },
+     {
+      "day": "Sat",
+      "sessions": [
+       {
+        "title": "Long run",
+        "sport": "run",
+        "detail": "110 min easy · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Sun",
+      "sessions": [
+       {
+        "title": "Strength bench",
+        "sport": "strength",
+        "detail": "4×5 at 77.5 kg.",
+        "slot": "PM",
+        "lines": [
+         "Weighted pull-ups 1×5 + 3×6",
+         "Rows 3×8–12",
+         "Incline DB press 2×8–10",
+         "Lateral raises 2×12",
+         "Rear delts 2×12"
+        ]
+       }
+      ]
+     }
+    ],
+    "cross": "1,200–1,500 m easy · 40 min easy"
    },
    {
     "wk": 5,
     "dates": "Jan 18–24",
-    "focus": "Build 4 (last volume week)",
-    "run": "60′ · 60′ + hill strides · long 120′",
-    "legs": "Squat 4×3 @ 95–100 · DL 3×3 @ 135–140 (only if RPE ≤8)",
-    "bench": "Top set 90×2–3 · 4×8 @ 75 · Sun 5×5 @ 80",
-    "walks": "4 (Sun 20–30′)"
+    "focus": "Full week",
+    "run": "60 min · 60 min · 120 min",
+    "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+    "bench": "Wed 85 × 3 + 3×8 at 72.5 · Fri 6×3 at 60–62.5 · Sun 4×5 at 77.5–80 (kg)",
+    "walks": "None scheduled",
+    "days": [
+     {
+      "day": "Mon",
+      "sessions": [
+       {
+        "title": "Lower body",
+        "sport": "strength",
+        "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+        "slot": "PM",
+        "lines": [
+         "Step-ups and step-downs 2×8 each side",
+         "Calves 3×10–15",
+         "Tibialis raises 2×15",
+         "Side plank 2×30 s"
+        ]
+       }
+      ]
+     },
+     {
+      "day": "Tue",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "60 min · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Wed",
+      "sessions": [
+       {
+        "title": "Bench volume",
+        "sport": "strength",
+        "detail": "85 × 3 + 3×8 at 72.5 kg. Keep the top set at RPE ≤8.",
+        "slot": "PM",
+        "lines": [
+         "Weighted pull-ups 3×4–6",
+         "Rows 3×8–12",
+         "DB shoulder press 2×8–10",
+         "Face pulls 2×12–15",
+         "Curls and triceps 2×10 each"
+        ]
+       },
+       {
+        "sport": "swim",
+        "slot": "AM",
+        "title": "Optional swim",
+        "detail": "1,500 m easy"
+       }
+      ]
+     },
+     {
+      "day": "Thu",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Fri",
+      "sessions": [
+       {
+        "title": "Power bench",
+        "sport": "strength",
+        "detail": "6×3 at 60–62.5 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
+        "slot": "PM",
+        "lines": [
+         "Optional band rows 2×12"
+        ]
+       },
+       {
+        "sport": "bike",
+        "slot": "PM",
+        "title": "Optional bike",
+        "detail": "45 min easy"
+       }
+      ]
+     },
+     {
+      "day": "Sat",
+      "sessions": [
+       {
+        "title": "Long run",
+        "sport": "run",
+        "detail": "120 min easy · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Sun",
+      "sessions": [
+       {
+        "title": "Strength bench",
+        "sport": "strength",
+        "detail": "4×5 at 77.5–80 kg.",
+        "slot": "PM",
+        "lines": [
+         "Weighted pull-ups 1×5 + 3×6",
+         "Rows 3×8–12",
+         "Incline DB press 2×8–10",
+         "Lateral raises 2×12",
+         "Rear delts 2×12"
+        ]
+       }
+      ]
+     }
+    ],
+    "cross": "1,500 m easy · 45 min easy"
    },
    {
     "wk": 6,
     "dates": "Jan 25–31",
-    "focus": "Bench intensify 1",
-    "run": "60′ · 60′ + hill strides · long 120′",
-    "legs": "Hold: squat 3×3, DL 2×3 (save CNS for bench)",
-    "bench": "Work up to 1×1 @ RPE 8 (~90–95) → 3×3 @ 85 · Sun 4×2 @ 85",
-    "walks": "4 (Sun 20–30′)"
+    "focus": "Consolidate",
+    "run": "60 min · 60 min · 120 min",
+    "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+    "bench": "Wed One single at 87.5–90 + 3×3 at 77.5 · Fri 4×2 at 60 · Sun 3×3 at 80–82.5 (kg)",
+    "walks": "None scheduled",
+    "days": [
+     {
+      "day": "Mon",
+      "sessions": [
+       {
+        "title": "Lower body",
+        "sport": "strength",
+        "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+        "slot": "PM",
+        "lines": [
+         "Step-ups and step-downs 2×8 each side",
+         "Calves 3×10–15",
+         "Tibialis raises 2×15",
+         "Side plank 2×30 s"
+        ]
+       }
+      ]
+     },
+     {
+      "day": "Tue",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "60 min · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Wed",
+      "sessions": [
+       {
+        "title": "Heavy bench",
+        "sport": "strength",
+        "detail": "One single at 87.5–90 + 3×3 at 77.5 kg. Keep the top set at RPE ≤8.",
+        "slot": "PM",
+        "lines": [
+         "Weighted pull-ups 3×4–6",
+         "Rows 3×8–12",
+         "Face pulls 2×12–15",
+         "Curls and triceps 2×10 each"
+        ]
+       },
+       {
+        "sport": "swim",
+        "slot": "AM",
+        "title": "Optional swim",
+        "detail": "CSS check if ready · timed 400 m and 200 m with full recovery"
+       }
+      ]
+     },
+     {
+      "day": "Thu",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Fri",
+      "sessions": [
+       {
+        "title": "Power bench",
+        "sport": "strength",
+        "detail": "4×2 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
+        "slot": "PM",
+        "lines": [
+         "Optional band rows 2×12"
+        ]
+       },
+       {
+        "sport": "bike",
+        "slot": "PM",
+        "title": "Optional bike",
+        "detail": "45 min easy"
+       }
+      ]
+     },
+     {
+      "day": "Sat",
+      "sessions": [
+       {
+        "title": "Long run",
+        "sport": "run",
+        "detail": "120 min easy · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Sun",
+      "sessions": [
+       {
+        "title": "Strength bench",
+        "sport": "strength",
+        "detail": "3×3 at 80–82.5 kg.",
+        "slot": "PM",
+        "lines": [
+         "Weighted pull-ups 1×5 + 3×6",
+         "Rows 3×8–12",
+         "Lateral raises 2×12",
+         "Rear delts 2×12"
+        ]
+       }
+      ]
+     }
+    ],
+    "cross": "CSS check if ready · timed 400 m and 200 m with full recovery · 45 min easy"
    },
    {
     "wk": 7,
     "dates": "Feb 1–7",
-    "focus": "Bench intensify 2",
-    "run": "60′ · 60′ + hill strides · long 120′",
-    "legs": "Hold: squat 3×3, DL 2×3",
-    "bench": "1×1 @ RPE 8.5–9 (~95) · Sun 4×2 @ 90",
-    "walks": "4 (Sun 20–30′)"
+    "focus": "Taper",
+    "run": "50 min · 50 min · 90 min",
+    "legs": "Squat 2×3 and deadlift 1×3 easy.",
+    "bench": "Wed One single at RPE 8 + 2×2 at 80 · Fri 3×2 at 55 · Sun 2×3 at 65 (kg)",
+    "walks": "None scheduled",
+    "days": [
+     {
+      "day": "Mon",
+      "sessions": [
+       {
+        "title": "Lower body",
+        "sport": "strength",
+        "detail": "Squat 2×3 and deadlift 1×3 easy.",
+        "slot": "PM"
+       }
+      ]
+     },
+     {
+      "day": "Tue",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Wed",
+      "sessions": [
+       {
+        "title": "Heavy bench",
+        "sport": "strength",
+        "detail": "One single at RPE 8 + 2×2 at 80 kg. Keep the top set at RPE ≤8.",
+        "slot": "PM"
+       },
+       {
+        "sport": "swim",
+        "slot": "AM",
+        "title": "Optional swim",
+        "detail": "Easy technique swim"
+       }
+      ]
+     },
+     {
+      "day": "Thu",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "50 min · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Fri",
+      "sessions": [
+       {
+        "title": "Power bench",
+        "sport": "strength",
+        "detail": "3×2 at 55 kg. Pause one second, then press fast. Stop if speed drops. No accessories.",
+        "slot": "PM"
+       },
+       {
+        "sport": "bike",
+        "slot": "PM",
+        "title": "Optional bike",
+        "detail": "Submaximal check · repeat a steady effort on the same bike and record power, HR and effort"
+       }
+      ]
+     },
+     {
+      "day": "Sat",
+      "sessions": [
+       {
+        "title": "Long run",
+        "sport": "run",
+        "detail": "90 min easy · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Sun",
+      "sessions": [
+       {
+        "title": "Light bench",
+        "sport": "strength",
+        "detail": "2×3 at 65 kg.",
+        "slot": "PM"
+       }
+      ]
+     }
+    ],
+    "cross": "Easy technique swim · Submaximal check · repeat a steady effort on the same bike and record power, HR and effort"
    },
    {
     "wk": 8,
     "dates": "Feb 8–14",
-    "focus": "TEST WEEK",
-    "run": "30′ · 30′ · long 60′",
-    "legs": "Light 2×3 or skip",
-    "bench": "Test: warm-up → 90 → 95 → 100 → 105 if 100 moves well · Sun pull-up 3RM + BW max",
-    "walks": "2"
+    "focus": "Test week",
+    "run": "30 min · 30 min · 60 min",
+    "legs": "Rest.",
+    "bench": "Wed 2×2 at 70 · Fri 2×2 at 50 · Sun Test singles at 90, 95, then 100 if 95 moves well (kg)",
+    "walks": "None scheduled",
+    "days": [
+     {
+      "day": "Mon",
+      "sessions": [
+       {
+        "title": "Rest",
+        "sport": "rest",
+        "detail": "Rest.",
+        "slot": "PM"
+       }
+      ]
+     },
+     {
+      "day": "Tue",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "30 min · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Wed",
+      "sessions": [
+       {
+        "title": "Bench primer",
+        "sport": "strength",
+        "detail": "2×2 at 70 kg. Fast reps only.",
+        "slot": "PM"
+       },
+       {
+        "sport": "swim",
+        "slot": "AM",
+        "title": "Optional swim",
+        "detail": "Optional easy swim or rest"
+       }
+      ]
+     },
+     {
+      "day": "Thu",
+      "sessions": [
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "30 min · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Fri",
+      "sessions": [
+       {
+        "title": "Power bench",
+        "sport": "strength",
+        "detail": "2×2 at 50 kg. Pause one second, then press fast. Stop if speed drops. No accessories.",
+        "slot": "PM"
+       },
+       {
+        "sport": "bike",
+        "slot": "PM",
+        "title": "Optional bike",
+        "detail": "Optional easy spin or rest"
+       }
+      ]
+     },
+     {
+      "day": "Sat",
+      "sessions": [
+       {
+        "title": "Long run",
+        "sport": "run",
+        "detail": "60 min easy · HR ≤162.",
+        "slot": "AM"
+       }
+      ]
+     },
+     {
+      "day": "Sun",
+      "sessions": [
+       {
+        "title": "Bench test",
+        "sport": "strength",
+        "detail": "Warm up with a spotter or safeties. Try 90 kg, then 95 if smooth. Attempt 100 only if 95 moves well. Defer if needed.",
+        "slot": "PM"
+       }
+      ]
+     }
+    ],
+    "cross": "Optional easy swim or rest · Optional easy spin or rest"
    }
   ],
   "nutrition": [
    "Recomp at maintenance: about 2,900 kcal/day on average, scaled to load (more on heavy upper and long-run days, less on rest days). No flat daily number.",
    "Protein 150–180 g/day (1.8–2.2 g/kg), mostly vegetarian anchors.",
-   "Weekly average weight 82–83 kg. Above 83.5: trim ~200 kcal/day.",
+   "Aim for maintenance around 82–83 kg. Review in February. No automatic cut.",
    "Iron alternate-day AM continues · creatine off since ~Dec 10, restart after the bloods · ferritin recheck, DEXA and bloods in Dec.",
    "Dinner by 21:00 (RHR/HRV lever)."
   ],
@@ -4261,25 +4980,41 @@
    },
    {
     "when": "Wk 3 + Wk 7",
-    "what": "Easy-HR test: 30′ at HR 158–163 (new Z2 floor, LTHR 185 from the HM), outdoors AM, compare pace (Dec baseline ~6:45 @ 167 → want faster at lower HR)"
+    "what": "Compare 30 minutes at HR 158–162 on the same route."
    },
    {
-    "when": "Wk 4 (Jan 11–17)",
-    "what": "Bench e1RM ≥ ~95 or add 200–300 kcal on upper days"
+    "when": "Late January",
+    "what": "If 85–90 kg is close to maximal, extend the block. If reps regress, reduce fatigue before retesting."
    },
    {
     "when": "Wk 8 (Feb 8–14)",
-    "what": "Bench 1RM, weighted pull-up 3RM, BW max reps"
+    "what": "Sunday Feb 14 bench test."
    }
   ],
   "after": [
    {
-    "name": "Phase 1.3 · Feb 15 – Apr 25 · Cut",
-    "text": "Cut 0.6–0.7%/wk to 76–77. Run 3–4× (30–45 km) with one high-end aerobic day: progression finish → aerobic fartlek → tempo; strides become rhythm work (8–12×30″). Bike 2–3× Z2. Swim 2–3×. Lift 2×: squat/DL 3×3 maintenance + power first (jump squat / box jump 4×3, reactive step-up 3×4/leg); plyos after a run (box drops → pogo hops → reactive hops). Incline walks 3–4× 45–60′ carry the extra burn."
+    "name": "Feb 15 – Apr 25 · Running development",
+    "text": "Build toward four runs and 30–40 km. One controlled tempo or fartlek, two easy days including strides, one long run. Two or three lifts, two rides and one swim. Aim for 8–10 h if sustainable. Measured 5K targeting 26:00, stretch sub-25. Recheck threshold, bench retention, bike power and swim CSS. Review sleep, strength and weight trend before considering a cut. Keep maintenance if quality is slipping."
    },
    {
-    "name": "Phase 1.4 · Apr 26 – Jul 31 · 70.3 base",
-    "text": "Swim 3, bike 3 (long ride to 3 h), run 4 (40–55 km). Long run lengthens by time (75 → 100′) once four runs of 45–60′ feel routine. Lift 2×: heavy maintenance + plyos, no strength-endurance circuits."
+    "name": "Apr 26 – Jun 20 · Cycling + speed assessment",
+    "text": "Three runs, two or three rides, two swims and two strength sessions. Progress short accelerations before timed sprints. Spread 100 m, 400 m, mile and 5K tests across the block. Repeat bike power and pool 400/200 m tests. Use measured speed and endurance gaps to choose later specialisation. Check bike access and available hours before the race build."
+   },
+   {
+    "name": "Jun 21 – Aug 15 · Triathlon base",
+    "text": "Two or three swims, three rides, three runs and two maintenance lifts. Build toward 10–12 h only if repeatable. Continuous 2 km swim, comfortable 70–80 km ride and a controlled short run off the bike. Practise fuelling. Consider a sprint or Olympic event. Only extend the ride if the following run and next training week remain manageable."
+   },
+   {
+    "name": "Aug 16 – Oct 10 · 70.3 race preparation",
+    "text": "Build toward 10–13 h if tolerated. Three swims, three rides, three runs including one brick, two short lifts and Monday recovery. Rehearse equipment, transitions, fuelling, heat and supervised open water. Compare brick pace with fresh running. Set a Goa split budget from measured swim, ride and brick results. Keep completion first."
+   },
+   {
+    "name": "Oct 11 – race day · Race preparation + taper",
+    "text": "Anchor to the confirmed Goa date. Complete key rehearsals, then reduce volume while keeping short familiar efforts. Confirm equipment, pacing and nutrition. Race for a controlled first finish. Goa is provisional. If unavailable, use an equivalent supported event or rehearsal and move the taper."
+   },
+   {
+    "name": "After race – Dec 31 · Recovery + review",
+    "text": "Recover first. Gradually restore strength and shorter running. Keep easy cycling and swimming. Reassess the three lifts and, if recovered, race a measured 5K or 10K. Review each triathlon leg. Choose the 2028 strength and acceleration blocks from actual results and available time."
    }
   ],
   "sources": "Magness: Don't Skip Steps (yh-D9QeT73k) and Strength Training for Runners (e9Gd8-UdhYc) · Nippard bench frequency · periodisation-plan.md §C · bench-pullup-plan.md Phase B",
@@ -4289,12 +5024,16 @@
     "day": "Mon",
     "sessions": [
      {
+      "title": "Lower body",
       "sport": "strength",
+      "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
       "slot": "PM",
-      "title": "Lower (squat)",
-      "from": "legs",
-      "skip": "DL ",
-      "lift": 0
+      "lines": [
+       "Step-ups and step-downs 2×8 each side",
+       "Calves 3×10–15",
+       "Tibialis raises 2×15",
+       "Side plank 2×30 s"
+      ]
      }
     ]
    },
@@ -4302,11 +5041,10 @@
     "day": "Tue",
     "sessions": [
      {
-      "sport": "run",
-      "slot": "AM",
       "title": "Easy run",
-      "run": 0,
-      "detail": "HR ≤162 · core 12′"
+      "sport": "run",
+      "detail": "50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.",
+      "slot": "AM"
      }
     ]
    },
@@ -4314,12 +5052,23 @@
     "day": "Wed",
     "sessions": [
      {
+      "title": "Bench volume",
       "sport": "strength",
+      "detail": "82.5 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8.",
       "slot": "PM",
-      "title": "Upper A (bench + overhead)",
-      "from": "bench",
-      "skip": "^Sun ",
-      "lift": 1
+      "lines": [
+       "Weighted pull-ups 3×4–6",
+       "Rows 3×8–12",
+       "DB shoulder press 2×8–10",
+       "Face pulls 2×12–15",
+       "Curls and triceps 2×10 each"
+      ]
+     },
+     {
+      "sport": "swim",
+      "slot": "AM",
+      "title": "Optional swim",
+      "detail": "1,000–1,200 m easy"
      }
     ]
    },
@@ -4327,11 +5076,10 @@
     "day": "Thu",
     "sessions": [
      {
-      "sport": "run",
-      "slot": "AM",
       "title": "Easy run",
-      "run": 1,
-      "detail": "HR ≤162 · core 12′"
+      "sport": "run",
+      "detail": "50 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.",
+      "slot": "AM"
      }
     ]
    },
@@ -4339,12 +5087,19 @@
     "day": "Fri",
     "sessions": [
      {
+      "title": "Power bench",
       "sport": "strength",
+      "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
       "slot": "PM",
-      "title": "Deadlift + Upper C",
-      "from": "legs",
-      "only": "DL |Light",
-      "lift": 2
+      "lines": [
+       "Optional band rows 2×12"
+      ]
+     },
+     {
+      "sport": "bike",
+      "slot": "PM",
+      "title": "Optional bike",
+      "detail": "30 min easy"
      }
     ]
    },
@@ -4352,16 +5107,10 @@
     "day": "Sat",
     "sessions": [
      {
+      "title": "Long run",
       "sport": "run",
-      "slot": "AM",
-      "title": "Long easy run",
-      "run": 2,
-      "detail": "by time, HR ≤162"
-     },
-     {
-      "sport": "swim",
-      "title": "Swim (optional)",
-      "detail": "easy, after the long run"
+      "detail": "100 min easy · HR ≤162.",
+      "slot": "AM"
      }
     ]
    },
@@ -4369,205 +5118,132 @@
     "day": "Sun",
     "sessions": [
      {
+      "title": "Strength bench",
       "sport": "strength",
+      "detail": "4×5 at 75 kg.",
       "slot": "PM",
-      "title": "Upper B",
-      "from": "bench",
-      "only": "^Sun ",
-      "lift": 3
+      "lines": [
+       "Weighted pull-ups 1×5 + 3×6",
+       "Rows 3×8–12",
+       "Incline DB press 2×8–10",
+       "Lateral raises 2×12",
+       "Rear delts 2×12"
+      ]
      }
     ]
    }
   ],
   "lift_days": [
    {
-    "name": "Mon · Lower (squat day)",
+    "name": "Mon · Lower",
     "lifts": [
      {
-      "ex": "Lunge matrix",
-      "sets": "1 round",
-      "note": "warm-up"
+      "ex": "Squat",
+      "sets": "3×5"
      },
      {
-      "ex": "Goblet squat",
-      "sets": "1×8",
-      "note": "warm-up"
+      "ex": "Deadlift",
+      "sets": "2×3"
      },
      {
-      "ex": "Back squat",
-      "sets": "4×3–5",
-      "note": "RPE 7–8 · 3′ rest"
+      "ex": "Step-ups and step-downs",
+      "sets": "2×8 each side"
      },
      {
-      "ex": "DB step-up",
-      "sets": "2×5/leg",
-      "note": "heavy"
+      "ex": "Calves",
+      "sets": "3×10–15"
      },
      {
-      "ex": "Step-down",
-      "sets": "2×8/leg",
-      "note": "slow, hips level · → 2×12, then add 5 kg"
-     },
-     {
-      "ex": "Standing calf raise",
-      "sets": "3×8",
-      "note": "heavy"
-     },
-     {
-      "ex": "Tibialis raise",
+      "ex": "Tibialis raises",
       "sets": "2×15"
      },
      {
       "ex": "Side plank",
-      "sets": "2×30 s/side",
-      "note": "+5 s a week, up to 45 s"
-     },
-     {
-      "ex": "Incline walk",
-      "sets": "30′"
+      "sets": "2×30 s"
      }
     ]
    },
    {
-    "name": "Wed · Upper A (bench + overhead)",
+    "name": "Wed · Upper A",
     "lifts": [
      {
-      "ex": "Speed bench",
-      "sets": "4×3",
-      "note": "60 kg, fast off the chest",
+      "ex": "Bench",
+      "sets": "4 sets in build · top set + 3 back-offs",
       "type": "push"
      },
      {
-      "ex": "Bench, top set",
-      "sets": "1×2–3",
-      "note": "this week’s load",
-      "type": "push"
-     },
-     {
-      "ex": "Bench, volume",
-      "sets": "4×8",
-      "note": "this week’s load",
-      "type": "push"
-     },
-     {
-      "ex": "Seated DB shoulder press",
-      "sets": "3×8",
-      "note": "→ 3×10, then 27.5 kg per hand",
-      "type": "push"
-     },
-     {
-      "ex": "Wide-grip cable row",
-      "sets": "4×10",
+      "ex": "Weighted pull-ups",
+      "sets": "3×4–6",
       "type": "pull"
      },
      {
-      "ex": "Face pull",
-      "sets": "2×13",
+      "ex": "Rows",
+      "sets": "3×8–12",
       "type": "pull"
      },
      {
-      "ex": "Overhead cable triceps",
-      "sets": "2×13"
+      "ex": "DB shoulder press",
+      "sets": "2×8–10",
+      "type": "push"
      },
      {
-      "ex": "Incline DB curl",
-      "sets": "2×11"
+      "ex": "Face pulls",
+      "sets": "2×12–15",
+      "type": "pull"
      },
      {
-      "ex": "Incline walk",
-      "sets": "30′"
+      "ex": "Curls and triceps",
+      "sets": "2×10 each"
      }
     ]
    },
    {
-    "name": "Fri · Deadlift + Upper C",
+    "name": "Fri · Power",
     "lifts": [
      {
-      "ex": "Deadlift",
-      "sets": "3×3",
-      "note": "RPE 7–8, first while fresh"
-     },
-     {
-      "ex": "Close-grip bench",
-      "sets": "3×8",
+      "ex": "Paused bench",
+      "sets": "6×3 during build",
       "type": "push"
      },
      {
-      "ex": "Bodyweight pull-up",
-      "sets": "4×8",
-      "note": "stop 2 reps short",
+      "ex": "Optional band rows",
+      "sets": "2×12",
+      "type": "pull"
+     }
+    ]
+   },
+   {
+    "name": "Sun · Upper B",
+    "lifts": [
+     {
+      "ex": "Bench",
+      "sets": "4×5 during build",
+      "type": "push"
+     },
+     {
+      "ex": "Weighted pull-ups",
+      "sets": "4 sets",
+      "type": "pull",
+      "note": "1×5 + 3×6"
+     },
+     {
+      "ex": "Rows",
+      "sets": "3×8–12",
       "type": "pull"
      },
      {
       "ex": "Incline DB press",
-      "sets": "3×10",
-      "note": "leave 2–3 reps",
+      "sets": "2×8–10",
       "type": "push"
      },
      {
-      "ex": "Iso-lateral row",
-      "sets": "4×12",
-      "type": "pull"
-     },
-     {
-      "ex": "Seated lateral raise",
-      "sets": "2×14"
-     },
-     {
-      "ex": "Farmer carry",
-      "sets": "2×30–40 m",
-      "note": "heavy"
-     },
-     {
-      "ex": "Incline walk",
-      "sets": "30′"
-     }
-    ]
-   },
-   {
-    "name": "Sun · Upper B (pull-up + overhead)",
-    "lifts": [
-     {
-      "ex": "Weighted pull-up, top set",
-      "sets": "1×5",
-      "note": "first while fresh",
-      "type": "pull"
-     },
-     {
-      "ex": "Weighted pull-up, back-off",
-      "sets": "3×6",
-      "type": "pull"
-     },
-     {
-      "ex": "Bench",
-      "sets": "5×5",
-      "note": "this week’s load",
-      "type": "push"
-     },
-     {
-      "ex": "Seated DB shoulder press",
-      "sets": "3×9",
-      "note": "→ 3×10, then 27.5 kg per hand",
-      "type": "push"
-     },
-     {
-      "ex": "V-grip cable row",
-      "sets": "3×12",
-      "type": "pull"
-     },
-     {
-      "ex": "Face pull",
-      "sets": "3×13",
-      "type": "pull"
-     },
-     {
-      "ex": "Hammer curl",
+      "ex": "Lateral raises",
       "sets": "2×12"
      },
      {
-      "ex": "Incline walk",
-      "sets": "20–45′",
-      "note": "20–30′ after a 2 h long run"
+      "ex": "Rear delts",
+      "sets": "2×12",
+      "type": "pull"
      }
     ]
    }

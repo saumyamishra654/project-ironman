@@ -151,7 +151,7 @@ Specific sprint training improves times by about 3.2% per intervention, non-spec
 | Meso | Dates | Focus | Weekly shape | Nutrition | Targets (likely / reach) |
 |---|---|---|---|---|---|
 | 1.1 | Oct 6 - Dec 20 2026 | Namma 10K, mile TT, Bangalore HM | Garmin Coach runs T/Th/Sa/Su; lift M/W/F; swim Mon/Wed AM + weekend | Maintenance; gentle cut 0.3-0.5%/wk once sleep >=7 h | DONE. NICE 10K 1:03:28 (target 56:00-57:30); HM ~2:11 equivalent (target 2:02-2:06); squat e1RM ~105 (120); deadlift ~143 (148) |
-| 1.2 | Dec 21 - Feb 14 | Bench 1RM test (Feb 8-14); aerobic base; heavy legs | Lift 4x (Mon Lower, Wed Upper A, Fri deadlift+Upper C, Sun Upper B); run 3x easy by time (Tue, Thu hill strides, Sat long 60-75 min); incline walks on lift days; optional Sat swim | Recomp at maintenance, weekly avg 82-83 kg (changed Dec 12 from lean bulk) | Bench 95-100 / 105; squat ~115 / 125-130; deadlift ~150 / 155 |
+| 1.2 | Dec 21 - Feb 14 | Bench 1RM test (Feb 8-14); aerobic base; heavy legs | Lift 4x (Mon Lower, Wed Upper A, Fri deadlift+Upper C, Sun Upper B); run 3x easy by time (Tue 60, Thu 60 + hill strides, Sat long 120 min); incline walks on lift days; optional Sat swim | Recomp at maintenance, weekly avg 82-83 kg (changed Dec 12 from lean bulk) | Bench 95-100 / 105; squat ~115 / 125-130; deadlift ~150 / 155 |
 | 1.3 | Feb 15 - Apr 25 | Cut; start cycling; rebuild running | Run 3-4x (30-45 km) with 1 high-end aerobic session; bike 2-3x Z2; swim 2-3x; lift 2x (heavy maintenance + power); incline walk 3-4x | Cut 0.5-0.7%/wk to 76-77 kg | 5K 26:30-27:30 / sub-26:00; first timed 100 m + 30 m fly |
 | 1.4 | Apr 26 - Jul 31 | 70.3 base | Swim 3, bike 3 (long ride to 3 h), run 4 (40-55 km), lift 2; 3:1 loading | Maintenance; carbs to load | Optional Olympic tri 2:40-2:55 |
 | 1.5 | Aug 1 - Goa 70.3 | 70.3 build, bricks, heat, taper | Swim 3, bike 3, run 3-4, lift 1-2; 2-wk taper | Maintenance at 75-77; race fuel 60-90 g/h | Goa 70.3 6:05-6:35 / sub-5:50 |
@@ -222,7 +222,7 @@ The original lean bulk (+0.25-0.4%/week) assumed a start near 78 kg. You are at 
 
 ### Aerobic base in the bench block: easy running by time, plus walking
 
-**Plan:** Run 3x/week, all easy and planned by time (35-50 min; Sat long 60-75 min), strides on one run and hill strides (10-15 s up, walk down) on another. Add 2-3 incline walks (30-45 min, 8-12% at 4.5-5.5 km/h, HR 125-145, no handrails; build incline over 2-3 weeks for the calves/Achilles), after lifting or on non-run days. All runs in the morning, so no bench follows an evening run.
+**Plan:** Run 3x/week, all easy and planned by time (Tue/Thu 60 min, Sat long 120 min, flat weeks 2-7 from Dec 22), strides on one run and hill strides (10-15 s up, walk down) on another. Add 2-3 incline walks (30-45 min, 8-12% at 4.5-5.5 km/h, HR 125-145, no handrails; build incline over 2-3 weeks for the calves/Achilles), after lifting or on non-run days. All runs in the morning, so no bench follows an evening run.
 
 **Evidence: MODERATE** · Sources: [3], [64], [65]
 

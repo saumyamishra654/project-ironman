@@ -4002,7 +4002,7 @@
    },
    {
     "day": "Tue",
-    "am": "Easy run 35–45′ · core 12′",
+    "am": "Easy run 60′ · core 12′",
     "pm": "–"
    },
    {
@@ -4012,7 +4012,7 @@
    },
    {
     "day": "Thu",
-    "am": "Easy run 40–45′ + hill strides · core 12′",
+    "am": "Easy run 60′ + hill strides · core 12′",
     "pm": "–"
    },
    {
@@ -4022,16 +4022,16 @@
    },
    {
     "day": "Sat",
-    "am": "Long easy run 60–75′ (by time) → optional easy swim",
+    "am": "Long easy run 120′ (by time) → optional easy swim",
     "pm": "–"
    },
    {
     "day": "Sun",
     "am": "–",
-    "pm": "Upper B: weighted pull-up → bench 5×5 → DB shoulder press 3×9, rows, arms → incline walk 45′ (long gym day)"
+    "pm": "Upper B: weighted pull-up → bench 5×5 → DB shoulder press 3×9, rows, arms → incline walk 20–30′ after a 2 h long run (long gym day)"
    }
   ],
-  "week_rules": "Walks ride on lift days (no standalone walk sessions); weekends carry the long sessions. No pressing on consecutive days (Wed/Fri/Sun). Pull sets at least 0.9 of push sets (24 : 26 a week). Runs in the morning, so no bench after an evening run. Swim only after Sat long run (>24 h before Sun Upper). Core on run mornings. Leg loads by RPE 7–8 (2–3 reps in reserve): numbers are guides, +5 kg only when the bar moves fast. Every lift has a 'last X' progression target in its Garmin step name, plus a Hevy text block.",
+  "week_rules": "Walks ride on lift days (no standalone walk sessions); weekends carry the long sessions. No pressing on consecutive days (Wed/Fri/Sun). Pull sets at least 0.9 of push sets (24 : 26 a week). Runs in the morning, so no bench after an evening run. Swim only after Sat long run (>24 h before Sun Upper). Core on run mornings. Leg loads by RPE 7–8 (2–3 reps in reserve): numbers are guides, +5 kg only when the bar moves fast. Every lift has a 'last X' progression target in its Garmin step name, plus a Hevy text block. Runs: weeks 2–7 flat at 60′ · 60′ · 120′ (~240′, ~32 km), all easy by HR ≤162; pace follows HR. Progress when adapting (long-run HR drift <3–4%, easy-HR test faster): long run +10–15′ first, up to ~2:30 or 21 km, then a steady last 20–30′ at HR 166–174.",
   "walk": "Incline walk 8–12% @ 4.5–5.5 km/h, HR 125–145, no handrails. Build the incline over 2–3 weeks (calves/Achilles). Log as Treadmill Walk.",
   "weeks": [
    {
@@ -4187,61 +4187,61 @@
     "wk": 2,
     "dates": "Dec 28 – Jan 3",
     "focus": "Build 1",
-    "run": "35′ · 40′ + hill strides · long 60′",
+    "run": "60′ · 60′ + hill strides · long 120′",
     "legs": "Squat 4×4 @ ~85 · DL 3×3 @ ~120",
     "bench": "Top set 85×2–3 → 4×8 @ 70 · Sun 5×5 @ 75",
-    "walks": "2"
+    "walks": "4"
    },
    {
     "wk": 3,
     "dates": "Jan 4–10",
     "focus": "Build 2 · easy-HR test",
-    "run": "40′ · 40′ + hill strides · long 65′",
+    "run": "60′ · 60′ + hill strides · long 120′",
     "legs": "Squat 4×4 @ ~90 · DL 3×3 @ ~125",
     "bench": "Top set 85–90 · 4×8 @ 70 (→ 4×10 then 75)",
-    "walks": "2–3"
+    "walks": "4"
    },
    {
     "wk": 4,
     "dates": "Jan 11–17",
     "focus": "Build 3 · bench checkpoint",
-    "run": "45′ · 45′ + hill strides · long 70′",
+    "run": "60′ · 60′ + hill strides · long 120′",
     "legs": "Squat 4×4 @ ~95 · DL 3×3 @ ~130",
     "bench": "Checkpoint: e1RM heading to ~95? If not, +200–300 kcal on upper days",
-    "walks": "3"
+    "walks": "4"
    },
    {
     "wk": 5,
     "dates": "Jan 18–24",
     "focus": "Build 4 (last volume week)",
-    "run": "45′ · 45′ + hill strides · long 75′",
+    "run": "60′ · 60′ + hill strides · long 120′",
     "legs": "Squat 4×3 @ 95–100 · DL 3×3 @ 135–140 (only if RPE ≤8)",
     "bench": "Top set 90×2–3 · 4×8 @ 75 · Sun 5×5 @ 80",
-    "walks": "3"
+    "walks": "4 (Sun 20–30′)"
    },
    {
     "wk": 6,
     "dates": "Jan 25–31",
     "focus": "Bench intensify 1",
-    "run": "40′ · 40′ + strides · long 75′",
+    "run": "60′ · 60′ + hill strides · long 120′",
     "legs": "Hold: squat 3×3, DL 2×3 (save CNS for bench)",
     "bench": "Work up to 1×1 @ RPE 8 (~90–95) → 3×3 @ 85 · Sun 4×2 @ 85",
-    "walks": "3"
+    "walks": "4 (Sun 20–30′)"
    },
    {
     "wk": 7,
     "dates": "Feb 1–7",
     "focus": "Bench intensify 2",
-    "run": "40′ · 40′ + strides · long 70′",
+    "run": "60′ · 60′ + hill strides · long 120′",
     "legs": "Hold: squat 3×3, DL 2×3",
     "bench": "1×1 @ RPE 8.5–9 (~95) · Sun 4×2 @ 90",
-    "walks": "2"
+    "walks": "4 (Sun 20–30′)"
    },
    {
     "wk": 8,
     "dates": "Feb 8–14",
     "focus": "TEST WEEK",
-    "run": "30′ · 30′ · 50′, all easy",
+    "run": "30′ · 30′ · long 60′",
     "legs": "Light 2×3 or skip",
     "bench": "Test: warm-up → 90 → 95 → 100 → 105 if 100 moves well · Sun pull-up 3RM + BW max",
     "walks": "2"

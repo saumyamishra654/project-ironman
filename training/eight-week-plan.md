@@ -10,154 +10,430 @@ All loads in kg. Top set uses load × reps. Other sets use sets × reps.
 
 ## Dec 21–27 · Recovery
 
-- **Mon PM · Mobility, 22′** — floor stretches at home, gentle (4–5/10) · Legs up the wall 2′ · Cat-cow 1′ · Open books 60 s/side · Half-kneeling hip flexor 60 s/side · Hamstring with towel 60 s/side · Figure-4 glute 60 s/side · Adductor rock-back 45 s/side · Calf at wall 45 s straight + 45 s bent/side, easy on the right · Ankle circles + toe spreads 90 s · Shoulders on a chair 2′ · Child’s pose 3′
+**Mon PM · Mobility, 22′** — floor stretches at home, gentle (4–5/10) · Legs up the wall 2′ · Cat-cow 1′ · Open books 60 s/side · Half-kneeling hip flexor 60 s/side · Hamstring with towel 60 s/side · Figure-4 glute 60 s/side · Adductor rock-back 45 s/side · Calf at wall 45 s straight + 45 s bent/side, easy on the right · Ankle circles + toe spreads 90 s · Shoulders on a chair 2′ · Child’s pose 3′
 
-- **Tue PM · Mobility, 22′** — floor stretches at home, gentle · run dropped (post-race soreness, short sleep) · Legs up the wall 2′ · Cat-cow 1′ · Open books 60 s/side · Half-kneeling hip flexor 60 s/side · Hamstring with towel 60 s/side · Figure-4 glute 60 s/side · Adductor rock-back 45 s/side · Calf at wall 45 s straight + 45 s bent/side, easy on the right · Ankle circles + toe spreads 90 s · Shoulders on a chair 2′ · Child’s pose 3′
+**Tue PM · Mobility, 22′** — floor stretches at home, gentle · run dropped (post-race soreness, short sleep) · Legs up the wall 2′ · Cat-cow 1′ · Open books 60 s/side · Half-kneeling hip flexor 60 s/side · Hamstring with towel 60 s/side · Figure-4 glute 60 s/side · Adductor rock-back 45 s/side · Calf at wall 45 s straight + 45 s bent/side, easy on the right · Ankle circles + toe spreads 90 s · Shoulders on a chair 2′ · Child’s pose 3′
 
-- **Wed PM · Light bench + legs** — 2×5 at 50–55 kg. Add two easy sets each of squats and hinges if comfortable.
+**Wed PM · Light bench + legs**
 
-- **Thu AM · Easy run** — 30 min · HR ≤162.
+Recovery · Keep four reps in reserve. Skip anything uncomfortable.
 
-- **Fri AM · Power bench** — 3×3 at 50 kg. Pause one second, then press fast. Stop if speed drops. Before travel.
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Bench press · 2×5 at 50–55 kg · Rest 2 min
+3. Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.
+4. Back squat · 2×5 at RPE 6 · Rest 3 min
+5. Deadlift · 2×3 at RPE 6 · Rest 3 min
+6. Optional step-up · Bodyweight 2×6/leg · Rest 90 s
+7. Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s
+8. Optional calf raise · 2×10 easy · Rest 60 s
+9. Tibialis raise · 2×15 · Rest 60 s
+10. Side plank · 2×30 s/side · Rest 30 s
 
-- **Sat AM · Easy run** — 30 min easy · HR ≤162.
+**Thu AM · Easy run** — 30 min · HR ≤162.
 
-- **Sun PM · Hotel bench** — 2×5 at 60 kg if equipped. Without a bench, do 2 easy sets of push-ups or rest.
+**Fri AM · Power bench**
+
+Recovery · Keep four reps in reserve. Skip anything uncomfortable.
+
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Paused bench · 3×3 at 50 kg · Pause 1 s, press fast · Rest 90 s
+3. Pull-up · 3×5 with bodyweight or +5 kg · Rest 2 min
+4. Seated cable row · 2×12 at RPE 6 · Rest 90 s
+5. Face pull · 2×12 easy · Rest 60 s
+6. Incline dumbbell curl · 2×10 easy · Rest 60 s
+
+**Sat AM · Easy run** — 30 min easy · HR ≤162.
+
+**Sun PM · Hotel bench**
+
+Recovery · Keep four reps in reserve. Skip anything uncomfortable.
+
+1. Warm-up · Arm circles and easy squats, then 5 easy push-ups.
+2. Choose one press · Bench after light ramp sets, 2×5 at 60 kg, or 2×8–12 easy push-ups · Rest 90 s
+3. Dumbbell or band row if available · 2×10/side · Rest 60 s
+4. Bodyweight split squat · 2×8/leg · Rest 60 s
+5. Single-leg calf raise · 2×12/side · Rest 45 s
 
 ## Dec 28 – Jan 3 · Return
 
-- **Mon PM · Lower body** — Squat 3×5 and deadlift 2×3 at RPE 6–7. · Step-ups and step-downs 2×8 each side · Calves 3×10–15 · Tibialis raises 2×15 · Side plank 2×30 s
+**Mon PM · Lower body**
 
-- **Tue AM · Easy run** — 45 min · HR ≤162.
+Choose accessory weights with two reps in reserve.
 
-- **Wed AM · Optional swim** — Relaxed swim
+1. Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.
+2. Back squat · 3×5 at RPE 6–7 · Rest 3 min
+3. Deadlift · 2×3 at RPE 6–7 · Rest 3 min
+4. Dumbbell step-up · 2×8/leg · Rest 90 s
+5. Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s
+6. Standing calf raise · 3×10–15 · Rest 60 s
+7. Tibialis raise · 2×15 · Rest 60 s
+8. Side plank · 2×30 s/side · Rest 30 s
 
-- **Wed PM · Bench volume** — 80 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8. · Weighted pull-ups 3×4–6 · Rows 3×8–12 · DB shoulder press 2×8–10 · Face pulls 2×12–15 · Curls and triceps 2×10 each
+**Tue AM · Easy run** — 45 min · HR ≤162.
 
-- **Thu AM · Easy run** — 45 min · HR ≤162.
+**Wed AM · Optional swim** — Relaxed swim
 
-- **Fri PM · Power bench** — 6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min. · Optional band rows 2×12
+**Wed PM · Bench volume**
 
-- **Sat AM · Long run** — 90 min easy · HR ≤162.
+Choose accessory weights with two reps in reserve.
 
-- **Sun PM · Strength bench** — 4×5 at 75 kg. · Weighted pull-ups 1×5 + 3×6 · Rows 3×8–12 · Incline DB press 2×8–10 · Lateral raises 2×12 · Rear delts 2×12
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench top set · 80 kg × 3 · RPE ≤8 · Rest 3–4 min
+3. Bench back-offs · 3×8 at 70 kg · Rest 2–3 min
+4. Weighted pull-up · 3×4–6 · Rest 2 min
+5. Wide-grip seated cable row · 3×8–12 · Rest 90 s
+6. Seated dumbbell shoulder press · 2×8–10 · Rest 2 min
+7. Face pull · 2×12–15 · Rest 60 s
+8. Incline dumbbell curl · 2×10 · Rest 60 s
+9. Overhead cable triceps extension · 2×10 · Rest 60 s
+
+**Thu AM · Easy run** — 45 min · HR ≤162.
+
+**Fri PM · Power bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Paused bench · 6×3 at 60 kg · Rest 90 s
+3. Pause 1 s on the chest. End the set if speed drops.
+4. Optional band row · 2×12 · Rest 60 s
+
+**Sat AM · Long run** — 90 min easy · HR ≤162.
+
+**Sun PM · Strength bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench press · 4×5 at 75 kg · Rest 3 min
+3. Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min
+4. V-grip seated cable row · 3×8–12 · Rest 90 s
+5. Incline dumbbell press · 2×8–10 · Rest 2 min
+6. Seated lateral raise · 2×12 · Rest 60 s
+7. Rear-delt fly · 2×12 · Rest 60 s
 
 ## Jan 4–10 · Benchmark
 
-- **Mon PM · Lower body** — Squat 3×5 and deadlift 2×3 at RPE 6–7. · Step-ups and step-downs 2×8 each side · Calves 3×10–15 · Tibialis raises 2×15 · Side plank 2×30 s
+**Mon PM · Lower body**
 
-- **Tue AM · Easy run** — 50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.
+Choose accessory weights with two reps in reserve.
 
-- **Wed AM · Optional swim** — 1,000–1,200 m easy
+1. Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.
+2. Back squat · 3×5 at RPE 6–7 · Rest 3 min
+3. Deadlift · 2×3 at RPE 6–7 · Rest 3 min
+4. Dumbbell step-up · 2×8/leg · Rest 90 s
+5. Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s
+6. Standing calf raise · 3×10–15 · Rest 60 s
+7. Tibialis raise · 2×15 · Rest 60 s
+8. Side plank · 2×30 s/side · Rest 30 s
 
-- **Wed PM · Bench volume** — 82.5 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8. · Weighted pull-ups 3×4–6 · Rows 3×8–12 · DB shoulder press 2×8–10 · Face pulls 2×12–15 · Curls and triceps 2×10 each
+**Tue AM · Easy run** — 50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.
 
-- **Thu AM · Easy run** — 50 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+**Wed AM · Optional swim** — 1,000–1,200 m easy
 
-- **Fri PM · Power bench** — 6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min. · Optional band rows 2×12
+**Wed PM · Bench volume**
 
-- **Fri PM · Optional bike** — 30 min easy
+Choose accessory weights with two reps in reserve.
 
-- **Sat AM · Long run** — 100 min easy · HR ≤162.
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench top set · 82.5 kg × 3 · RPE ≤8 · Rest 3–4 min
+3. Bench back-offs · 3×8 at 70 kg · Rest 2–3 min
+4. Weighted pull-up · 3×4–6 · Rest 2 min
+5. Wide-grip seated cable row · 3×8–12 · Rest 90 s
+6. Seated dumbbell shoulder press · 2×8–10 · Rest 2 min
+7. Face pull · 2×12–15 · Rest 60 s
+8. Incline dumbbell curl · 2×10 · Rest 60 s
+9. Overhead cable triceps extension · 2×10 · Rest 60 s
 
-- **Sun PM · Strength bench** — 4×5 at 75 kg. · Weighted pull-ups 1×5 + 3×6 · Rows 3×8–12 · Incline DB press 2×8–10 · Lateral raises 2×12 · Rear delts 2×12
+**Thu AM · Easy run** — 50 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+
+**Fri PM · Power bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Paused bench · 6×3 at 60 kg · Rest 90 s
+3. Pause 1 s on the chest. End the set if speed drops.
+4. Optional band row · 2×12 · Rest 60 s
+
+**Fri PM · Optional bike** — 30 min easy
+
+**Sat AM · Long run** — 100 min easy · HR ≤162.
+
+**Sun PM · Strength bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench press · 4×5 at 75 kg · Rest 3 min
+3. Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min
+4. V-grip seated cable row · 3×8–12 · Rest 90 s
+5. Incline dumbbell press · 2×8–10 · Rest 2 min
+6. Seated lateral raise · 2×12 · Rest 60 s
+7. Rear-delt fly · 2×12 · Rest 60 s
 
 ## Jan 11–17 · Build
 
-- **Mon PM · Lower body** — Squat 3×5 and deadlift 2×3 at RPE 6–7. · Step-ups and step-downs 2×8 each side · Calves 3×10–15 · Tibialis raises 2×15 · Side plank 2×30 s
+**Mon PM · Lower body**
 
-- **Tue AM · Easy run** — 55 min · HR ≤162.
+Choose accessory weights with two reps in reserve.
 
-- **Wed AM · Optional swim** — 1,200–1,500 m easy
+1. Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.
+2. Back squat · 3×5 at RPE 6–7 · Rest 3 min
+3. Deadlift · 2×3 at RPE 6–7 · Rest 3 min
+4. Dumbbell step-up · 2×8/leg · Rest 90 s
+5. Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s
+6. Standing calf raise · 3×10–15 · Rest 60 s
+7. Tibialis raise · 2×15 · Rest 60 s
+8. Side plank · 2×30 s/side · Rest 30 s
 
-- **Wed PM · Bench volume** — 85 × 2 + 3×8 at 70–72.5 kg. Keep the top set at RPE ≤8. · Weighted pull-ups 3×4–6 · Rows 3×8–12 · DB shoulder press 2×8–10 · Face pulls 2×12–15 · Curls and triceps 2×10 each
+**Tue AM · Easy run** — 55 min · HR ≤162.
 
-- **Thu AM · Easy run** — 55 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+**Wed AM · Optional swim** — 1,200–1,500 m easy
 
-- **Fri PM · Power bench** — 6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min. · Optional band rows 2×12
+**Wed PM · Bench volume**
 
-- **Fri PM · Optional bike** — 40 min easy
+Choose accessory weights with two reps in reserve.
 
-- **Sat AM · Long run** — 110 min easy · HR ≤162.
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench top set · 85 kg × 2 · RPE ≤8 · Rest 3–4 min
+3. Bench back-offs · 3×8 at 70–72.5 kg · Rest 2–3 min
+4. Weighted pull-up · 3×4–6 · Rest 2 min
+5. Wide-grip seated cable row · 3×8–12 · Rest 90 s
+6. Seated dumbbell shoulder press · 2×8–10 · Rest 2 min
+7. Face pull · 2×12–15 · Rest 60 s
+8. Incline dumbbell curl · 2×10 · Rest 60 s
+9. Overhead cable triceps extension · 2×10 · Rest 60 s
 
-- **Sun PM · Strength bench** — 4×5 at 77.5 kg. · Weighted pull-ups 1×5 + 3×6 · Rows 3×8–12 · Incline DB press 2×8–10 · Lateral raises 2×12 · Rear delts 2×12
+**Thu AM · Easy run** — 55 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+
+**Fri PM · Power bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Paused bench · 6×3 at 60 kg · Rest 90 s
+3. Pause 1 s on the chest. End the set if speed drops.
+4. Optional band row · 2×12 · Rest 60 s
+
+**Fri PM · Optional bike** — 40 min easy
+
+**Sat AM · Long run** — 110 min easy · HR ≤162.
+
+**Sun PM · Strength bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench press · 4×5 at 77.5 kg · Rest 3 min
+3. Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min
+4. V-grip seated cable row · 3×8–12 · Rest 90 s
+5. Incline dumbbell press · 2×8–10 · Rest 2 min
+6. Seated lateral raise · 2×12 · Rest 60 s
+7. Rear-delt fly · 2×12 · Rest 60 s
 
 ## Jan 18–24 · Full week
 
-- **Mon PM · Lower body** — Squat 3×5 and deadlift 2×3 at RPE 6–7. · Step-ups and step-downs 2×8 each side · Calves 3×10–15 · Tibialis raises 2×15 · Side plank 2×30 s
+**Mon PM · Lower body**
 
-- **Tue AM · Easy run** — 60 min · HR ≤162.
+Choose accessory weights with two reps in reserve.
 
-- **Wed AM · Optional swim** — 1,500 m easy
+1. Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.
+2. Back squat · 3×5 at RPE 6–7 · Rest 3 min
+3. Deadlift · 2×3 at RPE 6–7 · Rest 3 min
+4. Dumbbell step-up · 2×8/leg · Rest 90 s
+5. Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s
+6. Standing calf raise · 3×10–15 · Rest 60 s
+7. Tibialis raise · 2×15 · Rest 60 s
+8. Side plank · 2×30 s/side · Rest 30 s
 
-- **Wed PM · Bench volume** — 85 × 3 + 3×8 at 72.5 kg. Keep the top set at RPE ≤8. · Weighted pull-ups 3×4–6 · Rows 3×8–12 · DB shoulder press 2×8–10 · Face pulls 2×12–15 · Curls and triceps 2×10 each
+**Tue AM · Easy run** — 60 min · HR ≤162.
 
-- **Thu AM · Easy run** — 60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+**Wed AM · Optional swim** — 1,500 m easy
 
-- **Fri PM · Power bench** — 6×3 at 60–62.5 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min. · Optional band rows 2×12
+**Wed PM · Bench volume**
 
-- **Fri PM · Optional bike** — 45 min easy
+Choose accessory weights with two reps in reserve.
 
-- **Sat AM · Long run** — 120 min easy · HR ≤162.
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench top set · 85 kg × 3 · RPE ≤8 · Rest 3–4 min
+3. Bench back-offs · 3×8 at 72.5 kg · Rest 2–3 min
+4. Weighted pull-up · 3×4–6 · Rest 2 min
+5. Wide-grip seated cable row · 3×8–12 · Rest 90 s
+6. Seated dumbbell shoulder press · 2×8–10 · Rest 2 min
+7. Face pull · 2×12–15 · Rest 60 s
+8. Incline dumbbell curl · 2×10 · Rest 60 s
+9. Overhead cable triceps extension · 2×10 · Rest 60 s
 
-- **Sun PM · Strength bench** — 4×5 at 77.5–80 kg. · Weighted pull-ups 1×5 + 3×6 · Rows 3×8–12 · Incline DB press 2×8–10 · Lateral raises 2×12 · Rear delts 2×12
+**Thu AM · Easy run** — 60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+
+**Fri PM · Power bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Paused bench · 6×3 at 60–62.5 kg · Rest 90 s
+3. Pause 1 s on the chest. End the set if speed drops.
+4. Optional band row · 2×12 · Rest 60 s
+
+**Fri PM · Optional bike** — 45 min easy
+
+**Sat AM · Long run** — 120 min easy · HR ≤162.
+
+**Sun PM · Strength bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench press · 4×5 at 77.5–80 kg · Rest 3 min
+3. Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min
+4. V-grip seated cable row · 3×8–12 · Rest 90 s
+5. Incline dumbbell press · 2×8–10 · Rest 2 min
+6. Seated lateral raise · 2×12 · Rest 60 s
+7. Rear-delt fly · 2×12 · Rest 60 s
 
 ## Jan 25–31 · Consolidate
 
-- **Mon PM · Lower body** — Squat 3×5 and deadlift 2×3 at RPE 6–7. · Step-ups and step-downs 2×8 each side · Calves 3×10–15 · Tibialis raises 2×15 · Side plank 2×30 s
+**Mon PM · Lower body**
 
-- **Tue AM · Easy run** — 60 min · HR ≤162.
+Choose accessory weights with two reps in reserve.
 
-- **Wed AM · Optional swim** — CSS check if ready · timed 400 m and 200 m with full recovery
+1. Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.
+2. Back squat · 3×5 at RPE 6–7 · Rest 3 min
+3. Deadlift · 2×3 at RPE 6–7 · Rest 3 min
+4. Dumbbell step-up · 2×8/leg · Rest 90 s
+5. Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s
+6. Standing calf raise · 3×10–15 · Rest 60 s
+7. Tibialis raise · 2×15 · Rest 60 s
+8. Side plank · 2×30 s/side · Rest 30 s
 
-- **Wed PM · Heavy bench** — One single at 87.5–90 + 3×3 at 77.5 kg. Keep the top set at RPE ≤8. · Weighted pull-ups 3×4–6 · Rows 3×8–12 · Face pulls 2×12–15 · Curls and triceps 2×10 each
+**Tue AM · Easy run** — 60 min · HR ≤162.
 
-- **Thu AM · Easy run** — 60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+**Wed AM · Optional swim** — CSS check if ready · timed 400 m and 200 m with full recovery
 
-- **Fri PM · Power bench** — 4×2 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min. · Optional band rows 2×12
+**Wed PM · Heavy bench**
 
-- **Fri PM · Optional bike** — 45 min easy
+Choose accessory weights with two reps in reserve.
 
-- **Sat AM · Long run** — 120 min easy · HR ≤162.
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench top set · 1×1 at 87.5–90 kg · RPE ≤8 · Rest 3–4 min
+3. Bench back-offs · 3×3 at 77.5 kg · Rest 2–3 min
+4. Weighted pull-up · 3×4–6 · Rest 2 min
+5. Wide-grip seated cable row · 3×8–12 · Rest 90 s
+6. Face pull · 2×12–15 · Rest 60 s
+7. Incline dumbbell curl · 2×10 · Rest 60 s
+8. Overhead cable triceps extension · 2×10 · Rest 60 s
 
-- **Sun PM · Strength bench** — 3×3 at 80–82.5 kg. · Weighted pull-ups 1×5 + 3×6 · Rows 3×8–12 · Lateral raises 2×12 · Rear delts 2×12
+**Thu AM · Easy run** — 60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+
+**Fri PM · Power bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Paused bench · 4×2 at 60 kg · Rest 90 s
+3. Pause 1 s on the chest. End the set if speed drops.
+4. Optional band row · 2×12 · Rest 60 s
+
+**Fri PM · Optional bike** — 45 min easy
+
+**Sat AM · Long run** — 120 min easy · HR ≤162.
+
+**Sun PM · Strength bench**
+
+Choose accessory weights with two reps in reserve.
+
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench press · 3×3 at 80–82.5 kg · Rest 3 min
+3. Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min
+4. V-grip seated cable row · 3×8–12 · Rest 90 s
+5. Seated lateral raise · 2×12 · Rest 60 s
+6. Rear-delt fly · 2×12 · Rest 60 s
 
 ## Feb 1–7 · Taper
 
-- **Mon PM · Lower body** — Squat 2×3 and deadlift 1×3 easy.
+**Mon PM · Lower body**
 
-- **Tue AM · Easy run** — 50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.
+Taper · Keep the session short.
 
-- **Wed AM · Optional swim** — Easy technique swim
+1. Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.
+2. Back squat · 2×3 easy · Rest 3 min
+3. Deadlift · 1×3 easy · Rest 3 min
+4. Stop after the main lifts. No accessories this taper week.
 
-- **Wed PM · Heavy bench** — One single at RPE 8 + 2×2 at 80 kg. Keep the top set at RPE ≤8.
+**Tue AM · Easy run** — 50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.
 
-- **Thu AM · Easy run** — 50 min · HR ≤162.
+**Wed AM · Optional swim** — Easy technique swim
 
-- **Fri PM · Power bench** — 3×2 at 55 kg. Pause one second, then press fast. Stop if speed drops. No accessories.
+**Wed PM · Heavy bench**
 
-- **Fri PM · Optional bike** — Submaximal check · repeat a steady effort on the same bike and record power, HR and effort
+Taper · Keep the session short.
 
-- **Sat AM · Long run** — 90 min easy · HR ≤162.
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench top set · 1×1 at RPE 8 · RPE ≤8 · Rest 3–4 min
+3. Bench back-offs · 2×2 at 80 kg · Rest 2–3 min
 
-- **Sun PM · Light bench** — 2×3 at 65 kg.
+**Thu AM · Easy run** — 50 min · HR ≤162.
+
+**Fri PM · Power bench**
+
+Taper · Keep the session short.
+
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Paused bench · 3×2 at 55 kg · Rest 90 s
+3. Pause 1 s on the chest. End the set if speed drops.
+4. Finish here. No accessories.
+
+**Fri PM · Optional bike** — Submaximal check · repeat a steady effort on the same bike and record power, HR and effort
+
+**Sat AM · Long run** — 90 min easy · HR ≤162.
+
+**Sun PM · Light bench**
+
+Taper · Keep the session short.
+
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Bench press · 2×3 at 65 kg · Rest 3 min
+3. Keep all reps fast. No accessories.
 
 ## Feb 8–14 · Test week
 
-- **Mon PM · Rest** — Rest.
+**Mon PM · Rest** — Rest.
 
-- **Tue AM · Easy run** — 30 min · HR ≤162.
+**Tue AM · Easy run** — 30 min · HR ≤162.
 
-- **Wed AM · Optional swim** — Optional easy swim or rest
+**Wed AM · Optional swim** — Optional easy swim or rest
 
-- **Wed PM · Bench primer** — 2×2 at 70 kg. Fast reps only.
+**Wed PM · Bench primer**
 
-- **Thu AM · Easy run** — 30 min · HR ≤162.
+Test week · Avoid extra pressing.
 
-- **Fri PM · Power bench** — 2×2 at 50 kg. Pause one second, then press fast. Stop if speed drops. No accessories.
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+2. Bench primer · 2×2 at 70 kg · Rest 2 min
+3. Finish after two fast sets. No accessories.
 
-- **Fri PM · Optional bike** — Optional easy spin or rest
+**Thu AM · Easy run** — 30 min · HR ≤162.
 
-- **Sat AM · Long run** — 60 min easy · HR ≤162.
+**Fri PM · Power bench**
 
-- **Sun PM · Bench test** — Warm up with a spotter or safeties. Try 90 kg, then 95 if smooth. Attempt 100 only if 95 moves well. Defer if needed.
+Test week · Avoid extra pressing.
+
+1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
+2. Paused bench · 2×2 at 50 kg · Rest 90 s
+3. Pause 1 s on the chest. End the set if speed drops.
+4. Finish here. No accessories.
+
+**Fri PM · Optional bike** — Optional easy spin or rest
+
+**Sat AM · Long run** — 60 min easy · HR ≤162.
+
+**Sun PM · Bench test**
+
+Test week · Avoid extra pressing.
+
+1. Set safeties or use a spotter. Defer the test if warm-ups are unusually hard.
+2. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.
+3. Last warm-ups · 75 kg × 1, then 82.5 kg × 1 · Rest 2–3 min
+4. Opener · 90 kg × 1 · Rest 3–5 min
+5. If smooth · 95 kg × 1 · Rest 3–5 min
+6. Only if 95 moved cleanly · 100 kg × 1. Stop after the attempt.

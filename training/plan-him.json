@@ -4098,8 +4098,21 @@
        {
         "title": "Light bench + legs",
         "sport": "strength",
-        "detail": "2×5 at 50–55 kg. Add two easy sets each of squats and hinges if comfortable.",
-        "slot": "PM"
+        "detail": "Bench 2×5 at 50–55 kg, then two easy sets each of squats and deadlifts. Skip sore movements.",
+        "slot": "PM",
+        "lines": [
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Bench press · 2×5 at 50–55 kg · Rest 2 min",
+         "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
+         "Back squat · 2×5 at RPE 6 · Rest 3 min",
+         "Deadlift · 2×3 at RPE 6 · Rest 3 min",
+         "Optional step-up · Bodyweight 2×6/leg · Rest 90 s",
+         "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
+         "Optional calf raise · 2×10 easy · Rest 60 s",
+         "Tibialis raise · 2×15 · Rest 60 s",
+         "Side plank · 2×30 s/side · Rest 30 s"
+        ],
+        "guide": "Recovery · Keep four reps in reserve. Skip anything uncomfortable."
        }
       ]
      },
@@ -4121,7 +4134,16 @@
         "title": "Power bench",
         "sport": "strength",
         "detail": "3×3 at 50 kg. Pause one second, then press fast. Stop if speed drops. Before travel.",
-        "slot": "AM"
+        "slot": "AM",
+        "lines": [
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Paused bench · 3×3 at 50 kg · Pause 1 s, press fast · Rest 90 s",
+         "Pull-up · 3×5 with bodyweight or +5 kg · Rest 2 min",
+         "Seated cable row · 2×12 at RPE 6 · Rest 90 s",
+         "Face pull · 2×12 easy · Rest 60 s",
+         "Incline dumbbell curl · 2×10 easy · Rest 60 s"
+        ],
+        "guide": "Recovery · Keep four reps in reserve. Skip anything uncomfortable."
        }
       ]
      },
@@ -4142,8 +4164,16 @@
        {
         "title": "Hotel bench",
         "sport": "strength",
-        "detail": "2×5 at 60 kg if equipped. Without a bench, do 2 easy sets of push-ups or rest.",
-        "slot": "PM"
+        "detail": "Optional hotel session · Keep four reps in reserve or rest if travelling. Bench 2×5 if equipped.",
+        "slot": "PM",
+        "lines": [
+         "Warm-up · Arm circles and easy squats, then 5 easy push-ups.",
+         "Choose one press · Bench after light ramp sets, 2×5 at 60 kg, or 2×8–12 easy push-ups · Rest 90 s",
+         "Dumbbell or band row if available · 2×10/side · Rest 60 s",
+         "Bodyweight split squat · 2×8/leg · Rest 60 s",
+         "Single-leg calf raise · 2×12/side · Rest 45 s"
+        ],
+        "guide": "Recovery · Keep four reps in reserve. Skip anything uncomfortable."
        }
       ]
      }
@@ -4169,11 +4199,16 @@
         "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
         "slot": "PM",
         "lines": [
-         "Step-ups and step-downs 2×8 each side",
-         "Calves 3×10–15",
-         "Tibialis raises 2×15",
-         "Side plank 2×30 s"
-        ]
+         "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
+         "Back squat · 3×5 at RPE 6–7 · Rest 3 min",
+         "Deadlift · 2×3 at RPE 6–7 · Rest 3 min",
+         "Dumbbell step-up · 2×8/leg · Rest 90 s",
+         "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
+         "Standing calf raise · 3×10–15 · Rest 60 s",
+         "Tibialis raise · 2×15 · Rest 60 s",
+         "Side plank · 2×30 s/side · Rest 30 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      },
@@ -4197,12 +4232,17 @@
         "detail": "80 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 3×4–6",
-         "Rows 3×8–12",
-         "DB shoulder press 2×8–10",
-         "Face pulls 2×12–15",
-         "Curls and triceps 2×10 each"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench top set · 80 kg × 3 · RPE ≤8 · Rest 3–4 min",
+         "Bench back-offs · 3×8 at 70 kg · Rest 2–3 min",
+         "Weighted pull-up · 3×4–6 · Rest 2 min",
+         "Wide-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Seated dumbbell shoulder press · 2×8–10 · Rest 2 min",
+         "Face pull · 2×12–15 · Rest 60 s",
+         "Incline dumbbell curl · 2×10 · Rest 60 s",
+         "Overhead cable triceps extension · 2×10 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        },
        {
         "sport": "swim",
@@ -4232,8 +4272,12 @@
         "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
         "slot": "PM",
         "lines": [
-         "Optional band rows 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Paused bench · 6×3 at 60 kg · Rest 90 s",
+         "Pause 1 s on the chest. End the set if speed drops.",
+         "Optional band row · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      },
@@ -4257,12 +4301,15 @@
         "detail": "4×5 at 75 kg.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 1×5 + 3×6",
-         "Rows 3×8–12",
-         "Incline DB press 2×8–10",
-         "Lateral raises 2×12",
-         "Rear delts 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench press · 4×5 at 75 kg · Rest 3 min",
+         "Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min",
+         "V-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Incline dumbbell press · 2×8–10 · Rest 2 min",
+         "Seated lateral raise · 2×12 · Rest 60 s",
+         "Rear-delt fly · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      }
@@ -4287,11 +4334,16 @@
         "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
         "slot": "PM",
         "lines": [
-         "Step-ups and step-downs 2×8 each side",
-         "Calves 3×10–15",
-         "Tibialis raises 2×15",
-         "Side plank 2×30 s"
-        ]
+         "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
+         "Back squat · 3×5 at RPE 6–7 · Rest 3 min",
+         "Deadlift · 2×3 at RPE 6–7 · Rest 3 min",
+         "Dumbbell step-up · 2×8/leg · Rest 90 s",
+         "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
+         "Standing calf raise · 3×10–15 · Rest 60 s",
+         "Tibialis raise · 2×15 · Rest 60 s",
+         "Side plank · 2×30 s/side · Rest 30 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      },
@@ -4315,12 +4367,17 @@
         "detail": "82.5 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 3×4–6",
-         "Rows 3×8–12",
-         "DB shoulder press 2×8–10",
-         "Face pulls 2×12–15",
-         "Curls and triceps 2×10 each"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench top set · 82.5 kg × 3 · RPE ≤8 · Rest 3–4 min",
+         "Bench back-offs · 3×8 at 70 kg · Rest 2–3 min",
+         "Weighted pull-up · 3×4–6 · Rest 2 min",
+         "Wide-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Seated dumbbell shoulder press · 2×8–10 · Rest 2 min",
+         "Face pull · 2×12–15 · Rest 60 s",
+         "Incline dumbbell curl · 2×10 · Rest 60 s",
+         "Overhead cable triceps extension · 2×10 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        },
        {
         "sport": "swim",
@@ -4350,8 +4407,12 @@
         "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
         "slot": "PM",
         "lines": [
-         "Optional band rows 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Paused bench · 6×3 at 60 kg · Rest 90 s",
+         "Pause 1 s on the chest. End the set if speed drops.",
+         "Optional band row · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        },
        {
         "sport": "bike",
@@ -4381,12 +4442,15 @@
         "detail": "4×5 at 75 kg.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 1×5 + 3×6",
-         "Rows 3×8–12",
-         "Incline DB press 2×8–10",
-         "Lateral raises 2×12",
-         "Rear delts 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench press · 4×5 at 75 kg · Rest 3 min",
+         "Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min",
+         "V-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Incline dumbbell press · 2×8–10 · Rest 2 min",
+         "Seated lateral raise · 2×12 · Rest 60 s",
+         "Rear-delt fly · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      }
@@ -4411,11 +4475,16 @@
         "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
         "slot": "PM",
         "lines": [
-         "Step-ups and step-downs 2×8 each side",
-         "Calves 3×10–15",
-         "Tibialis raises 2×15",
-         "Side plank 2×30 s"
-        ]
+         "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
+         "Back squat · 3×5 at RPE 6–7 · Rest 3 min",
+         "Deadlift · 2×3 at RPE 6–7 · Rest 3 min",
+         "Dumbbell step-up · 2×8/leg · Rest 90 s",
+         "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
+         "Standing calf raise · 3×10–15 · Rest 60 s",
+         "Tibialis raise · 2×15 · Rest 60 s",
+         "Side plank · 2×30 s/side · Rest 30 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      },
@@ -4439,12 +4508,17 @@
         "detail": "85 × 2 + 3×8 at 70–72.5 kg. Keep the top set at RPE ≤8.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 3×4–6",
-         "Rows 3×8–12",
-         "DB shoulder press 2×8–10",
-         "Face pulls 2×12–15",
-         "Curls and triceps 2×10 each"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench top set · 85 kg × 2 · RPE ≤8 · Rest 3–4 min",
+         "Bench back-offs · 3×8 at 70–72.5 kg · Rest 2–3 min",
+         "Weighted pull-up · 3×4–6 · Rest 2 min",
+         "Wide-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Seated dumbbell shoulder press · 2×8–10 · Rest 2 min",
+         "Face pull · 2×12–15 · Rest 60 s",
+         "Incline dumbbell curl · 2×10 · Rest 60 s",
+         "Overhead cable triceps extension · 2×10 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        },
        {
         "sport": "swim",
@@ -4474,8 +4548,12 @@
         "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
         "slot": "PM",
         "lines": [
-         "Optional band rows 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Paused bench · 6×3 at 60 kg · Rest 90 s",
+         "Pause 1 s on the chest. End the set if speed drops.",
+         "Optional band row · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        },
        {
         "sport": "bike",
@@ -4505,12 +4583,15 @@
         "detail": "4×5 at 77.5 kg.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 1×5 + 3×6",
-         "Rows 3×8–12",
-         "Incline DB press 2×8–10",
-         "Lateral raises 2×12",
-         "Rear delts 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench press · 4×5 at 77.5 kg · Rest 3 min",
+         "Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min",
+         "V-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Incline dumbbell press · 2×8–10 · Rest 2 min",
+         "Seated lateral raise · 2×12 · Rest 60 s",
+         "Rear-delt fly · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      }
@@ -4535,11 +4616,16 @@
         "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
         "slot": "PM",
         "lines": [
-         "Step-ups and step-downs 2×8 each side",
-         "Calves 3×10–15",
-         "Tibialis raises 2×15",
-         "Side plank 2×30 s"
-        ]
+         "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
+         "Back squat · 3×5 at RPE 6–7 · Rest 3 min",
+         "Deadlift · 2×3 at RPE 6–7 · Rest 3 min",
+         "Dumbbell step-up · 2×8/leg · Rest 90 s",
+         "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
+         "Standing calf raise · 3×10–15 · Rest 60 s",
+         "Tibialis raise · 2×15 · Rest 60 s",
+         "Side plank · 2×30 s/side · Rest 30 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      },
@@ -4563,12 +4649,17 @@
         "detail": "85 × 3 + 3×8 at 72.5 kg. Keep the top set at RPE ≤8.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 3×4–6",
-         "Rows 3×8–12",
-         "DB shoulder press 2×8–10",
-         "Face pulls 2×12–15",
-         "Curls and triceps 2×10 each"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench top set · 85 kg × 3 · RPE ≤8 · Rest 3–4 min",
+         "Bench back-offs · 3×8 at 72.5 kg · Rest 2–3 min",
+         "Weighted pull-up · 3×4–6 · Rest 2 min",
+         "Wide-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Seated dumbbell shoulder press · 2×8–10 · Rest 2 min",
+         "Face pull · 2×12–15 · Rest 60 s",
+         "Incline dumbbell curl · 2×10 · Rest 60 s",
+         "Overhead cable triceps extension · 2×10 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        },
        {
         "sport": "swim",
@@ -4598,8 +4689,12 @@
         "detail": "6×3 at 60–62.5 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
         "slot": "PM",
         "lines": [
-         "Optional band rows 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Paused bench · 6×3 at 60–62.5 kg · Rest 90 s",
+         "Pause 1 s on the chest. End the set if speed drops.",
+         "Optional band row · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        },
        {
         "sport": "bike",
@@ -4629,12 +4724,15 @@
         "detail": "4×5 at 77.5–80 kg.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 1×5 + 3×6",
-         "Rows 3×8–12",
-         "Incline DB press 2×8–10",
-         "Lateral raises 2×12",
-         "Rear delts 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench press · 4×5 at 77.5–80 kg · Rest 3 min",
+         "Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min",
+         "V-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Incline dumbbell press · 2×8–10 · Rest 2 min",
+         "Seated lateral raise · 2×12 · Rest 60 s",
+         "Rear-delt fly · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      }
@@ -4659,11 +4757,16 @@
         "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
         "slot": "PM",
         "lines": [
-         "Step-ups and step-downs 2×8 each side",
-         "Calves 3×10–15",
-         "Tibialis raises 2×15",
-         "Side plank 2×30 s"
-        ]
+         "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
+         "Back squat · 3×5 at RPE 6–7 · Rest 3 min",
+         "Deadlift · 2×3 at RPE 6–7 · Rest 3 min",
+         "Dumbbell step-up · 2×8/leg · Rest 90 s",
+         "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
+         "Standing calf raise · 3×10–15 · Rest 60 s",
+         "Tibialis raise · 2×15 · Rest 60 s",
+         "Side plank · 2×30 s/side · Rest 30 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      },
@@ -4687,11 +4790,16 @@
         "detail": "One single at 87.5–90 + 3×3 at 77.5 kg. Keep the top set at RPE ≤8.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 3×4–6",
-         "Rows 3×8–12",
-         "Face pulls 2×12–15",
-         "Curls and triceps 2×10 each"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench top set · 1×1 at 87.5–90 kg · RPE ≤8 · Rest 3–4 min",
+         "Bench back-offs · 3×3 at 77.5 kg · Rest 2–3 min",
+         "Weighted pull-up · 3×4–6 · Rest 2 min",
+         "Wide-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Face pull · 2×12–15 · Rest 60 s",
+         "Incline dumbbell curl · 2×10 · Rest 60 s",
+         "Overhead cable triceps extension · 2×10 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        },
        {
         "sport": "swim",
@@ -4721,8 +4829,12 @@
         "detail": "4×2 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
         "slot": "PM",
         "lines": [
-         "Optional band rows 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Paused bench · 4×2 at 60 kg · Rest 90 s",
+         "Pause 1 s on the chest. End the set if speed drops.",
+         "Optional band row · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        },
        {
         "sport": "bike",
@@ -4752,11 +4864,14 @@
         "detail": "3×3 at 80–82.5 kg.",
         "slot": "PM",
         "lines": [
-         "Weighted pull-ups 1×5 + 3×6",
-         "Rows 3×8–12",
-         "Lateral raises 2×12",
-         "Rear delts 2×12"
-        ]
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench press · 3×3 at 80–82.5 kg · Rest 3 min",
+         "Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min",
+         "V-grip seated cable row · 3×8–12 · Rest 90 s",
+         "Seated lateral raise · 2×12 · Rest 60 s",
+         "Rear-delt fly · 2×12 · Rest 60 s"
+        ],
+        "guide": "Choose accessory weights with two reps in reserve."
        }
       ]
      }
@@ -4779,7 +4894,14 @@
         "title": "Lower body",
         "sport": "strength",
         "detail": "Squat 2×3 and deadlift 1×3 easy.",
-        "slot": "PM"
+        "slot": "PM",
+        "lines": [
+         "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
+         "Back squat · 2×3 easy · Rest 3 min",
+         "Deadlift · 1×3 easy · Rest 3 min",
+         "Stop after the main lifts. No accessories this taper week."
+        ],
+        "guide": "Taper · Keep the session short."
        }
       ]
      },
@@ -4801,7 +4923,13 @@
         "title": "Heavy bench",
         "sport": "strength",
         "detail": "One single at RPE 8 + 2×2 at 80 kg. Keep the top set at RPE ≤8.",
-        "slot": "PM"
+        "slot": "PM",
+        "lines": [
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench top set · 1×1 at RPE 8 · RPE ≤8 · Rest 3–4 min",
+         "Bench back-offs · 2×2 at 80 kg · Rest 2–3 min"
+        ],
+        "guide": "Taper · Keep the session short."
        },
        {
         "sport": "swim",
@@ -4829,7 +4957,14 @@
         "title": "Power bench",
         "sport": "strength",
         "detail": "3×2 at 55 kg. Pause one second, then press fast. Stop if speed drops. No accessories.",
-        "slot": "PM"
+        "slot": "PM",
+        "lines": [
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Paused bench · 3×2 at 55 kg · Rest 90 s",
+         "Pause 1 s on the chest. End the set if speed drops.",
+         "Finish here. No accessories."
+        ],
+        "guide": "Taper · Keep the session short."
        },
        {
         "sport": "bike",
@@ -4857,7 +4992,13 @@
         "title": "Light bench",
         "sport": "strength",
         "detail": "2×3 at 65 kg.",
-        "slot": "PM"
+        "slot": "PM",
+        "lines": [
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Bench press · 2×3 at 65 kg · Rest 3 min",
+         "Keep all reps fast. No accessories."
+        ],
+        "guide": "Taper · Keep the session short."
        }
       ]
      }
@@ -4902,7 +5043,13 @@
         "title": "Bench primer",
         "sport": "strength",
         "detail": "2×2 at 70 kg. Fast reps only.",
-        "slot": "PM"
+        "slot": "PM",
+        "lines": [
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Bench primer · 2×2 at 70 kg · Rest 2 min",
+         "Finish after two fast sets. No accessories."
+        ],
+        "guide": "Test week · Avoid extra pressing."
        },
        {
         "sport": "swim",
@@ -4930,7 +5077,14 @@
         "title": "Power bench",
         "sport": "strength",
         "detail": "2×2 at 50 kg. Pause one second, then press fast. Stop if speed drops. No accessories.",
-        "slot": "PM"
+        "slot": "PM",
+        "lines": [
+         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+         "Paused bench · 2×2 at 50 kg · Rest 90 s",
+         "Pause 1 s on the chest. End the set if speed drops.",
+         "Finish here. No accessories."
+        ],
+        "guide": "Test week · Avoid extra pressing."
        },
        {
         "sport": "bike",
@@ -4958,7 +5112,16 @@
         "title": "Bench test",
         "sport": "strength",
         "detail": "Warm up with a spotter or safeties. Try 90 kg, then 95 if smooth. Attempt 100 only if 95 moves well. Defer if needed.",
-        "slot": "PM"
+        "slot": "PM",
+        "lines": [
+         "Set safeties or use a spotter. Defer the test if warm-ups are unusually hard.",
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+         "Last warm-ups · 75 kg × 1, then 82.5 kg × 1 · Rest 2–3 min",
+         "Opener · 90 kg × 1 · Rest 3–5 min",
+         "If smooth · 95 kg × 1 · Rest 3–5 min",
+         "Only if 95 moved cleanly · 100 kg × 1. Stop after the attempt."
+        ],
+        "guide": "Test week · Avoid extra pressing."
        }
       ]
      }
@@ -5029,11 +5192,16 @@
       "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
       "slot": "PM",
       "lines": [
-       "Step-ups and step-downs 2×8 each side",
-       "Calves 3×10–15",
-       "Tibialis raises 2×15",
-       "Side plank 2×30 s"
-      ]
+       "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
+       "Back squat · 3×5 at RPE 6–7 · Rest 3 min",
+       "Deadlift · 2×3 at RPE 6–7 · Rest 3 min",
+       "Dumbbell step-up · 2×8/leg · Rest 90 s",
+       "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
+       "Standing calf raise · 3×10–15 · Rest 60 s",
+       "Tibialis raise · 2×15 · Rest 60 s",
+       "Side plank · 2×30 s/side · Rest 30 s"
+      ],
+      "guide": "Choose accessory weights with two reps in reserve."
      }
     ]
    },
@@ -5057,12 +5225,17 @@
       "detail": "82.5 × 3 + 3×8 at 70 kg. Keep the top set at RPE ≤8.",
       "slot": "PM",
       "lines": [
-       "Weighted pull-ups 3×4–6",
-       "Rows 3×8–12",
-       "DB shoulder press 2×8–10",
-       "Face pulls 2×12–15",
-       "Curls and triceps 2×10 each"
-      ]
+       "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+       "Bench top set · 82.5 kg × 3 · RPE ≤8 · Rest 3–4 min",
+       "Bench back-offs · 3×8 at 70 kg · Rest 2–3 min",
+       "Weighted pull-up · 3×4–6 · Rest 2 min",
+       "Wide-grip seated cable row · 3×8–12 · Rest 90 s",
+       "Seated dumbbell shoulder press · 2×8–10 · Rest 2 min",
+       "Face pull · 2×12–15 · Rest 60 s",
+       "Incline dumbbell curl · 2×10 · Rest 60 s",
+       "Overhead cable triceps extension · 2×10 · Rest 60 s"
+      ],
+      "guide": "Choose accessory weights with two reps in reserve."
      },
      {
       "sport": "swim",
@@ -5092,8 +5265,12 @@
       "detail": "6×3 at 60 kg. Pause one second, then press fast. Stop if speed drops. Allow 25–35 min.",
       "slot": "PM",
       "lines": [
-       "Optional band rows 2×12"
-      ]
+       "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
+       "Paused bench · 6×3 at 60 kg · Rest 90 s",
+       "Pause 1 s on the chest. End the set if speed drops.",
+       "Optional band row · 2×12 · Rest 60 s"
+      ],
+      "guide": "Choose accessory weights with two reps in reserve."
      },
      {
       "sport": "bike",
@@ -5123,12 +5300,15 @@
       "detail": "4×5 at 75 kg.",
       "slot": "PM",
       "lines": [
-       "Weighted pull-ups 1×5 + 3×6",
-       "Rows 3×8–12",
-       "Incline DB press 2×8–10",
-       "Lateral raises 2×12",
-       "Rear delts 2×12"
-      ]
+       "Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.",
+       "Bench press · 4×5 at 75 kg · Rest 3 min",
+       "Weighted pull-up · 1×5, reduce load for 3×6 · Rest 2 min",
+       "V-grip seated cable row · 3×8–12 · Rest 90 s",
+       "Incline dumbbell press · 2×8–10 · Rest 2 min",
+       "Seated lateral raise · 2×12 · Rest 60 s",
+       "Rear-delt fly · 2×12 · Rest 60 s"
+      ],
+      "guide": "Choose accessory weights with two reps in reserve."
      }
     ]
    }

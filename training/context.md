@@ -6,7 +6,7 @@ This file is the live state document. Update it after every session or at minimu
 
 ## Current State
 
-Use [eight-week-plan.md](eight-week-plan.md) and [periodisation-plan.md](periodisation-plan.md) v3.1 for dated sessions, 2027 and age priorities. These supersede the old forecasts, PDF and automatic cut.
+Use [eight-week-plan.md](eight-week-plan.md) and [periodisation-plan.md](periodisation-plan.md) v3.2 for dated sessions, 2027 and age priorities. These supersede the old forecasts, PDF and automatic cut.
 
 | Field | Value |
 |-------|-------|
@@ -23,13 +23,13 @@ Use [eight-week-plan.md](eight-week-plan.md) and [periodisation-plan.md](periodi
 
 ## Race Calendar — revised 2026-08-09 (Procam Slam cancelled)
 
-**Pivot:** dropped the Procam Slam; now training directly for the Goa 70.3 half-ironman. No runs past 21k for the foreseeable future. See `CLAUDE.md` Goals for detail.
+**Pivot:** dropped the Procam Slam; now training directly for the Busselton 70.3 half-ironman. No runs past 21k for the foreseeable future. See `CLAUDE.md` Goals for detail.
 
 | # | Race | Date | Notes |
 |---|------|------|-------|
 | 1 | **Bangalore Half Marathon** | **Dec 20, 2026** (moved from Dec 13) | Near-term focus. Local, ideal temp, no travel. |
 | — | Bench 1RM test | ~Feb 8–14, 2027 | Strength goal (100 kg) still stands. |
-| A | **Goa 70.3 (half-ironman)** | ~Nov 2027 (TBD) | Provisional first finish. Confirm the date before taper. |
+| A | **Busselton 70.3 (half-ironman)** | Dec 5, 2027 (provisional) | Review Doha Mar 27 after its inaugural race. |
 | opt | Sprinkled HM / 10k tune-ups | TBD | Optional road races en route to the HIM. |
 
 ~~Vedanta Delhi HM (Oct 18) · Kolkata 25k (Dec 20) · Mumbai Marathon (Jan 17) · TCS 10k (Apr 25)~~ — **cancelled with the Procam Slam.**
@@ -72,7 +72,7 @@ Use [eight-week-plan.md](eight-week-plan.md) and [periodisation-plan.md](periodi
 | Easy/long HR cap | ~162 bpm (70% HRR), aim avg 150–158. Individualised Jul 23 off observed max ~203 / RHR 62 (was flat 150). See plan.md. |
 | Watch note | VO₂max **46.7** (Oct 7), LTHR 181, LT pace 5:24 (app; API reads 5:08 — trust app), endurance score 5,294. Runs programmed by Garmin Coach. |
 | Current running zones | See plan.md Running Zones + database.json |
-| Next race | Goa 70.3, ~Nov 2027. Bangalore HM done Dec 20 (2:06:37 over ~20.4 km, VDOT ~32.8) |
+| Next race | Busselton 70.3, Dec 5, 2027 (provisional). Bangalore HM done Dec 20 (2:06:37 over ~20.4 km, VDOT ~32.8) |
 
 ## Swimming Status
 

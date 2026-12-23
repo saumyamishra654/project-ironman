@@ -1,12 +1,12 @@
 # Project Ironman · 2027–2036
 
-Version 3.1 · December 22, 2026
+Version 3.2 · December 23, 2026
 
 Choose the result, identify what it requires, test the biggest unknown and design the next block around it. Change the route or date when evidence changes. The lifetime goal stays put.
 
 ## 2027 · age 22 to 23
 
-Bench 100 kg first, then running development and a provisional Goa 70.3 in November. Use [the eight-week schedule](eight-week-plan.md). Maintenance through the bench block. No automatic cut. Drop optional swims and rides first if recovery slips.
+Bench 100 kg first, then running development and a provisional [IRONMAN 70.3 Western Australia](https://www.margaretriver.com/event/2027-ironman-western-australia/) in Busselton on Sunday, December 5, 2027. Use [the eight-week schedule](eight-week-plan.md). Maintenance through the bench block. No automatic cut. Drop optional swims and rides first if recovery slips.
 
 ### Dec 21 – Feb 14 · Bench 100 + aerobic base (8 weeks)
 
@@ -22,7 +22,7 @@ Build toward four runs and 30–40 km. One controlled tempo or fartlek, two easy
 
 Measured 5K targeting 26:00, stretch sub-25. Recheck threshold, bench retention, bike power and swim CSS.
 
-Review sleep, strength and weight trend before considering a cut. Keep maintenance if quality is slipping.
+Mar 27 · Review Doha after its Mar 20 debut. Check wind, swim conditions, bike congestion, aid stations, transitions, bike travel from Bengaluru and whether a 2028 edition is announced. Keep Busselton unless we explicitly switch. Review sleep, strength and weight trend before considering a cut. Keep maintenance if quality is slipping.
 
 ### Apr 26 – Jun 20 · Cycling + speed assessment (8 weeks)
 
@@ -40,27 +40,27 @@ Continuous 2 km swim, comfortable 70–80 km ride and a controlled short run off
 
 Only extend the ride if the following run and next training week remain manageable.
 
-### Aug 16 – Oct 10 · 70.3 race preparation (8 weeks)
+### Aug 16 – Nov 7 · Busselton race build (12 weeks)
 
-Build toward 10–13 h if tolerated. Three swims, three rides, three runs including one brick, two short lifts and Monday recovery.
+Build toward 10–13 h only if sustainable. Alternate build and lighter weeks. Three swims, three rides, three runs including a brick, two short lifts and Monday recovery.
 
-Rehearse equipment, transitions, fuelling, heat and supervised open water. Compare brick pace with fresh running.
+Practise steady power on flat roads, crosswind handling, fuelling and supervised open-water swimming in a wetsuit. Rehearse a controlled run after a long ride.
 
-Set a Goa split budget from measured swim, ride and brick results. Keep completion first.
+Set a split budget using actual swim, bike and brick results. Prioritise a controlled first finish. Confirm the bike allowance, Perth transfer and accommodation near the foreshore.
 
-### Oct 11 – race day · Race preparation + taper (Date dependent)
+### Nov 8 – Dec 5 · Final rehearsals + race (4 weeks)
 
-Anchor to the confirmed Goa date. Complete key rehearsals, then reduce volume while keeping short familiar efforts.
+Nov 8–21 · Finish key rehearsals and confirm race equipment and nutrition. Nov 22–Dec 5 · Reduce volume and keep short familiar efforts.
 
-Confirm equipment, pacing and nutrition. Race for a controlled first finish.
+Race week · Allow time for the Perth–Busselton transfer, bike assembly, course familiarisation and a practice swim if offered. Check the athlete guide for check-in times.
 
-Goa is provisional. If unavailable, use an equivalent supported event or rehearsal and move the taper.
+Sun Dec 5 · IRONMAN 70.3 Western Australia, Busselton (provisional). Start conservatively in Geographe Bay, hold steady effort into the wind and build into the flat run.
 
-### After race – Dec 31 · Recovery + review (Date dependent)
+### Dec 6 – 31 · Recovery + review (26 days)
 
 Recover first. Gradually restore strength and shorter running. Keep easy cycling and swimming.
 
-Reassess the three lifts and, if recovered, race a measured 5K or 10K. Review each triathlon leg.
+Review all three legs. Retest lifts or a short run only if fully recovered. Move testing to January if needed.
 
 Choose the 2028 strength and acceleration blocks from actual results and available time.
 
@@ -96,7 +96,7 @@ Age is the age reached in May. Primary disciplines take separate blocks. Revisit
 | 2035 | 31 | First full Ironman | Maintain | Secondary | Maintain | Primary |
 | 2036 | 32 | Mountain readiness | Maintain | Secondary | Maintain | Primary |
 
-- **2027** — Bench 100 first, then running, then first 70.3. Establish speed baselines.
+- **2027** — Bench 100 first, then running and speed tests. Target Busselton on Dec 5 for the first 70.3. Review Doha on Mar 27.
 - **2028** — Build toward 120 kg bench, 160 kg squat and 200 kg deadlift in separate blocks. Retest starts. Maintain bike skills.
 - **2029** — Give 100 m, 400 m and mile separate race opportunities. Retain strength and an easy aerobic base.
 - **2030** — Convert speed to sustained pace. Target a mile first, then a measured 5K. Maintain cycling.

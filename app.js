@@ -702,7 +702,7 @@
       var rl = el("div", { class: "rl" });
       rl.appendChild(el("span", { class: "pri " + r.priority, text: r.provisional ? "PROVISIONAL" : r.priority === "A" ? "A-RACE" : "TARGET" }));
       rl.appendChild(el("div", { class: "rn", text: r.name }));
-      rl.appendChild(el("div", { class: "rr", text: (r.provisional ? "Nov 2027 · provisional" : fmtDate(r.date)) + " · " + r.role }));
+      rl.appendChild(el("div", { class: "rr", text: (fmtDate(r.date) + (r.provisional ? " · provisional" : "")) + " · " + r.role }));
       race.appendChild(rl);
       var cd = el("div", { class: "cd" });
       cd.appendChild(el("div", { class: "n", text: d > 0 ? (weeks >= 3 ? weeks : d) : "—" }));

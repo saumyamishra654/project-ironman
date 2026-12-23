@@ -25,7 +25,7 @@
 
 ## Athletic Background
 
-- **Swimming — strongest discipline.** State-level background. Technique is *not* a bottleneck; the 1.9 km Goa 70.3 swim is not a limiter. Swim work in the current block is aerobic conditioning/maintenance, not skill acquisition.
+- **Swimming — strongest discipline.** State-level background. Technique is *not* a bottleneck; the 1.9 km Busselton 70.3 swim is not a limiter. Swim work in the current block is aerobic conditioning/maintenance, not skill acquisition.
 - **Strength — well-developed.** Bench: first logged **85×1 on Oct 22 2026** (the earlier "tested 85 kg" in the May 28 baseline has no record and the athlete doesn't recall it; Hevy top before Oct 22 was 80×5); best barbell-bench e1RM **~93 kg** (touched Mar, Jun 30, Jul 27). Targeting a real **100 kg** 1RM (~Feb 2027). **Honest read of the Hevy data (Mar–Aug):** bench e1RM has *oscillated 84–93 kg for 6 months — a maintenance plateau, not progression*, which is expected given the cut + climbing run/swim volume. Working sets have drifted from 80×3 (Jul) to 70–75×6 (Aug) as bodyweight fell ~82→79.5. The 100 kg goal needs barbell-bench intensity/frequency *protected* through the cut, or it slips. Meanwhile the **posterior chain is genuinely progressing** (single-leg RDL and loaded calf work climbing hard through Aug) — directly useful for running durability. Trains as a genuine hybrid athlete; split consolidated to **Posterior / Anterior / Upper** from ~Aug 18.
 - **Running — the developing discipline.** Good raw engine and top-end speed (see physiology), but **aerobic base and running economy are the weak points** — carries lifting mass (80–81 kg) that taxes economy, and historically runs easy efforts too hard. This is the main growth area of the current block.
 
@@ -41,13 +41,13 @@ Monthly run volume (km): Feb ~32 → **Mar ~56 (peak, first 10k)** → **Apr 16 
 
 **Same-course proof (Hosapete ~490m, altitude-controlled):** the single cleanest efficiency data point. **May 25, 2026** here — 7.43k at **7:28/km @ HR 180** (Huawei VO₂max 35), cadence 151, GCT 323 ms. **Sep 12, 2026** here — 8.56k at **6:21/km @ HR 169** (Garmin VO₂max 45), cadence 159 whole-run / **162 running-only**, stride 96 cm, GCT 287 ms. Same ground, both ~30°C: **~67 s/km faster at 11 bpm lower HR in ~3.5 months.** Because altitude and terrain are held constant, the entire delta is fitness — the strongest evidence to date that the engine + economy are genuinely transforming, not just responding to conditions.
 
-## Goals — repriotised 2026-08-09 (Procam Slam cancelled)
+## Goals — updated 2026-12-23 (Procam Slam cancelled)
 
-> **PLAN PIVOT (2026-08-09):** The **Procam Slam is cancelled** — Delhi HM (Oct 18), Kolkata 25k, Mumbai Marathon, and TCS 10k are no longer the training spine. The plan now prepares **directly for the Goa 70.3 half-ironman** (A-race, ~Nov 2027). Road HMs/10ks may be sprinkled in as tune-ups on the way. **No running past 21 km for the foreseeable future** unless a marathon is later chosen — HM is the long-run cap. (Open, deferred idea: race HMs repeatedly to get very good at them as the run leg matures toward the HIM.)
+> **PLAN UPDATE (2026-12-23):** The **Procam Slam is cancelled** — Delhi HM (Oct 18), Kolkata 25k, Mumbai Marathon, and TCS 10k are no longer the training spine. The plan now prepares **directly for the Busselton 70.3 half-ironman** (A-race, Dec 5, 2027 (provisional)). Road HMs/10ks may be sprinkled in as tune-ups on the way. **No running past 21 km for the foreseeable future** unless a marathon is later chosen — HM is the long-run cap. (Open, deferred idea: race HMs repeatedly to get very good at them as the run leg matures toward the HIM.)
 
 | Priority | Goal | Target | When |
 |----------|------|--------|------|
-| 1 (A-race) | **Goa 70.3 half-ironman** | Completion (train directly toward it) | ~Nov 2027 (TBD) |
+| 1 (A-race) | **Busselton 70.3 half-ironman** | Completion (train directly toward it) | Dec 5, 2027 (provisional) |
 | 2 | **Bangalore Half Marathon** (near-term focus / tune-up) | Race well — local, ideal conditions | **Dec 20, 2026** (moved from Dec 13) |
 | 3 | **Bench 1RM** | 100 kg floor / 105 kg reach | ~Feb 2027 |
 | Ongoing | Body composition | Leaner at ~80 → 75 kg | — |

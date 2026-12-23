@@ -4039,9 +4039,9 @@
     "wk": 1,
     "dates": "Dec 21–27",
     "focus": "Recovery",
-    "run": "0 min · 30 min · 30 min",
-    "legs": "Light lower body.",
-    "bench": "Wed 2×5 at 50–55 · Fri 3×3 at 50 · Sun 2×5 at 60 if equipped (kg)",
+    "run": "0 min · 35 min · 45 min",
+    "legs": "Squat 3×5 at 75 kg · Deadlift 2×3 at 100 kg",
+    "bench": "Wed 3×5 at 70 · Fri 5×3 at 60 · Sun 3×5 at 70 if equipped (kg)",
     "walks": "None scheduled",
     "days": [
      {
@@ -4096,23 +4096,23 @@
       "day": "Wed",
       "sessions": [
        {
-        "title": "Light bench + legs",
+        "title": "Bench + legs",
         "sport": "strength",
-        "detail": "Bench 2×5 at 50–55 kg, then two easy sets each of squats and deadlifts. Skip sore movements.",
+        "detail": "Bench 3×5 at 70 kg, squat at 75 kg and deadlift at 100 kg. RPE 6–7.",
         "slot": "PM",
         "lines": [
-         "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
-         "Bench press · 2×5 at 50–55 kg · Rest 2 min",
+         "Bench warm-up · Empty bar × 10, 40 kg × 5, 60 kg × 3 · Rest 60 s",
+         "Bench press · 3×5 at 70 kg · Rest 3 min",
          "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
-         "Back squat · 2×5 at RPE 6 · Rest 3 min",
-         "Deadlift · 2×3 at RPE 6 · Rest 3 min",
-         "Optional step-up · Bodyweight 2×6/leg · Rest 90 s",
+         "Back squat · 3×5 at 75 kg · Rest 3 min",
+         "Deadlift · 2×3 at 100 kg · Rest 3 min",
+         "Dumbbell step-up · 2×6/leg at 12.5 kg per hand · Rest 90 s",
          "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
-         "Optional calf raise · 2×10 easy · Rest 60 s",
-         "Tibialis raise · 2×15 · Rest 60 s",
+         "Standing calf raise (machine) · 2×12 at 50 kg · Rest 60 s",
+         "Tibialis raise · Bodyweight 2×15 · Rest 60 s",
          "Side plank · 2×30 s/side · Rest 30 s"
         ],
-        "guide": "Recovery · Keep four reps in reserve. Skip anything uncomfortable."
+        "guide": "RPE 6–7 · Reduce the load if warm-ups feel heavy. Skip movements that hurt your foot."
        }
       ]
      },
@@ -4122,7 +4122,7 @@
        {
         "title": "Easy run",
         "sport": "run",
-        "detail": "30 min · HR ≤162.",
+        "detail": "35 min easy · HR ≤162. Start gently. Shorten if sore and stop if foot pain returns.",
         "slot": "AM"
        }
       ]
@@ -4133,17 +4133,17 @@
        {
         "title": "Power bench",
         "sport": "strength",
-        "detail": "3×3 at 50 kg. Pause one second, then press fast. Stop if speed drops. Before travel.",
+        "detail": "5×3 at 60 kg if Wednesday went well. Pause one second, press fast. Stop if speed drops.",
         "slot": "AM",
         "lines": [
          "Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.",
-         "Paused bench · 3×3 at 50 kg · Pause 1 s, press fast · Rest 90 s",
+         "Paused bench · 5×3 at 60 kg · Pause 1 s, press fast · Rest 90 s",
          "Pull-up · 3×5 with bodyweight or +5 kg · Rest 2 min",
          "Seated cable row · 2×12 at RPE 6 · Rest 90 s",
          "Face pull · 2×12 easy · Rest 60 s",
          "Incline dumbbell curl · 2×10 easy · Rest 60 s"
         ],
-        "guide": "Recovery · Keep four reps in reserve. Skip anything uncomfortable."
+        "guide": "If Wednesday felt good, use 60 kg. Otherwise go lighter. Stop when bar speed drops."
        }
       ]
      },
@@ -4153,7 +4153,7 @@
        {
         "title": "Easy run",
         "sport": "run",
-        "detail": "30 min easy · HR ≤162.",
+        "detail": "45 min easy · HR ≤162 if Thursday felt good. Otherwise cap at 30 min. Skip if your foot hurts.",
         "slot": "AM"
        }
       ]
@@ -4164,21 +4164,21 @@
        {
         "title": "Hotel bench",
         "sport": "strength",
-        "detail": "Optional hotel session · Keep four reps in reserve or rest if travelling. Bench 2×5 if equipped.",
+        "detail": "Hotel bench 3×5 at 70 kg or three sets of push-ups if no bench is available.",
         "slot": "PM",
         "lines": [
          "Warm-up · Arm circles and easy squats, then 5 easy push-ups.",
-         "Choose one press · Bench after light ramp sets, 2×5 at 60 kg, or 2×8–12 easy push-ups · Rest 90 s",
-         "Dumbbell or band row if available · 2×10/side · Rest 60 s",
+         "Choose one press · Ramp up to bench 3×5 at 70 kg with 3 min rest, or do 3×10–15 push-ups with 90 s rest",
+         "Dumbbell or band row · 3×10/side · Rest 60 s",
          "Bodyweight split squat · 2×8/leg · Rest 60 s",
          "Single-leg calf raise · 2×12/side · Rest 45 s"
         ],
-        "guide": "Recovery · Keep four reps in reserve. Skip anything uncomfortable."
+        "guide": "Aim for RPE 7 if Friday moved well. Go lighter if needed. Keep legs fresh for Monday."
        }
       ]
      }
     ],
-    "note": "Travel week. Sunday bench depends on hotel equipment. Skip it if needed.",
+    "note": "Travel week. Keep both runs easy. Use push-ups if the hotel lacks a bench.",
     "cross": "Recovery"
    },
    {

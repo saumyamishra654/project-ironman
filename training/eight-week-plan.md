@@ -14,43 +14,43 @@ All loads in kg. Top set uses load × reps. Other sets use sets × reps.
 
 **Tue PM · Mobility, 22′** — floor stretches at home, gentle · run dropped (post-race soreness, short sleep) · Legs up the wall 2′ · Cat-cow 1′ · Open books 60 s/side · Half-kneeling hip flexor 60 s/side · Hamstring with towel 60 s/side · Figure-4 glute 60 s/side · Adductor rock-back 45 s/side · Calf at wall 45 s straight + 45 s bent/side, easy on the right · Ankle circles + toe spreads 90 s · Shoulders on a chair 2′ · Child’s pose 3′
 
-**Wed PM · Light bench + legs**
+**Wed PM · Bench + legs**
 
-Recovery · Keep four reps in reserve. Skip anything uncomfortable.
+RPE 6–7 · Reduce the load if warm-ups feel heavy. Skip movements that hurt your foot.
 
-1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
-2. Bench press · 2×5 at 50–55 kg · Rest 2 min
+1. Bench warm-up · Empty bar × 10, 40 kg × 5, 60 kg × 3 · Rest 60 s
+2. Bench press · 3×5 at 70 kg · Rest 3 min
 3. Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.
-4. Back squat · 2×5 at RPE 6 · Rest 3 min
-5. Deadlift · 2×3 at RPE 6 · Rest 3 min
-6. Optional step-up · Bodyweight 2×6/leg · Rest 90 s
+4. Back squat · 3×5 at 75 kg · Rest 3 min
+5. Deadlift · 2×3 at 100 kg · Rest 3 min
+6. Dumbbell step-up · 2×6/leg at 12.5 kg per hand · Rest 90 s
 7. Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s
-8. Optional calf raise · 2×10 easy · Rest 60 s
-9. Tibialis raise · 2×15 · Rest 60 s
+8. Standing calf raise (machine) · 2×12 at 50 kg · Rest 60 s
+9. Tibialis raise · Bodyweight 2×15 · Rest 60 s
 10. Side plank · 2×30 s/side · Rest 30 s
 
-**Thu AM · Easy run** — 30 min · HR ≤162.
+**Thu AM · Easy run** — 35 min easy · HR ≤162. Start gently. Shorten if sore and stop if foot pain returns.
 
 **Fri AM · Power bench**
 
-Recovery · Keep four reps in reserve. Skip anything uncomfortable.
+If Wednesday felt good, use 60 kg. Otherwise go lighter. Stop when bar speed drops.
 
 1. Bench warm-up · Empty bar × 10, then 40 kg × 5. Rest 60 s.
-2. Paused bench · 3×3 at 50 kg · Pause 1 s, press fast · Rest 90 s
+2. Paused bench · 5×3 at 60 kg · Pause 1 s, press fast · Rest 90 s
 3. Pull-up · 3×5 with bodyweight or +5 kg · Rest 2 min
 4. Seated cable row · 2×12 at RPE 6 · Rest 90 s
 5. Face pull · 2×12 easy · Rest 60 s
 6. Incline dumbbell curl · 2×10 easy · Rest 60 s
 
-**Sat AM · Easy run** — 30 min easy · HR ≤162.
+**Sat AM · Easy run** — 45 min easy · HR ≤162 if Thursday felt good. Otherwise cap at 30 min. Skip if your foot hurts.
 
 **Sun PM · Hotel bench**
 
-Recovery · Keep four reps in reserve. Skip anything uncomfortable.
+Aim for RPE 7 if Friday moved well. Go lighter if needed. Keep legs fresh for Monday.
 
 1. Warm-up · Arm circles and easy squats, then 5 easy push-ups.
-2. Choose one press · Bench after light ramp sets, 2×5 at 60 kg, or 2×8–12 easy push-ups · Rest 90 s
-3. Dumbbell or band row if available · 2×10/side · Rest 60 s
+2. Choose one press · Ramp up to bench 3×5 at 70 kg with 3 min rest, or do 3×10–15 push-ups with 90 s rest
+3. Dumbbell or band row · 3×10/side · Rest 60 s
 4. Bodyweight split squat · 2×8/leg · Rest 60 s
 5. Single-leg calf raise · 2×12/side · Rest 45 s
 

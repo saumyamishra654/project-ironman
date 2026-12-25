@@ -4039,7 +4039,7 @@
     "wk": 1,
     "dates": "Dec 21–27",
     "focus": "Recovery",
-    "run": "0 min · 35 min · 45 min",
+    "run": "0 min · 0 min · 45 min · 60 min",
     "legs": "Squat 3×5 at 75 kg · Deadlift 2×3 at 100 kg",
     "bench": "Wed 3×5 at 70 · Fri 5×3 at 60 · Sun 3×5 at 70 if equipped (kg)",
     "walks": "None scheduled",
@@ -4123,7 +4123,8 @@
         "title": "Easy run",
         "sport": "run",
         "detail": "35 min easy · HR ≤162. Start gently. Shorten if sore and stop if foot pain returns.",
-        "slot": "AM"
+        "slot": "AM",
+        "skipped": true
        }
       ]
      },
@@ -4174,11 +4175,17 @@
          "Single-leg calf raise · 2×12/side · Rest 45 s"
         ],
         "guide": "Aim for RPE 7 if Friday moved well. Go lighter if needed. Keep legs fresh for Monday."
+       },
+       {
+        "title": "Easy run",
+        "sport": "run",
+        "slot": "Flexible",
+        "detail": "60 min easy · HR ≤162. Keep it conversational."
        }
       ]
      }
     ],
-    "note": "Travel week. Keep both runs easy. Use push-ups if the hotel lacks a bench.",
+    "note": "Thursday skipped. Saturday up to 45 min, Sunday 60 min easy. Hotel bench if equipped.",
     "cross": "Recovery"
    },
    {

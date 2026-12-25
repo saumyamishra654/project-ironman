@@ -29,7 +29,7 @@ RPE 6–7 · Reduce the load if warm-ups feel heavy. Skip movements that hurt yo
 9. Tibialis raise · Bodyweight 2×15 · Rest 60 s
 10. Side plank · 2×30 s/side · Rest 30 s
 
-**Thu AM · Easy run** — 35 min easy · HR ≤162. Start gently. Shorten if sore and stop if foot pain returns.
+**Thu AM · Easy run (skipped)** — 35 min easy · HR ≤162. Start gently. Shorten if sore and stop if foot pain returns.
 
 **Fri AM · Power bench**
 
@@ -43,6 +43,8 @@ If Wednesday felt good, use 60 kg. Otherwise go lighter. Stop when bar speed dro
 6. Incline dumbbell curl · 2×10 easy · Rest 60 s
 
 **Sat AM · Easy run** — 45 min easy · HR ≤162 if Thursday felt good. Otherwise cap at 30 min. Skip if your foot hurts.
+
+**Sun · Easy run** — 60 min easy · HR ≤162. Keep it conversational.
 
 **Sun PM · Hotel bench**
 

@@ -4192,8 +4192,8 @@
     "wk": 2,
     "dates": "Dec 28 – Jan 3",
     "focus": "Return",
-    "run": "45 min · 45 min · 90 min",
-    "legs": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
+    "run": "60 min · 60 min · 120 min",
+    "legs": "Tuesday · Squat 3×5 at 80 kg and deadlift 2×3 at 110 kg · RPE 6–7.",
     "bench": "Wed 80 × 3 + 3×8 at 70 · Fri 6×3 at 60 · Sun 4×5 at 75 (kg)",
     "walks": "None scheduled",
     "days": [
@@ -4201,21 +4201,10 @@
       "day": "Mon",
       "sessions": [
        {
-        "title": "Lower body",
-        "sport": "strength",
-        "detail": "Squat 3×5 and deadlift 2×3 at RPE 6–7.",
-        "slot": "PM",
-        "lines": [
-         "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
-         "Back squat · 3×5 at RPE 6–7 · Rest 3 min",
-         "Deadlift · 2×3 at RPE 6–7 · Rest 3 min",
-         "Dumbbell step-up · 2×8/leg · Rest 90 s",
-         "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
-         "Standing calf raise · 3×10–15 · Rest 60 s",
-         "Tibialis raise · 2×15 · Rest 60 s",
-         "Side plank · 2×30 s/side · Rest 30 s"
-        ],
-        "guide": "Choose accessory weights with two reps in reserve."
+        "title": "Easy run",
+        "sport": "run",
+        "detail": "60 min easy · HR ≤162. Moved from Tuesday and extended from 45 min.",
+        "slot": "PM"
        }
       ]
      },
@@ -4223,10 +4212,21 @@
       "day": "Tue",
       "sessions": [
        {
-        "title": "Easy run",
-        "sport": "run",
-        "detail": "45 min · HR ≤162.",
-        "slot": "AM"
+        "title": "Lower body",
+        "sport": "strength",
+        "detail": "Tuesday · Squat 3×5 at 80 kg and deadlift 2×3 at 110 kg · RPE 6–7.",
+        "slot": "PM",
+        "lines": [
+         "Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.",
+         "Back squat · 3×5 at 80 kg · Rest 3 min",
+         "Deadlift · 2×3 at 110 kg · Rest 3 min",
+         "Dumbbell step-up · 2×8/leg at 12.5 kg per hand · Rest 90 s",
+         "Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s",
+         "Standing calf raise (machine) · 3×12 at 50 kg · Rest 60 s",
+         "Tibialis raise · 2×15 · Rest 60 s",
+         "Side plank · 2×30 s/side · Rest 30 s"
+        ],
+        "guide": "Adjust the main lifts after warm-ups to stay at RPE 6–7. Leave two reps in reserve on accessories."
        }
       ]
      },
@@ -4265,7 +4265,7 @@
        {
         "title": "Easy run",
         "sport": "run",
-        "detail": "45 min · HR ≤162.",
+        "detail": "60 min easy · HR ≤162. Conversational, no strides.",
         "slot": "AM"
        }
       ]
@@ -4294,7 +4294,7 @@
        {
         "title": "Long run",
         "sport": "run",
-        "detail": "90 min easy · HR ≤162.",
+        "detail": "120 min easy · HR ≤162. Reassess at 90 min and finish early if sore. Stop if foot pain returns.",
         "slot": "AM"
        }
       ]

@@ -58,20 +58,20 @@ Aim for RPE 7 if Friday moved well. Go lighter if needed. Keep legs fresh for Mo
 
 ## Dec 28 – Jan 3 · Return
 
-**Mon PM · Lower body**
+**Mon PM · Easy run** — 60 min easy · HR ≤162. Moved from Tuesday and extended from 45 min.
 
-Choose accessory weights with two reps in reserve.
+**Tue PM · Lower body**
+
+Adjust the main lifts after warm-ups to stay at RPE 6–7. Leave two reps in reserve on accessories.
 
 1. Lower warm-up · Goblet squat 1×8, lunges 1×5/side, then build up with light squat and hinge sets.
-2. Back squat · 3×5 at RPE 6–7 · Rest 3 min
-3. Deadlift · 2×3 at RPE 6–7 · Rest 3 min
-4. Dumbbell step-up · 2×8/leg · Rest 90 s
+2. Back squat · 3×5 at 80 kg · Rest 3 min
+3. Deadlift · 2×3 at 110 kg · Rest 3 min
+4. Dumbbell step-up · 2×8/leg at 12.5 kg per hand · Rest 90 s
 5. Step-down · Bodyweight 2×8/leg, 3 s descent · Rest 60 s
-6. Standing calf raise · 3×10–15 · Rest 60 s
+6. Standing calf raise (machine) · 3×12 at 50 kg · Rest 60 s
 7. Tibialis raise · 2×15 · Rest 60 s
 8. Side plank · 2×30 s/side · Rest 30 s
-
-**Tue AM · Easy run** — 45 min · HR ≤162.
 
 **Wed AM · Optional swim** — Relaxed swim
 
@@ -89,7 +89,7 @@ Choose accessory weights with two reps in reserve.
 8. Incline dumbbell curl · 2×10 · Rest 60 s
 9. Overhead cable triceps extension · 2×10 · Rest 60 s
 
-**Thu AM · Easy run** — 45 min · HR ≤162.
+**Thu AM · Easy run** — 60 min easy · HR ≤162. Conversational, no strides.
 
 **Fri PM · Power bench**
 
@@ -100,7 +100,7 @@ Choose accessory weights with two reps in reserve.
 3. Pause 1 s on the chest. End the set if speed drops.
 4. Optional band row · 2×12 · Rest 60 s
 
-**Sat AM · Long run** — 90 min easy · HR ≤162.
+**Sat AM · Long run** — 120 min easy · HR ≤162. Reassess at 90 min and finish early if sore. Stop if foot pain returns.
 
 **Sun PM · Strength bench**
 

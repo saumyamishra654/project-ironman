@@ -1,6 +1,6 @@
 # Eight weeks · 21 Dec 2026 – 14 Feb 2027
 
-100 kg bench first. Build easy running toward 240 minutes. Add swimming and cycling gradually, dropping them first if recovery slips. Review body composition separately in February.
+Bench target · 100 kg on February 14. Hold 240 easy running minutes in weeks 2–5, then taper to 225, 190 and 115 minutes. Review after the January 2 long run. Add swimming and cycling gradually. Reduce optional cycling first if fatigue builds. Review body composition separately in February.
 
 Wed top set and volume · Fri paused power · Sun strength. All bench loads in kg. Cap top sets at RPE 8 until test day. Hold or reduce loads if reps slow. Friday stays light, with no deadlifts or extra pressing. Easy runs at HR ≤162. No prescribed incline walks. Wednesday swim is optional. Friday bike follows power bench if equipment and energy allow.
 
@@ -129,7 +129,7 @@ Choose accessory weights with two reps in reserve.
 7. Tibialis raise · 2×15 · Rest 60 s
 8. Side plank · 2×30 s/side · Rest 30 s
 
-**Tue AM · Easy run** — 50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.
+**Tue AM · Benchmark run** — 60 min total · 15 min easy, 30 min at HR 158–162, 15 min easy. Use the same flat route and similar conditions. Record pace, HR and effort for the middle 30 min.
 
 **Wed AM · Optional swim** — 1,000–1,200 m easy
 
@@ -147,7 +147,7 @@ Choose accessory weights with two reps in reserve.
 8. Incline dumbbell curl · 2×10 · Rest 60 s
 9. Overhead cable triceps extension · 2×10 · Rest 60 s
 
-**Thu AM · Easy run** — 50 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+**Thu AM · Easy run** — 60 min easy · HR ≤162. Include 4 × 10 s relaxed uphill strides with full walk or jog recovery. Skip if sore.
 
 **Fri PM · Power bench**
 
@@ -160,7 +160,7 @@ Choose accessory weights with two reps in reserve.
 
 **Fri PM · Optional bike** — 30 min easy
 
-**Sat AM · Long run** — 100 min easy · HR ≤162.
+**Sat AM · Long run** — 120 min easy · HR ≤162.
 
 **Sun PM · Strength bench**
 
@@ -189,7 +189,7 @@ Choose accessory weights with two reps in reserve.
 7. Tibialis raise · 2×15 · Rest 60 s
 8. Side plank · 2×30 s/side · Rest 30 s
 
-**Tue AM · Easy run** — 55 min · HR ≤162.
+**Tue AM · Easy run** — 60 min easy · HR ≤162.
 
 **Wed AM · Optional swim** — 1,200–1,500 m easy
 
@@ -207,7 +207,7 @@ Choose accessory weights with two reps in reserve.
 8. Incline dumbbell curl · 2×10 · Rest 60 s
 9. Overhead cable triceps extension · 2×10 · Rest 60 s
 
-**Thu AM · Easy run** — 55 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+**Thu AM · Easy run** — 60 min easy · HR ≤162. Include 6 × 10 s relaxed uphill strides with full walk or jog recovery. Skip if sore.
 
 **Fri PM · Power bench**
 
@@ -220,7 +220,7 @@ Choose accessory weights with two reps in reserve.
 
 **Fri PM · Optional bike** — 40 min easy
 
-**Sat AM · Long run** — 110 min easy · HR ≤162.
+**Sat AM · Long run** — 120 min easy · HR ≤162.
 
 **Sun PM · Strength bench**
 
@@ -249,7 +249,7 @@ Choose accessory weights with two reps in reserve.
 7. Tibialis raise · 2×15 · Rest 60 s
 8. Side plank · 2×30 s/side · Rest 30 s
 
-**Tue AM · Easy run** — 60 min · HR ≤162.
+**Tue AM · Easy run** — 60 min easy · HR ≤162.
 
 **Wed AM · Optional swim** — 1,500 m easy
 
@@ -267,7 +267,7 @@ Choose accessory weights with two reps in reserve.
 8. Incline dumbbell curl · 2×10 · Rest 60 s
 9. Overhead cable triceps extension · 2×10 · Rest 60 s
 
-**Thu AM · Easy run** — 60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+**Thu AM · Easy run** — 60 min easy · HR ≤162. Include 6 × 10 s relaxed uphill strides with full walk or jog recovery. Skip if sore.
 
 **Fri PM · Power bench**
 
@@ -280,7 +280,7 @@ Choose accessory weights with two reps in reserve.
 
 **Fri PM · Optional bike** — 45 min easy
 
-**Sat AM · Long run** — 120 min easy · HR ≤162.
+**Sat AM · Long run** — 120 min easy · HR ≤162. If fresh, gradually lift the effort over the last 20 min while staying at or below 162 bpm.
 
 **Sun PM · Strength bench**
 
@@ -309,7 +309,7 @@ Choose accessory weights with two reps in reserve.
 7. Tibialis raise · 2×15 · Rest 60 s
 8. Side plank · 2×30 s/side · Rest 30 s
 
-**Tue AM · Easy run** — 60 min · HR ≤162.
+**Tue AM · Easy run** — 60 min easy · HR ≤162.
 
 **Wed AM · Optional swim** — CSS check if ready · timed 400 m and 200 m with full recovery
 
@@ -326,7 +326,7 @@ Choose accessory weights with two reps in reserve.
 7. Incline dumbbell curl · 2×10 · Rest 60 s
 8. Overhead cable triceps extension · 2×10 · Rest 60 s
 
-**Thu AM · Easy run** — 60 min · HR ≤162. Include 4–6 relaxed 10-second hill strides with full recovery.
+**Thu AM · Easy run** — 60 min easy · HR ≤162. Include 4 × 10 s relaxed uphill strides with full walk or jog recovery. Skip if sore.
 
 **Fri PM · Power bench**
 
@@ -339,7 +339,7 @@ Choose accessory weights with two reps in reserve.
 
 **Fri PM · Optional bike** — 45 min easy
 
-**Sat AM · Long run** — 120 min easy · HR ≤162.
+**Sat AM · Long run** — 105 min easy · HR ≤162.
 
 **Sun PM · Strength bench**
 
@@ -363,7 +363,7 @@ Taper · Keep the session short.
 3. Deadlift · 1×3 easy · Rest 3 min
 4. Stop after the main lifts. No accessories this taper week.
 
-**Tue AM · Easy run** — 50 min · HR ≤162. Include 30 min at HR 158–162 on the same route.
+**Tue AM · Benchmark run** — 50 min total · 10 min easy, 30 min at HR 158–162, 10 min easy. Use the same flat route and similar conditions. Record pace, HR and effort for the middle 30 min.
 
 **Wed AM · Optional swim** — Easy technique swim
 
@@ -375,7 +375,7 @@ Taper · Keep the session short.
 2. Bench top set · 1×1 at RPE 8 · RPE ≤8 · Rest 3–4 min
 3. Bench back-offs · 2×2 at 80 kg · Rest 2–3 min
 
-**Thu AM · Easy run** — 50 min · HR ≤162.
+**Thu AM · Easy run** — 50 min easy · HR ≤162.
 
 **Fri PM · Power bench**
 
@@ -402,7 +402,7 @@ Taper · Keep the session short.
 
 **Mon PM · Rest** — Rest.
 
-**Tue AM · Easy run** — 30 min · HR ≤162.
+**Tue AM · Easy run** — 40 min easy · HR ≤162.
 
 **Wed AM · Optional swim** — Optional easy swim or rest
 
@@ -414,7 +414,7 @@ Test week · Avoid extra pressing.
 2. Bench primer · 2×2 at 70 kg · Rest 2 min
 3. Finish after two fast sets. No accessories.
 
-**Thu AM · Easy run** — 30 min · HR ≤162.
+**Thu AM · Easy run** — 30 min easy · HR ≤162.
 
 **Fri PM · Power bench**
 
@@ -427,11 +427,11 @@ Test week · Avoid extra pressing.
 
 **Fri PM · Optional bike** — Optional easy spin or rest
 
-**Sat AM · Long run** — 60 min easy · HR ≤162.
+**Sat AM · Recovery run** — 45 min very easy · HR ≤162. Keep the effort light before Sunday’s bench test.
 
 **Sun PM · Bench test**
 
-Test week · Avoid extra pressing.
+Bench target · 100 kg. Avoid extra pressing.
 
 1. Set safeties or use a spotter. Defer the test if warm-ups are unusually hard.
 2. Bench warm-up · Empty bar × 10, 40 kg × 5, 55 kg × 3, then 65 kg × 1. Rest 60–90 s.

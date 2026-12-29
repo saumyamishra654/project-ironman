@@ -490,7 +490,7 @@
     sec.appendChild(statGrid(P.goals));
     var cards = el("div", { class: "pr-cards" });
     cards.appendChild(bulletCard("Principles", P.principles, "lesson"));
-    cards.appendChild(bulletCard("Nutrition (recomp)", P.nutrition, "good"));
+    cards.appendChild(bulletCard("Nutrition · 81 kg goal", P.nutrition, "good"));
     sec.appendChild(cards);
 
     sec.appendChild(el("h3", { class: "pr-h3", text: "Weekly template" }));

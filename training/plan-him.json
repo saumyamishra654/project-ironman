@@ -519,7 +519,7 @@
    "note": "Race-pace long-run segments, LT cruise work, long continuous swims."
   }
  ],
- "next_phase_note": "After the Bangalore HM: Phase 2 (Dec 21 – Feb 14), recomp at ~82–83 kg. Current weekly layout is on the Current block tab. Bench test Feb 8–14, then the cut Feb 15 – Apr 25 to 76–77.",
+ "next_phase_note": "Dec 21 – Feb 14 · 100 kg bench target, easy running and an 81 kg bodyweight goal. Plan freeze · Jan 4 – Feb 14, 2027. Only scheduling or health constraints can change the plan. Keep the prescribed progression, effort limits and taper.",
  "block": [
   {
    "week": 1,
@@ -3950,7 +3950,7 @@
  "phase2": {
   "title": "Phase 2 · Bench block + aerobic base (Meso 1.2)",
   "dates": "Dec 21 2026 – Feb 14 2027 · 8 weeks",
-  "summary": "Bench target · 100 kg on February 14. Hold 240 easy running minutes in weeks 2–5, then taper to 225, 190 and 115 minutes. Review after the January 2 long run. Add swimming and cycling gradually. Reduce optional cycling first if fatigue builds. Review body composition separately in February.",
+  "summary": "Bench target · 100 kg on February 14. Hold 240 easy running minutes in weeks 2–5, then taper to 225, 190 and 115 minutes. Review after the January 2 long run. Add swimming and cycling gradually. Reduce optional cycling first if fatigue builds. Bodyweight goal · 81 kg. Reassess at 81 kg using the seven-day average. Plan freeze · Jan 4 – Feb 14, 2027. Only scheduling or health constraints can change the plan. Keep the prescribed progression, effort limits and taper.",
   "goals": [
    {
     "sport": "strength",
@@ -3982,10 +3982,10 @@
    },
    {
     "sport": "rest",
-    "label": "Weight",
-    "value": "82–83",
+    "label": "Bodyweight goal",
+    "value": "81",
     "unit": "kg",
-    "note": "weekly average; recomp at maintenance"
+    "note": "Seven-day average · reassess at 81 kg"
    }
   ],
   "principles": [
@@ -5137,9 +5137,9 @@
    }
   ],
   "nutrition": [
-   "Recomp at maintenance: about 2,900 kcal/day on average, scaled to load (more on heavy upper and long-run days, less on rest days). No flat daily number.",
+   "Aim for gradual weight loss while keeping long runs and heavy gym days fuelled.",
    "Protein 150–180 g/day (1.8–2.2 g/kg), mostly vegetarian anchors.",
-   "Aim for maintenance around 82–83 kg. Review in February. No automatic cut.",
+   "Bodyweight goal · 81 kg. Reassess at 81 kg using the seven-day average.",
    "Iron alternate-day AM continues · creatine off since ~Dec 10, restart after the bloods · ferritin recheck, DEXA and bloods in Dec.",
    "Dinner by 21:00 (RHR/HRV lever)."
   ],

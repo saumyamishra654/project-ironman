@@ -1,6 +1,10 @@
 # Eight weeks · 21 Dec 2026 – 14 Feb 2027
 
-Bench target · 100 kg on February 14. Hold 240 easy running minutes in weeks 2–5, then taper to 225, 190 and 115 minutes. Review after the January 2 long run. Add swimming and cycling gradually. Reduce optional cycling first if fatigue builds. Review body composition separately in February.
+Bench target · 100 kg on February 14. Hold 240 easy running minutes in weeks 2–5, then taper to 225, 190 and 115 minutes. Review after the January 2 long run. Add swimming and cycling gradually. Reduce optional cycling first if fatigue builds.
+
+Bodyweight goal · 81 kg. Reassess at 81 kg using the seven-day average.
+
+Plan freeze · Jan 4 – Feb 14, 2027. Only scheduling or health constraints can change the plan. Keep the prescribed progression, effort limits and taper.
 
 Wed top set and volume · Fri paused power · Sun strength. All bench loads in kg. Cap top sets at RPE 8 until test day. Hold or reduce loads if reps slow. Friday stays light, with no deadlifts or extra pressing. Easy runs at HR ≤162. No prescribed incline walks. Wednesday swim is optional. Friday bike follows power bench if equipment and energy allow.
 
